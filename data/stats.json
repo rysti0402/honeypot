@@ -1,21 +1,17 @@
 {
- "generated": "2026-11-30T19:50:03+00:00",
+ "generated": "2026-11-30T20:50:13+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 50906,
-  "attacks_24h": 50906,
-  "unique_ips_30d": 3962,
-  "countries_30d": 69,
-  "suricata_alerts_30d": 74699,
-  "suricata_alerts_24h": 74627,
-  "logins_30d": 3020
+  "attacks_30d": 55175,
+  "attacks_24h": 55175,
+  "unique_ips_30d": 4136,
+  "countries_30d": 70,
+  "suricata_alerts_30d": 76761,
+  "suricata_alerts_24h": 76689,
+  "logins_30d": 3189
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1795460400000,
-   0
-  ],
   [
    1795464000000,
    0
@@ -686,49 +682,53 @@
   ],
   [
    1796065200000,
-   3094
+   3511
+  ],
+  [
+   1796068800000,
+   3852
   ]
  ],
  "honeypots": [
   [
    "Honeytrap",
-   18508
+   20935
   ],
   [
    "Cowrie",
-   16866
+   18091
   ],
   [
    "RDPHoneypot",
-   8797
+   8869
   ],
   [
    "Sentrypeer",
-   4537
+   4939
   ],
   [
    "Honeyaml",
-   748
+   844
   ],
   [
    "Dionaea",
-   609
+   616
   ],
   [
    "Tanner",
-   223
+   237
   ],
   [
    "H0neytr4p",
-   178
+   189
   ],
   [
    "Redishoneypot",
-   160
+   168
   ],
   [
    "ConPot",
-   136
+   138
   ],
   [
    "Adbhoney",
@@ -736,7 +736,7 @@
   ],
   [
    "Ciscoasa",
-   34
+   37
   ],
   [
    "Mailoney",
@@ -748,7 +748,7 @@
   ],
   [
    "Heralding",
-   12
+   14
   ],
   [
    "Dicompot",
@@ -766,158 +766,158 @@
  "countries": [
   [
    "Seychelles",
-   9969
+   9971
   ],
   [
    "United States",
-   8531
+   9185
+  ],
+  [
+   "United Kingdom",
+   8955
   ],
   [
    "Azerbaijan",
    7272
   ],
   [
-   "United Kingdom",
-   7099
-  ],
-  [
    "Canada",
-   3196
-  ],
-  [
-   "Belgium",
-   1465
+   3293
   ],
   [
    "Brazil",
-   1388
+   1482
   ],
   [
-   "India",
-   1074
+   "Belgium",
+   1466
   ],
   [
    "China",
-   1036
+   1277
   ],
   [
-   "Bulgaria",
-   970
+   "India",
+   1143
+  ],
+  [
+   "The Netherlands",
+   1128
   ]
  ],
  "networks": [
   [
    "Alsycon B.V.",
-   9985
-  ],
-  [
-   "MEVSPACE sp. z o.o.",
-   7770
+   9991
   ],
   [
    "Hydra Communications Ltd",
-   6969
+   8774
+  ],
+  [
+   "MEVSPACE sp. z o.o.",
+   7802
   ],
   [
    "Modat B.V.",
-   2794
+   2801
   ],
   [
    "Google LLC",
-   2318
-  ],
-  [
-   "Banatsync Srl",
-   1275
+   2420
   ],
   [
    "HostPapa",
-   1212
+   1444
+  ],
+  [
+   "Banatsync Srl",
+   1276
   ],
   [
    "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-   903
+   1248
   ],
   [
    "ONYPHE SAS",
-   868
+   929
   ],
   [
    "Pfcloud UG (haftungsbeschrankt)",
-   817
+   881
   ]
  ],
  "ports": [
   [
    3389,
-   8797
+   8869
   ],
   [
    5060,
-   4537
-  ],
-  [
-   23,
-   1228
+   4939
   ],
   [
    22,
-   1092
+   1284
+  ],
+  [
+   23,
+   1230
   ],
   [
    3000,
-   725
+   820
   ],
   [
    80,
-   227
+   241
   ],
   [
    445,
    200
   ],
   [
-   135,
-   163
+   443,
+   169
   ],
   [
    6379,
-   160
+   168
   ],
   [
-   443,
-   159
+   135,
+   163
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "SURICATA AF-PACKET truncated packet",
-    15725
+    16055
    ],
    [
     "SURICATA IPv4 truncated packet",
-    15725
+    16055
    ],
    [
     "ET INFO RDP - Response To External Host",
-    8278
+    8339
    ],
    [
     "ET INFO RDP connection request",
-    8258
+    8308
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    8256
-   ],
-   [
-    "SURICATA STREAM Packet with invalid timestamp",
-    1609
+    8306
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    1556
+    1660
+   ],
+   [
+    "SURICATA STREAM Packet with invalid timestamp",
+    1620
    ],
    [
     "GPL TELNET Bad Login",
@@ -928,42 +928,42 @@
     986
    ],
    [
-    "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
-    935
+    "GPL ICMP Destination Unreachable Port Unreachable",
+    941
    ]
   ],
   "categories": [
    [
     "Generic Protocol Command Decode",
-    43995
+    44883
    ],
    [
     "Misc activity",
-    19705
+    20090
    ],
    [
     "Misc Attack",
-    6718
+    7382
    ],
    [
     "Potentially Bad Traffic",
-    1434
+    1440
    ],
    [
     "Attempted Information Leak",
-    1286
+    1370
    ],
    [
     "Attempted Administrator Privilege Gain",
-    1238
+    1253
    ],
    [
     "Detection of a Network Scan",
-    129
+    133
    ],
    [
     "Attempted Denial of Service",
-    55
+    58
    ],
    [
     "A suspicious filename was detected",
@@ -977,49 +977,49 @@
   "severity": [
    [
     1,
-    1297
+    1323
    ],
    [
     2,
-    9560
+    10319
    ],
    [
     3,
-    63842
+    65119
    ]
   ],
   "cves": [
    [
     "CVE-2001-0540",
-    8480
+    8534
    ],
    [
     "CVE-2002-0013",
-    195
+    196
    ],
    [
     "CVE-2012-0152",
-    53
+    56
    ],
    [
     "CVE-2025-30208",
-    27
-   ],
-   [
-    "CVE-2002-0953",
-    9
+    28
    ],
    [
     "CVE-2006-2369",
-    9
+    11
+   ],
+   [
+    "CVE-2002-0953",
+    10
    ],
    [
     "CVE-2002-1149",
-    7
+    8
    ],
    [
     "CVE-2019-11500",
-    4
+    5
    ],
    [
     "CVE-1999-0183",
@@ -1039,11 +1039,11 @@
    ],
    [
     "root",
-    822
+    974
    ],
    [
     "admin",
-    247
+    250
    ],
    [
     "user",
@@ -1070,8 +1070,8 @@
     8
    ],
    [
-    "dev",
-    7
+    "rootssssss23424123123",
+    8
    ]
   ],
   "passwords": [
@@ -1089,7 +1089,7 @@
    ],
    [
     "root3245gs5662d34111111111",
-    22
+    24
    ],
    [
     "111111",
@@ -1131,31 +1131,31 @@
    ],
    [
     "cd ~; chattr -ia .ssh; lockr -ia .ssh",
-    41
+    58
    ],
    [
     "lockr -ia .ssh",
-    41
+    58
    ],
    [
     "uname -m",
-    31
+    47
    ],
    [
     "cat /proc/cpuinfo | grep model | grep name | wc -l",
-    25
+    41
    ],
    [
     "uname",
-    25
+    41
    ],
    [
-    "rm -rf /tmp/secure.sh; rm -rf /tmp/auth.sh; pkill -9 secure.sh; pkill -9 auth.sh; echo > \u2026",
-    18
+    "(uname; uname -m; cat /proc/cpuinfo | grep name | head -n 1 | awk '{print $4,$5,$6,$7,$8,\u2026",
+    28
    ],
    [
-    "Enter new UNIX password:",
-    18
+    "cat /proc/cpuinfo | grep name | head -n 1 | awk {print $4,$5,$6,$7,$8,$9}",
+    28
    ]
   ]
  },
