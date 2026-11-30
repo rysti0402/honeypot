@@ -1,14 +1,14 @@
 {
- "generated": "2026-11-30T07:04:28+00:00",
+ "generated": "2026-11-30T07:35:23+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 3875,
-  "attacks_24h": 3875,
-  "unique_ips_30d": 584,
-  "countries_30d": 35,
-  "suricata_alerts_30d": 2438,
-  "suricata_alerts_24h": 2366,
-  "logins_30d": 31
+  "attacks_30d": 4652,
+  "attacks_24h": 4652,
+  "unique_ips_30d": 699,
+  "countries_30d": 37,
+  "suricata_alerts_30d": 3784,
+  "suricata_alerts_24h": 3712,
+  "logins_30d": 53
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
@@ -686,25 +686,25 @@
   ],
   [
    1796022000000,
-   67
+   844
   ]
  ],
  "honeypots": [
   [
    "Honeytrap",
-   2396
+   2942
   ],
   [
    "RDPHoneypot",
-   471
+   495
   ],
   [
    "Cowrie",
-   286
+   459
   ],
   [
    "Dionaea",
-   229
+   242
   ],
   [
    "Honeyaml",
@@ -712,11 +712,11 @@
   ],
   [
    "Sentrypeer",
-   118
+   119
   ],
   [
    "Tanner",
-   45
+   50
   ],
   [
    "Redishoneypot",
@@ -728,19 +728,19 @@
   ],
   [
    "Ciscoasa",
-   12
-  ],
-  [
-   "Mailoney",
-   9
+   15
   ],
   [
    "H0neytr4p",
-   8
+   14
+  ],
+  [
+   "Mailoney",
+   12
   ],
   [
    "ConPot",
-   5
+   8
   ],
   [
    "Dicompot",
@@ -753,74 +753,70 @@
   [
    "Miniprint",
    2
-  ],
-  [
-   "ssh-rsa",
-   2
   ]
  ],
  "countries": [
   [
    "United States",
-   787
+   953
   ],
   [
    "Brazil",
-   704
+   774
   ],
   [
    "Belgium",
-   558
-  ],
-  [
-   "Panama",
-   287
+   645
   ],
   [
    "Canada",
-   247
+   454
+  ],
+  [
+   "Panama",
+   288
+  ],
+  [
+   "Indonesia",
+   191
   ],
   [
    "Russia",
-   188
+   189
   ],
   [
    "Germany",
-   158
-  ],
-  [
-   "India",
-   147
+   167
   ],
   [
    "Bulgaria",
-   134
+   166
   ],
   [
    "The Netherlands",
-   120
+   162
   ]
  ],
  "networks": [
+  [
+   "Google LLC",
+   785
+  ],
   [
    "INFORTEL COMUNICACOES LTDA",
    702
   ],
   [
-   "Google LLC",
-   671
+   "Modat B.V.",
+   441
   ],
   [
    "Flyservers S.A.",
-   287
-  ],
-  [
-   "Modat B.V.",
-   234
+   288
   ],
   [
    "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-   188
+   192
   ],
   [
    "Nerushenko Vyacheslav Nikolaevich",
@@ -828,11 +824,11 @@
   ],
   [
    "ONYPHE SAS",
-   129
+   163
   ],
   [
    "Pfcloud UG (haftungsbeschrankt)",
-   118
+   154
   ],
   [
    "Layer7 Networks GmbH",
@@ -846,7 +842,7 @@
  "ports": [
   [
    3389,
-   471
+   495
   ],
   [
    3000,
@@ -858,19 +854,23 @@
   ],
   [
    5060,
-   118
+   119
   ],
   [
    23,
-   77
+   83
   ],
   [
    28058,
    69
   ],
   [
+   22,
+   54
+  ],
+  [
    80,
-   48
+   53
   ],
   [
    6379,
@@ -878,92 +878,88 @@
   ],
   [
    1433,
-   37
-  ],
-  [
-   22,
-   24
+   40
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "SURICATA AF-PACKET truncated packet",
-    394
+    782
    ],
    [
     "SURICATA IPv4 truncated packet",
-    394
+    782
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    168
+    254
    ],
    [
     "ET INFO RDP - Response To External Host",
-    117
+    139
    ],
    [
     "ET INFO RDP connection request",
-    114
+    136
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    114
+    136
+   ],
+   [
+    "SURICATA SSH invalid banner",
+    104
+   ],
+   [
+    "SURICATA STREAM reassembly sequence GAP -- missing packet(s)",
+    98
    ],
    [
     "SURICATA STREAM spurious retransmission",
-    75
+    78
    ],
    [
     "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
     74
-   ],
-   [
-    "SURICATA SSH invalid banner",
-    74
-   ],
-   [
-    "SURICATA STREAM reassembly sequence GAP -- missing packet(s)",
-    71
    ]
   ],
   "categories": [
    [
     "Generic Protocol Command Decode",
-    1332
+    2231
    ],
    [
     "Misc Attack",
-    524
+    765
    ],
    [
     "Misc activity",
-    325
-   ],
-   [
-    "Potentially Bad Traffic",
-    102
+    427
    ],
    [
     "Attempted Information Leak",
-    92
+    141
+   ],
+   [
+    "Potentially Bad Traffic",
+    119
    ],
    [
     "Attempted Administrator Privilege Gain",
-    42
+    72
    ],
    [
     "Detection of a Network Scan",
-    5
+    7
+   ],
+   [
+    "Attempted Denial of Service",
+    6
    ],
    [
     "Potential Corporate Privacy Violation",
     4
-   ],
-   [
-    "Attempted Denial of Service",
-    3
    ],
    [
     "Successful Administrator Privilege Gain",
@@ -973,29 +969,29 @@
   "severity": [
    [
     1,
-    51
+    83
    ],
    [
     2,
-    724
+    1034
    ],
    [
     3,
-    1663
+    2667
    ]
   ],
   "cves": [
    [
     "CVE-2001-0540",
-    114
+    210
    ],
    [
-    "CAN-2001-0540",
-    74
+    "CVE-2002-0013",
+    7
    ],
    [
     "CVE-2012-0152",
-    3
+    6
    ],
    [
     "CVE-2025-30208",
@@ -1006,7 +1002,7 @@
     1
    ],
    [
-    "CVE-2002-0013",
+    "CVE-2001-0414",
     1
    ],
    [
@@ -1016,6 +1012,14 @@
    [
     "CVE-2016-20016",
     1
+   ],
+   [
+    "CVE-2016-6563",
+    1
+   ],
+   [
+    "CVE-2019-11500",
+    1
    ]
   ]
  },
@@ -1023,35 +1027,15 @@
   "usernames": [
    [
     "root",
-    11
+    33
    ],
    [
     "admin",
     5
    ],
    [
-    "Connection: close",
-    3
-   ],
-   [
-    "GET / HTTP/1.1",
-    3
-   ],
-   [
-    "User-Agent: Mozilla/5.0 (Windows NT 10.\u2026",
-    3
-   ],
-   [
     "pi",
     2
-   ],
-   [
-    "*1",
-    1
-   ],
-   [
-    "OPTIONS <url> RTSP/1.0",
-    1
    ],
    [
     "ubuntu",
@@ -1064,15 +1048,15 @@
   ],
   "passwords": [
    [
-    "Accept-Encoding: gzip",
-    3
-   ],
-   [
-    "Host: <ip>",
-    3
-   ],
-   [
     "admin",
+    3
+   ],
+   [
+    "jo4IB5aeSH5N",
+    3
+   ],
+   [
+    "uRp60v8gB4cd",
     3
    ],
    [
@@ -1088,19 +1072,19 @@
     2
    ],
    [
+    "I0TnCHVSDblW",
+    2
+   ],
+   [
     "root",
     2
    ],
    [
-    "$4",
-    1
+    "root3245gs5662d34111111111",
+    2
    ],
    [
     "********",
-    1
-   ],
-   [
-    "Cseq: 7542",
     1
    ]
   ],
@@ -1114,8 +1098,28 @@
     2
    ],
    [
+    "cd ~; chattr -ia .ssh; lockr -ia .ssh",
+    2
+   ],
+   [
+    "lockr -ia .ssh",
+    2
+   ],
+   [
+    "rm -rf /tmp/secure.sh; rm -rf /tmp/auth.sh; pkill -9 secure.sh; pkill -9 auth.sh; echo > \u2026",
+    2
+   ],
+   [
     "uname -m",
     2
+   ],
+   [
+    "echo \"root:jo4IB5aeSH5N\"|chpasswd|bash",
+    1
+   ],
+   [
+    "echo \"root:uRp60v8gB4cd\"|chpasswd|bash",
+    1
    ],
    [
     "ls /home/ryan/",
@@ -1123,14 +1127,6 @@
    ],
    [
     "unset LANG LANGUAGE LC_CTYPE LC_COLLATE LC_MONETARY LC_NUMERIC LC_TIME LC_MESSAGES LC_ALL\u2026",
-    1
-   ],
-   [
-    "usermod -aG sudo ryan",
-    1
-   ],
-   [
-    "while true",
     1
    ]
   ]
