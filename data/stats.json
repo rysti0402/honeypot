@@ -1,21 +1,17 @@
 {
- "generated": "2026-11-30T14:50:18+00:00",
+ "generated": "2026-11-30T15:50:18+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 33189,
-  "attacks_24h": 33189,
-  "unique_ips_30d": 3047,
-  "countries_30d": 62,
-  "suricata_alerts_30d": 51038,
-  "suricata_alerts_24h": 50966,
-  "logins_30d": 2539
+  "attacks_30d": 36688,
+  "attacks_24h": 36688,
+  "unique_ips_30d": 3287,
+  "countries_30d": 63,
+  "suricata_alerts_30d": 56837,
+  "suricata_alerts_24h": 56765,
+  "logins_30d": 2543
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1795442400000,
-   0
-  ],
   [
    1795446000000,
    0
@@ -686,49 +682,53 @@
   ],
   [
    1796047200000,
-   4559
+   5088
+  ],
+  [
+   1796050800000,
+   2970
   ]
  ],
  "honeypots": [
   [
    "Cowrie",
-   13946
+   13989
   ],
   [
    "Honeytrap",
-   10641
+   12163
   ],
   [
    "RDPHoneypot",
-   5387
+   6257
   ],
   [
    "Sentrypeer",
-   1618
+   2462
   ],
   [
    "Honeyaml",
-   525
+   626
   ],
   [
    "Dionaea",
-   494
+   549
   ],
   [
    "Tanner",
-   159
+   173
   ],
   [
    "H0neytr4p",
-   137
+   146
   ],
   [
    "Redishoneypot",
-   103
+   106
   ],
   [
    "ConPot",
-   61
+   97
   ],
   [
    "Adbhoney",
@@ -740,7 +740,7 @@
   ],
   [
    "Mailoney",
-   19
+   21
   ],
   [
    "Dicompot",
@@ -770,53 +770,53 @@
   ],
   [
    "United States",
-   4542
+   5077
   ],
   [
    "Azerbaijan",
-   4230
-  ],
-  [
-   "Canada",
-   2199
+   5014
   ],
   [
    "United Kingdom",
-   2172
+   3182
+  ],
+  [
+   "Canada",
+   2249
   ],
   [
    "Belgium",
-   1334
+   1407
   ],
   [
    "Brazil",
-   1214
+   1327
   ],
   [
    "India",
-   832
+   883
   ],
   [
    "China",
-   674
+   728
   ],
   [
    "Bulgaria",
-   662
+   703
   ]
  ],
  "networks": [
   [
    "Alsycon B.V.",
-   9921
+   9927
   ],
   [
    "MEVSPACE sp. z o.o.",
-   4522
+   5328
   ],
   [
    "Hydra Communications Ltd",
-   2202
+   3190
   ],
   [
    "Modat B.V.",
@@ -824,104 +824,104 @@
   ],
   [
    "Google LLC",
-   1875
+   1982
   ],
   [
    "INFORTEL COMUNICACOES LTDA",
-   746
+   752
   ],
   [
    "DigitalOcean, LLC",
-   608
-  ],
-  [
-   "ONYPHE SAS",
-   541
-  ],
-  [
-   "NetCrafters OU",
-   540
+   653
   ],
   [
    "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-   532
+   627
+  ],
+  [
+   "ONYPHE SAS",
+   610
+  ],
+  [
+   "Pfcloud UG (haftungsbeschrankt)",
+   569
   ]
  ],
  "ports": [
   [
    3389,
-   5387
+   6257
   ],
   [
    5060,
-   1618
+   2462
   ],
   [
    23,
-   1178
+   1179
   ],
   [
    22,
-   599
+   611
   ],
   [
    3000,
-   504
+   604
+  ],
+  [
+   445,
+   191
   ],
   [
    80,
-   163
+   177
   ],
   [
    135,
    158
   ],
   [
-   445,
-   147
-  ],
-  [
    443,
-   121
+   130
   ],
   [
    6379,
-   103
+   106
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "SURICATA AF-PACKET truncated packet",
-    11866
+    12909
    ],
    [
     "SURICATA IPv4 truncated packet",
-    11866
+    12909
    ],
    [
     "ET INFO RDP - Response To External Host",
-    4904
+    5773
    ],
    [
     "ET INFO RDP connection request",
-    4900
+    5768
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    4898
+    5766
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    1509
+    1535
+   ],
+   [
+    "ET DROP Dshield Block Listed Source group 1",
+    1156
    ],
    [
     "GPL TELNET Bad Login",
     1055
-   ],
-   [
-    "ET DROP Dshield Block Listed Source group 1",
-    1046
    ],
    [
     "ET INFO BusyBox Banner Observed",
@@ -935,31 +935,31 @@
   "categories": [
    [
     "Generic Protocol Command Decode",
-    31991
+    35108
    ],
    [
     "Misc activity",
-    11908
+    13783
    ],
    [
     "Misc Attack",
-    3824
+    4441
    ],
    [
     "Potentially Bad Traffic",
-    1330
+    1340
    ],
    [
     "Attempted Administrator Privilege Gain",
-    1107
+    1110
    ],
    [
     "Attempted Information Leak",
-    655
+    801
    ],
    [
     "Detection of a Network Scan",
-    79
+    93
    ],
    [
     "A suspicious filename was detected",
@@ -967,47 +967,51 @@
    ],
    [
     "Attempted Denial of Service",
-    38
+    41
    ],
    [
     "Successful Administrator Privilege Gain",
-    19
+    20
    ]
   ],
   "severity": [
    [
     1,
-    1143
+    1156
    ],
    [
     2,
-    5907
+    6685
    ],
    [
     3,
-    43988
+    48996
    ]
   ],
   "cves": [
    [
     "CVE-2001-0540",
-    5046
-   ],
-   [
-    "CVE-2012-0152",
-    38
+    5914
    ],
    [
     "CVE-2002-0013",
-    29
+    102
+   ],
+   [
+    "CVE-2012-0152",
+    41
    ],
    [
     "CVE-2025-30208",
-    14
+    16
    ],
    [
     "CVE-2002-1149",
-    5
+    6
+   ],
+   [
+    "CVE-2002-0953",
+    4
    ],
    [
     "CVE-2019-11500",
@@ -1024,10 +1028,6 @@
    [
     "CVE-2016-20016",
     1
-   ],
-   [
-    "CVE-2016-6563",
-    1
    ]
   ]
  },
@@ -1039,7 +1039,7 @@
    ],
    [
     "root",
-    616
+    619
    ],
    [
     "admin",
