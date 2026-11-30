@@ -1,21 +1,17 @@
 {
- "generated": "2026-11-30T10:50:03+00:00",
+ "generated": "2026-11-30T11:50:18+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 7257,
-  "attacks_24h": 7257,
-  "unique_ips_30d": 1249,
-  "countries_30d": 47,
-  "suricata_alerts_30d": 19677,
-  "suricata_alerts_24h": 19605,
-  "logins_30d": 107
+  "attacks_30d": 10813,
+  "attacks_24h": 10813,
+  "unique_ips_30d": 1449,
+  "countries_30d": 51,
+  "suricata_alerts_30d": 26224,
+  "suricata_alerts_24h": 26152,
+  "logins_30d": 258
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1795428000000,
-   0
-  ],
   [
    1795431600000,
    0
@@ -686,53 +682,57 @@
   ],
   [
    1796032800000,
-   491
+   1200
+  ],
+  [
+   1796036400000,
+   2847
   ]
  ],
  "honeypots": [
   [
    "Honeytrap",
-   4503
+   5393
   ],
   [
    "Cowrie",
-   813
+   1950
   ],
   [
    "RDPHoneypot",
-   632
-  ],
-  [
-   "Dionaea",
-   369
+   1853
   ],
   [
    "Honeyaml",
-   310
+   408
   ],
   [
    "Sentrypeer",
-   237
+   384
+  ],
+  [
+   "Dionaea",
+   378
   ],
   [
    "Tanner",
-   117
+   126
   ],
   [
    "H0neytr4p",
-   82
+   107
   ],
   [
    "Redishoneypot",
    72
   ],
   [
-   "Adbhoney",
-   40
+   "ConPot",
+   43
   ],
   [
-   "ConPot",
-   31
+   "Adbhoney",
+   42
   ],
   [
    "Ciscoasa",
@@ -740,7 +740,7 @@
   ],
   [
    "Mailoney",
-   13
+   19
   ],
   [
    "Dicompot",
@@ -758,123 +758,123 @@
  "countries": [
   [
    "United States",
-   1856
-  ],
-  [
-   "Belgium",
-   886
+   2357
   ],
   [
    "Brazil",
-   834
+   1089
+  ],
+  [
+   "Belgium",
+   1061
+  ],
+  [
+   "Azerbaijan",
+   1060
   ],
   [
    "Canada",
-   739
-  ],
-  [
-   "The Netherlands",
-   304
-  ],
-  [
-   "Bulgaria",
-   289
+   994
   ],
   [
    "Panama",
-   288
-  ],
-  [
-   "Indonesia",
-   245
+   401
   ],
   [
    "India",
-   233
+   379
   ],
   [
-   "Germany",
-   229
+   "The Netherlands",
+   376
+  ],
+  [
+   "Indonesia",
+   372
+  ],
+  [
+   "China",
+   361
   ]
  ],
  "networks": [
   [
    "Google LLC",
-   1179
-  ],
-  [
-   "Modat B.V.",
-   717
-  ],
-  [
-   "INFORTEL COMUNICACOES LTDA",
-   702
-  ],
-  [
-   "DigitalOcean, LLC",
-   302
-  ],
-  [
-   "Flyservers S.A.",
-   288
-  ],
-  [
-   "ONYPHE SAS",
-   285
-  ],
-  [
-   "Pfcloud UG (haftungsbeschrankt)",
-   269
-  ],
-  [
-   "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-   232
-  ],
-  [
-   "Nerushenko Vyacheslav Nikolaevich",
-   178
+   1419
   ],
   [
    "MEVSPACE sp. z o.o.",
-   162
+   1252
+  ],
+  [
+   "Modat B.V.",
+   968
+  ],
+  [
+   "INFORTEL COMUNICACOES LTDA",
+   718
+  ],
+  [
+   "Flyservers S.A.",
+   401
+  ],
+  [
+   "DigitalOcean, LLC",
+   355
+  ],
+  [
+   "ONYPHE SAS",
+   353
+  ],
+  [
+   "Pfcloud UG (haftungsbeschrankt)",
+   330
+  ],
+  [
+   "Microsoft Corporation",
+   246
+  ],
+  [
+   "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+   245
   ]
  ],
  "ports": [
   [
    3389,
-   632
+   1853
   ],
   [
    3000,
-   294
+   391
   ],
   [
    5060,
-   237
-  ],
-  [
-   135,
-   152
-  ],
-  [
-   80,
-   120
+   384
   ],
   [
    22,
-   114
+   291
+  ],
+  [
+   135,
+   156
+  ],
+  [
+   80,
+   129
   ],
   [
    23,
-   105
+   110
+  ],
+  [
+   443,
+   94
   ],
   [
    445,
    83
-  ],
-  [
-   443,
-   76
   ],
   [
    6379,
@@ -885,121 +885,121 @@
   "signatures": [
    [
     "SURICATA AF-PACKET truncated packet",
-    7045
+    7994
    ],
    [
     "SURICATA IPv4 truncated packet",
-    7045
+    7994
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    1394
-   ],
-   [
-    "ET DROP Dshield Block Listed Source group 1",
-    515
-   ],
-   [
-    "SURICATA STREAM reassembly sequence GAP -- missing packet(s)",
-    283
-   ],
-   [
-    "SURICATA SSH invalid banner",
-    215
+    1420
    ],
    [
     "ET INFO RDP - Response To External Host",
-    205
+    1378
    ],
    [
     "ET INFO RDP connection request",
-    204
+    1375
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    202
+    1373
+   ],
+   [
+    "ET DROP Dshield Block Listed Source group 1",
+    617
+   ],
+   [
+    "SURICATA STREAM reassembly sequence GAP -- missing packet(s)",
+    383
+   ],
+   [
+    "SURICATA SSH invalid banner",
+    277
    ],
    [
     "ET SCAN NMAP -sS window 1024",
-    166
+    216
    ]
   ],
   "categories": [
    [
     "Generic Protocol Command Decode",
-    16627
-   ],
-   [
-    "Misc Attack",
-    1609
+    20062
    ],
    [
     "Misc activity",
-    770
+    3318
+   ],
+   [
+    "Misc Attack",
+    1995
    ],
    [
     "Attempted Information Leak",
-    309
+    400
    ],
    [
     "Potentially Bad Traffic",
-    179
+    190
    ],
    [
     "Attempted Administrator Privilege Gain",
-    114
+    159
    ],
    [
     "Detection of a Network Scan",
-    20
+    33
    ],
    [
     "Attempted Denial of Service",
-    16
+    22
    ],
    [
-    "A Network Trojan was detected",
-    5
+    "Successful Administrator Privilege Gain",
+    14
    ],
    [
-    "Not Suspicious Traffic",
-    5
+    "access to a potentially vulnerable web application",
+    7
    ]
   ],
   "severity": [
    [
     1,
-    131
+    185
    ],
    [
     2,
-    2124
+    2621
    ],
    [
     3,
-    17422
+    23418
    ]
   ],
   "cves": [
    [
     "CVE-2001-0540",
-    276
+    1521
    ],
    [
     "CVE-2012-0152",
-    16
+    22
    ],
    [
     "CVE-2002-0013",
-    13
+    21
    ],
    [
     "CVE-2025-30208",
-    4
+    6
    ],
    [
     "CVE-2002-1149",
-    3
+    4
    ],
    [
     "CVE-2019-11500",
@@ -1027,7 +1027,7 @@
   "usernames": [
    [
     "root",
-    69
+    182
    ],
    [
     "admin",
@@ -1038,38 +1038,42 @@
     6
    ],
    [
+    "sammy",
+    5
+   ],
+   [
+    "area",
+    3
+   ],
+   [
+    "rootssssss23424123123",
+    3
+   ],
+   [
+    "testu",
+    3
+   ],
+   [
     "pi",
     2
    ],
    [
-    "camera",
+    "345gs5662d34",
     1
    ],
    [
-    "es",
-    1
-   ],
-   [
-    "faisal",
-    1
-   ],
-   [
-    "grafana",
-    1
-   ],
-   [
-    "jkkim",
-    1
-   ],
-   [
-    "md",
+    "admin1",
     1
    ]
   ],
   "passwords": [
    [
     "123",
-    7
+    14
+   ],
+   [
+    "root3245gs5662d34111111111",
+    11
    ],
    [
     "admin",
@@ -1080,6 +1084,10 @@
     5
    ],
    [
+    "111111",
+    4
+   ],
+   [
     "12345",
     4
    ],
@@ -1088,27 +1096,39 @@
     3
    ],
    [
+    "123456",
+    3
+   ],
+   [
+    "AM58iIsQnxuH",
+    3
+   ],
+   [
     "apdxy4eJRH1B",
     3
-   ],
-   [
-    "jo4IB5aeSH5N",
-    3
-   ],
-   [
-    "root3245gs5662d34111111111",
-    3
-   ],
-   [
-    "uRp60v8gB4cd",
-    3
-   ],
-   [
-    "7Zt9X0qbAHlI",
-    2
    ]
   ],
   "commands": [
+   [
+    "cd ~; chattr -ia .ssh; lockr -ia .ssh",
+    12
+   ],
+   [
+    "lockr -ia .ssh",
+    12
+   ],
+   [
+    "uname -m",
+    9
+   ],
+   [
+    "rm -rf /tmp/secure.sh; rm -rf /tmp/auth.sh; pkill -9 secure.sh; pkill -9 auth.sh; echo > \u2026",
+    8
+   ],
+   [
+    "Enter new UNIX password:",
+    8
+   ],
    [
     ">",
     5
@@ -1118,36 +1138,16 @@
     5
    ],
    [
-    "uname -m",
-    5
+    "cat /proc/cpuinfo | grep model | grep name | wc -l",
+    4
    ],
    [
-    "cd ~; chattr -ia .ssh; lockr -ia .ssh",
-    3
+    "cat /proc/cpuinfo | grep name | head -n 1 | awk '{print $4,$5,$6,$7,$8,$9;}'",
+    4
    ],
    [
-    "lockr -ia .ssh",
-    3
-   ],
-   [
-    "rm -rf /tmp/secure.sh; rm -rf /tmp/auth.sh; pkill -9 secure.sh; pkill -9 auth.sh; echo > \u2026",
-    2
-   ],
-   [
-    "Enter new UNIX password:",
-    2
-   ],
-   [
-    "echo \"123\\napdxy4eJRH1B\\napdxy4eJRH1B\\n\"|passwd",
-    1
-   ],
-   [
-    "echo \"root:jo4IB5aeSH5N\"|chpasswd|bash",
-    1
-   ],
-   [
-    "echo \"root:uRp60v8gB4cd\"|chpasswd|bash",
-    1
+    "cat /proc/cpuinfo | grep name | wc -l",
+    4
    ]
   ]
  },
