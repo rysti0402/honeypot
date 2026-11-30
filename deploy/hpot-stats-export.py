@@ -146,7 +146,9 @@ def main():
         return [[b["key"], b["doc_count"]] for b in r["aggregations"]["h"]["buckets"]]
     section("hourly_7d", hourly, stats)
 
-    section("honeypots", lambda: terms(attacks(WINDOW), "type", 25), stats)
+    # honeypot names are capitalised; odd lowercase values (e.g. "ssh-rsa") are parsing artifacts
+    section("honeypots", lambda: terms(attacks(WINDOW), "type", 25,
+                                       clean=lambda k: k if k[:1].isupper() else ""), stats)
     section("countries", lambda: terms(attacks(WINDOW), "geoip.country_name"), stats)
     section("networks", lambda: terms(attacks(WINDOW), "geoip.as_org"), stats)
     section("ports", lambda: terms(attacks(WINDOW), "dest_port"), stats)
@@ -160,7 +162,8 @@ def main():
     def cves():
         for name in ("alert.cve_id", "alert.metadata.cve"):
             if field(name):
-                return terms(q, name, clean=lambda k: k.strip().upper())
+                # CAN- is the pre-2002 candidate name of the same CVE id
+                return terms(q, name, clean=lambda k: re.sub(r"^CAN-", "CVE-", k.strip().upper()))
         tally = {}     # fall back to CVE ids written in the signature names
         for sig, n in terms(q, "alert.signature", 500):
             for c in set(re.findall(r"CVE[-_ ]?\d{4}[-_ ]\d{4,7}", sig, re.I)):
@@ -171,8 +174,11 @@ def main():
     stats["suricata"] = sur
 
     cow = {}
-    section("usernames", lambda: terms(of_type("Cowrie", WINDOW), "username", clean=lambda k: scrub(k, 40)), cow)
-    section("passwords", lambda: terms(of_type("Cowrie", WINDOW), "password", clean=lambda k: scrub(k, 40)), cow)
+    # web scanners hitting the Telnet port make Cowrie log HTTP request lines and headers as "logins"
+    http = re.compile(r"^(?:(?:GET|POST|HEAD|PUT|OPTIONS|CONNECT|DELETE)\s|[A-Za-z][\w-]*:\s|[*$]\d*$|HTTP/)", re.I)   # incl. Redis RESP (*1, $4)
+    cred = lambda k: "" if http.match(str(k)) else scrub(k, 40)
+    section("usernames", lambda: terms(of_type("Cowrie", WINDOW), "username", clean=cred), cow)
+    section("passwords", lambda: terms(of_type("Cowrie", WINDOW), "password", clean=cred), cow)
     section("commands", lambda: terms(of_type("Cowrie", WINDOW), "input", clean=scrub), cow)
     stats["cowrie"] = cow
     stats["errors"] = errors

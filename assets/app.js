@@ -68,9 +68,17 @@ function niceStep(max, ticks) {
 const hourFmt = new Intl.DateTimeFormat(undefined, { weekday: "short", month: "short", day: "numeric", hour: "numeric" });
 const dayFmt = new Intl.DateTimeFormat(undefined, { weekday: "short", day: "numeric" });
 
+// while the honeypot is younger than the window, start at its first hour (but show at least 24 h)
+function trimLeading(points) {
+  if (!points) return points;
+  const first = points.findIndex((p) => p[1] > 0);
+  return first < 0 ? points : points.slice(Math.max(0, Math.min(first, points.length - 25)));
+}
+
 function timeline(points) {
   const box = $("timeline");
   box.replaceChildren();
+  points = trimLeading(points);
   if (!points || points.length < 2) { box.append(el("p", "sub", "No data yet")); return; }
   const W = Math.max(320, box.clientWidth), H = 240, m = { t: 22, r: 12, b: 26, l: 48 };
   const iw = W - m.l - m.r, ih = H - m.t - m.b;

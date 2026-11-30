@@ -3,11 +3,11 @@
 #   curl -fsSL https://raw.githubusercontent.com/rysti0402/honeypot/main/deploy/install-vps.sh | sudo bash
 # Then store the GitHub token (it is read from stdin, so it never lands in shell history):
 #   sudo install -d -m 700 /etc/hpot-publish
-#   sudo sh -c 'read -rs T; printf %s "$T" > /etc/hpot-publish/token; chmod 600 /etc/hpot-publish/token'
+#   sudo bash -c 'read -rs T; printf %s "$T" > /etc/hpot-publish/token; chmod 600 /etc/hpot-publish/token'
 #   sudo systemctl start hpot-publish.service; journalctl -u hpot-publish -n 5 --no-pager -o cat
 set -euo pipefail
 RAW=https://raw.githubusercontent.com/rysti0402/honeypot/main/deploy
-command -v python3 >/dev/null || { apt-get update -qq && apt-get install -y -qq python3 >/dev/null; }
+for p in python3 curl; do command -v $p >/dev/null || { apt-get update -qq; apt-get install -y -qq $p >/dev/null; }; done
 install -d -m 755 /opt/hpot-publish
 install -d -m 700 /etc/hpot-publish
 curl -fsSL "$RAW/hpot-publish.py" -o /opt/hpot-publish/hpot-publish.py
