@@ -1,14 +1,14 @@
 {
- "generated": "2026-11-30T07:35:23+00:00",
+ "generated": "2026-11-30T07:50:50+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 4652,
-  "attacks_24h": 4652,
-  "unique_ips_30d": 699,
+  "attacks_30d": 5082,
+  "attacks_24h": 5082,
+  "unique_ips_30d": 815,
   "countries_30d": 37,
-  "suricata_alerts_30d": 3784,
-  "suricata_alerts_24h": 3712,
-  "logins_30d": 53
+  "suricata_alerts_30d": 4625,
+  "suricata_alerts_24h": 4553,
+  "logins_30d": 63
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
@@ -686,25 +686,25 @@
   ],
   [
    1796022000000,
-   844
+   1274
   ]
  ],
  "honeypots": [
   [
    "Honeytrap",
-   2942
+   3216
   ],
   [
    "RDPHoneypot",
-   495
+   571
   ],
   [
    "Cowrie",
-   459
+   517
   ],
   [
    "Dionaea",
-   242
+   244
   ],
   [
    "Honeyaml",
@@ -712,11 +712,11 @@
   ],
   [
    "Sentrypeer",
-   119
+   120
   ],
   [
    "Tanner",
-   50
+   67
   ],
   [
    "Redishoneypot",
@@ -740,7 +740,7 @@
   ],
   [
    "ConPot",
-   8
+   10
   ],
   [
    "Dicompot",
@@ -758,19 +758,19 @@
  "countries": [
   [
    "United States",
-   953
+   1049
   ],
   [
    "Brazil",
-   774
+   806
   ],
   [
    "Belgium",
-   645
+   728
   ],
   [
    "Canada",
-   454
+   499
   ],
   [
    "Panama",
@@ -778,29 +778,29 @@
   ],
   [
    "Indonesia",
-   191
+   216
   ],
   [
    "Russia",
    189
   ],
   [
-   "Germany",
-   167
+   "The Netherlands",
+   185
   ],
   [
    "Bulgaria",
-   166
+   172
   ],
   [
-   "The Netherlands",
-   162
+   "Germany",
+   172
   ]
  ],
  "networks": [
   [
    "Google LLC",
-   785
+   885
   ],
   [
    "INFORTEL COMUNICACOES LTDA",
@@ -808,7 +808,7 @@
   ],
   [
    "Modat B.V.",
-   441
+   485
   ],
   [
    "Flyservers S.A.",
@@ -816,33 +816,33 @@
   ],
   [
    "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-   192
+   206
+  ],
+  [
+   "ONYPHE SAS",
+   183
   ],
   [
    "Nerushenko Vyacheslav Nikolaevich",
    178
   ],
   [
-   "ONYPHE SAS",
-   163
-  ],
-  [
    "Pfcloud UG (haftungsbeschrankt)",
-   154
+   166
   ],
   [
    "Layer7 Networks GmbH",
    113
   ],
   [
-   "M247 Europe SRL",
-   106
+   "Microsoft Corporation",
+   107
   ]
  ],
  "ports": [
   [
    3389,
-   495
+   571
   ],
   [
    3000,
@@ -854,11 +854,15 @@
   ],
   [
    5060,
-   119
+   120
   ],
   [
    23,
-   83
+   84
+  ],
+  [
+   80,
+   70
   ],
   [
    28058,
@@ -866,11 +870,7 @@
   ],
   [
    22,
-   54
-  ],
-  [
-   80,
-   53
+   66
   ],
   [
    6379,
@@ -885,61 +885,61 @@
   "signatures": [
    [
     "SURICATA AF-PACKET truncated packet",
-    782
+    1087
    ],
    [
     "SURICATA IPv4 truncated packet",
-    782
+    1087
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    254
+    283
    ],
    [
     "ET INFO RDP - Response To External Host",
-    139
+    145
    ],
    [
     "ET INFO RDP connection request",
-    136
+    144
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    136
+    142
    ],
    [
     "SURICATA SSH invalid banner",
-    104
+    117
    ],
    [
     "SURICATA STREAM reassembly sequence GAP -- missing packet(s)",
-    98
+    113
    ],
    [
     "SURICATA STREAM spurious retransmission",
-    78
+    85
    ],
    [
-    "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
-    74
+    "ET SCAN NMAP -sS window 1024",
+    84
    ]
   ],
   "categories": [
    [
     "Generic Protocol Command Decode",
-    2231
+    2906
    ],
    [
     "Misc Attack",
-    765
+    873
    ],
    [
     "Misc activity",
-    427
+    465
    ],
    [
     "Attempted Information Leak",
-    141
+    157
    ],
    [
     "Potentially Bad Traffic",
@@ -951,11 +951,11 @@
    ],
    [
     "Detection of a Network Scan",
-    7
+    8
    ],
    [
     "Attempted Denial of Service",
-    6
+    7
    ],
    [
     "Potential Corporate Privacy Violation",
@@ -973,17 +973,17 @@
    ],
    [
     2,
-    1034
+    1161
    ],
    [
     3,
-    2667
+    3381
    ]
   ],
   "cves": [
    [
     "CVE-2001-0540",
-    210
+    216
    ],
    [
     "CVE-2002-0013",
@@ -991,7 +991,11 @@
    ],
    [
     "CVE-2012-0152",
-    6
+    7
+   ],
+   [
+    "CVE-2002-1149",
+    2
    ],
    [
     "CVE-2025-30208",
@@ -1003,10 +1007,6 @@
    ],
    [
     "CVE-2001-0414",
-    1
-   ],
-   [
-    "CVE-2002-1149",
     1
    ],
    [
@@ -1027,7 +1027,7 @@
   "usernames": [
    [
     "root",
-    33
+    43
    ],
    [
     "admin",
