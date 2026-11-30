@@ -1,21 +1,17 @@
 {
- "generated": "2026-11-30T09:50:18+00:00",
+ "generated": "2026-11-30T10:50:03+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 6636,
-  "attacks_24h": 6636,
-  "unique_ips_30d": 1153,
-  "countries_30d": 41,
-  "suricata_alerts_30d": 16878,
-  "suricata_alerts_24h": 16806,
-  "logins_30d": 99
+  "attacks_30d": 7257,
+  "attacks_24h": 7257,
+  "unique_ips_30d": 1249,
+  "countries_30d": 47,
+  "suricata_alerts_30d": 19677,
+  "suricata_alerts_24h": 19605,
+  "logins_30d": 107
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1795424400000,
-   0
-  ],
   [
    1795428000000,
    0
@@ -686,45 +682,53 @@
   ],
   [
    1796029200000,
-   967
+   1097
+  ],
+  [
+   1796032800000,
+   491
   ]
  ],
  "honeypots": [
   [
    "Honeytrap",
-   4182
+   4503
   ],
   [
    "Cowrie",
-   764
+   813
   ],
   [
    "RDPHoneypot",
-   612
+   632
+  ],
+  [
+   "Dionaea",
+   369
   ],
   [
    "Honeyaml",
    310
   ],
   [
-   "Dionaea",
-   289
-  ],
-  [
    "Sentrypeer",
-   163
+   237
   ],
   [
    "Tanner",
-   116
+   117
+  ],
+  [
+   "H0neytr4p",
+   82
   ],
   [
    "Redishoneypot",
-   59
+   72
   ],
   [
    "Adbhoney",
-   36
+   40
   ],
   [
    "ConPot",
@@ -735,12 +739,8 @@
    28
   ],
   [
-   "H0neytr4p",
-   24
-  ],
-  [
    "Mailoney",
-   12
+   13
   ],
   [
    "Dicompot",
@@ -758,49 +758,49 @@
  "countries": [
   [
    "United States",
-   1629
+   1856
   ],
   [
    "Belgium",
-   834
+   886
   ],
   [
    "Brazil",
-   833
+   834
   ],
   [
    "Canada",
    739
   ],
   [
+   "The Netherlands",
+   304
+  ],
+  [
+   "Bulgaria",
+   289
+  ],
+  [
    "Panama",
    288
   ],
   [
-   "Bulgaria",
-   255
-  ],
-  [
-   "The Netherlands",
-   247
-  ],
-  [
    "Indonesia",
-   241
+   245
   ],
   [
    "India",
-   211
+   233
   ],
   [
    "Germany",
-   200
+   229
   ]
  ],
  "networks": [
   [
    "Google LLC",
-   1105
+   1179
   ],
   [
    "Modat B.V.",
@@ -811,38 +811,38 @@
    702
   ],
   [
+   "DigitalOcean, LLC",
+   302
+  ],
+  [
    "Flyservers S.A.",
    288
   ],
   [
    "ONYPHE SAS",
-   247
+   285
   ],
   [
    "Pfcloud UG (haftungsbeschrankt)",
-   237
-  ],
-  [
-   "DigitalOcean, LLC",
-   236
+   269
   ],
   [
    "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
-   223
+   232
   ],
   [
    "Nerushenko Vyacheslav Nikolaevich",
    178
   ],
   [
-   "Amazon.com, Inc.",
-   142
+   "MEVSPACE sp. z o.o.",
+   162
   ]
  ],
  "ports": [
   [
    3389,
-   612
+   632
   ],
   [
    3000,
@@ -850,7 +850,7 @@
   ],
   [
    5060,
-   163
+   237
   ],
   [
    135,
@@ -858,136 +858,136 @@
   ],
   [
    80,
-   119
+   120
   ],
   [
    22,
-   106
+   114
   ],
   [
    23,
-   102
+   105
   ],
   [
-   28058,
-   69
+   445,
+   83
+  ],
+  [
+   443,
+   76
   ],
   [
    6379,
-   59
-  ],
-  [
-   1433,
-   45
+   72
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "SURICATA AF-PACKET truncated packet",
-    6159
+    7045
    ],
    [
     "SURICATA IPv4 truncated packet",
-    6159
+    7045
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    843
+    1394
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    456
+    515
    ],
    [
     "SURICATA STREAM reassembly sequence GAP -- missing packet(s)",
-    265
+    283
    ],
    [
     "SURICATA SSH invalid banner",
-    188
+    215
    ],
    [
     "ET INFO RDP - Response To External Host",
-    185
+    205
    ],
    [
     "ET INFO RDP connection request",
-    184
+    204
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    182
+    202
    ],
    [
     "ET SCAN NMAP -sS window 1024",
-    142
+    166
    ]
   ],
   "categories": [
    [
     "Generic Protocol Command Decode",
-    14213
+    16627
    ],
    [
     "Misc Attack",
-    1413
+    1609
    ],
    [
     "Misc activity",
-    678
+    770
    ],
    [
     "Attempted Information Leak",
-    276
+    309
    ],
    [
     "Potentially Bad Traffic",
-    160
+    179
    ],
    [
     "Attempted Administrator Privilege Gain",
-    80
+    114
    ],
    [
     "Detection of a Network Scan",
-    17
+    20
    ],
    [
     "Attempted Denial of Service",
-    14
+    16
    ],
    [
-    "Successful Administrator Privilege Gain",
+    "A Network Trojan was detected",
     5
    ],
    [
-    "access to a potentially vulnerable web application",
+    "Not Suspicious Traffic",
     5
    ]
   ],
   "severity": [
    [
     1,
-    94
+    131
    ],
    [
     2,
-    1874
+    2124
    ],
    [
     3,
-    14910
+    17422
    ]
   ],
   "cves": [
    [
     "CVE-2001-0540",
-    256
+    276
    ],
    [
     "CVE-2012-0152",
-    14
+    16
    ],
    [
     "CVE-2002-0013",
@@ -1027,11 +1027,11 @@
   "usernames": [
    [
     "root",
-    63
+    69
    ],
    [
     "admin",
-    7
+    8
    ],
    [
     "faro",
@@ -1069,18 +1069,18 @@
   "passwords": [
    [
     "123",
-    6
+    7
    ],
    [
     "admin",
+    6
+   ],
+   [
+    "root",
     5
    ],
    [
     "12345",
-    4
-   ],
-   [
-    "root",
     4
    ],
    [
@@ -1111,15 +1111,15 @@
   "commands": [
    [
     ">",
-    4
+    5
    ],
    [
     "cat /proc",
-    4
+    5
    ],
    [
     "uname -m",
-    4
+    5
    ],
    [
     "cd ~; chattr -ia .ssh; lockr -ia .ssh",
