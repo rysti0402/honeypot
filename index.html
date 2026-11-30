@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ryan's honeypot: live attack stats</title>
+<meta name="description" content="Live statistics from an internet-facing T-Pot honeypot: attacks, origins, targeted ports, Suricata IDS alerts and CVEs, and SSH/Telnet attacker behaviour. Updated hourly.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main class="viz-root">
+  <header class="page-head">
+    <h1>Ryan's honeypot</h1>
+    <p class="lede">An internet-facing <a href="https://github.com/telekom-security/tpotce">T-Pot</a> honeypot running
+      about 25 decoy services (SSH, Telnet, web, SMB, RDP, ICS/SCADA, databases and more) with Suricata watching every
+      packet. Everything below is what real attackers did to it. It refreshes every hour.</p>
+    <p class="meta" id="updated">Loading…</p>
+    <p class="banner" id="banner" hidden></p>
+  </header>
+
+  <section class="kpis" aria-label="Headline numbers">
+    <div class="tile hero"><span class="label">Attacks, last 30 days</span><span class="value" id="k-attacks30">–</span></div>
+    <div class="tile"><span class="label">Attacks, last 24 hours</span><span class="value" id="k-attacks24">–</span></div>
+    <div class="tile"><span class="label">Unique source IPs</span><span class="value" id="k-ips">–</span></div>
+    <div class="tile"><span class="label">Countries</span><span class="value" id="k-countries">–</span></div>
+    <div class="tile"><span class="label">SSH/Telnet login attempts</span><span class="value" id="k-logins">–</span></div>
+    <div class="tile"><span class="label">Suricata IDS alerts</span><span class="value" id="k-alerts">–</span></div>
+  </section>
+
+  <section class="card">
+    <h2>Attacks per hour, last 7 days</h2>
+    <p class="sub">All honeypot hits, in your local time. Hover or use the arrow keys to read an hour.</p>
+    <div class="chart" id="timeline"></div>
+    <details class="table-view"><summary>Show as a table</summary><div id="timeline-table"></div></details>
+  </section>
+
+  <h2 class="section-title">Who attacks, and where</h2>
+  <p class="section-sub">Last 30 days. Source IP addresses are never published, only the aggregates.</p>
+  <div class="grid">
+    <section class="card"><h2>Hits per honeypot</h2><p class="sub">Which decoy service was hit</p><ol class="bars" id="honeypots"></ol></section>
+    <section class="card"><h2>Most targeted ports</h2><p class="sub">Destination port</p><ol class="bars" id="ports"></ol></section>
+    <section class="card"><h2>Top source countries</h2><p class="sub">By GeoIP of the attacking address</p><ol class="bars" id="countries"></ol></section>
+    <section class="card"><h2>Top source networks</h2><p class="sub">The organization that owns the attacking address block (ASN)</p><ol class="bars" id="networks"></ol></section>
+  </div>
+
+  <h2 class="section-title">Suricata IDS</h2>
+  <p class="section-sub">Network intrusion detection on all honeypot traffic, using the Emerging Threats ruleset. Last 30 days.</p>
+  <div class="grid">
+    <section class="card wide"><h2>Top alert signatures</h2><p class="sub">The Suricata rules that fired most</p><ol class="bars" id="signatures"></ol></section>
+    <section class="card"><h2>CVEs targeted</h2><p class="sub">Known vulnerabilities that attackers tried to exploit</p><ol class="bars mono" id="cves"></ol></section>
+    <section class="card"><h2>Alert categories</h2><p class="sub">Suricata classification</p><ol class="bars" id="categories"></ol></section>
+    <section class="card wide"><h2>Alert severity</h2><p class="sub">1 is the most severe</p><ol class="bars" id="severity"></ol></section>
+  </div>
+
+  <h2 class="section-title">SSH and Telnet attackers (Cowrie)</h2>
+  <p class="section-sub">What bots typed into a fake shell. IP addresses, URLs and host names in their input are replaced with &lt;ip&gt; and &lt;url&gt;.</p>
+  <div class="grid">
+    <section class="card"><h2>Usernames tried</h2><ol class="bars mono" id="usernames"></ol></section>
+    <section class="card"><h2>Passwords tried</h2><ol class="bars mono" id="passwords"></ol></section>
+    <section class="card wide"><h2>Commands run after login</h2><ol class="bars mono" id="commands"></ol></section>
+  </div>
+
+  <section class="card about">
+    <h2>How it's built</h2>
+    <ul>
+      <li><strong>Front door:</strong> a small VPS owns the public IP. nftables DNATs every port, except its own
+        admin SSH and WireGuard, through a WireGuard tunnel to the honeypot. The honeypot sees real attacker IPs, and
+        its outbound traffic leaves through the VPS too.</li>
+      <li><strong>Honeypot:</strong> T-Pot (Cowrie, Dionaea, Conpot, Tanner, Heralding, Honeytrap and about 20 more), with Suricata,
+        p0f and fatt capturing on the tunnel interface. Data flows into Elasticsearch and Kibana.</li>
+      <li><strong>Isolation:</strong> the honeypot is a VM in its own Proxmox SDN zone. A host nftables table lets it
+        send exactly one thing, WireGuard to the VPS. It cannot reach the hypervisor, other lab networks, or the
+        internet directly.</li>
+      <li><strong>This page:</strong> every hour a script in the VM turns Elasticsearch into a public-safe
+        <code>stats.json</code> containing aggregates only. The VPS pulls it over the tunnel and commits it here, so no
+        credentials live on the honeypot. GitHub Pages serves this static page.</li>
+    </ul>
+  </section>
+
+  <footer>Data: <a href="data/stats.json">data/stats.json</a> · Code: <a href="https://github.com/rysti0402/honeypot">github.com/rysti0402/honeypot</a></footer>
+  <div class="tooltip" id="tooltip" role="status" hidden></div>
+</main>
+<script src="assets/app.js"></script>
+</body>
+</html>

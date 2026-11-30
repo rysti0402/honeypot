@@ -1,0 +1,113 @@
+.viz-root {
+  color-scheme: light;
+  --page:           #f9f9f9;
+  --surface-1:      #ffffff;
+  --text-primary:   #191919;
+  --text-secondary: #666666;
+  --series-1:       #257de0;
+  --grid:           #e7e7e7;
+  --axis:           #c2c2c2;
+  --border:         rgba(11,11,11,0.10);
+  --wash:           rgba(37,125,224,0.06);
+  --warning:        #fbb315;
+}
+@media (prefers-color-scheme: dark) {
+  .viz-root {
+    color-scheme: dark;
+    --page:           #0b0b0b;
+    --surface-1:      #191919;
+    --text-primary:   #efefef;
+    --text-secondary: #9c9c9c;
+    --series-1:       #338ced;
+    --grid:           #303030;
+    --axis:           #474747;
+    --border:         rgba(255,255,255,0.10);
+    --wash:           rgba(51,140,237,0.10);
+  }
+  body { background: #0b0b0b; }
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: #f9f9f9; }
+.viz-root {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--text-primary); background: var(--page);
+  max-width: 1120px; margin: 0 auto; padding: 40px 24px 56px; line-height: 1.45;
+}
+a { color: var(--series-1); }
+h1 { font-size: 32px; margin: 0 0 8px; font-weight: 650; }
+h2 { font-size: 16px; margin: 0 0 2px; font-weight: 600; }
+.lede { max-width: 760px; margin: 0 0 8px; color: var(--text-primary); }
+.meta, .sub, .section-sub { color: var(--text-secondary); font-size: 13px; margin: 0; }
+.sub { margin-bottom: 14px; }
+.banner { margin: 12px 0 0; padding: 8px 12px; border-radius: 8px; font-size: 13px;
+  border: 1px solid var(--border); background: var(--surface-1); }
+.banner::before { content: "⚠ "; color: var(--warning); }
+.section-title { font-size: 20px; margin: 40px 0 2px; }
+.section-sub { margin-bottom: 14px; }
+
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.grid .wide { grid-column: 1 / -1; }
+@media (max-width: 760px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+.page-head { margin-bottom: 24px; }
+main > .card { margin-top: 16px; }
+
+/* KPI row: one hero, the rest stat tiles */
+.kpis { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.kpis .hero { grid-column: 1 / -1; }
+@media (max-width: 860px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px;
+  display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.tile .label { color: var(--text-secondary); font-size: 13px; }
+.tile .value { font-size: 26px; font-weight: 600; }
+.tile.hero .value { font-size: 56px; line-height: 1.05; }
+
+/* ranked bars: name | bar | value */
+.bars { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.bars li { display: grid; grid-template-columns: minmax(0, 38%) minmax(0, 1fr) auto; align-items: center;
+  gap: 10px; padding: 5px 6px; border-radius: 6px; font-size: 13px; outline: none; }
+.bars.mono li { grid-template-columns: minmax(0, 50%) minmax(0, 1fr) auto; }
+.wide .bars li { grid-template-columns: minmax(0, 52%) minmax(0, 1fr) auto; }
+.bars li:hover, .bars li:focus-visible { background: var(--wash); }
+.bars li:focus-visible { box-shadow: 0 0 0 2px var(--series-1); }
+.bars .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bars.mono .name { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 12px; }
+.bars .track { height: 12px; }
+.bars .bar { display: block; height: 12px; min-width: 2px; background: var(--series-1); border-radius: 0 4px 4px 0; }
+.bars .val { font-variant-numeric: tabular-nums; color: var(--text-primary); text-align: right; min-width: 4ch; }
+.bars .empty { color: var(--text-secondary); display: block; padding: 6px; }
+
+/* timeline */
+.chart { position: relative; width: 100%; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; outline: none; }
+.chart svg:focus-visible { box-shadow: 0 0 0 2px var(--series-1); border-radius: 4px; }
+.chart .gridline { stroke: var(--grid); stroke-width: 1; shape-rendering: crispEdges; }
+.chart .baseline { stroke: var(--axis); stroke-width: 1; shape-rendering: crispEdges; }
+.chart .tick { fill: var(--text-secondary); font-size: 11px; font-variant-numeric: tabular-nums; }
+.chart .area { fill: var(--series-1); fill-opacity: 0.10; }
+.chart .line { fill: none; stroke: var(--series-1); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.chart .dot { fill: var(--series-1); stroke: var(--surface-1); stroke-width: 2; }
+.chart .cross { stroke: var(--axis); stroke-width: 1; shape-rendering: crispEdges; }
+.chart .peak { fill: var(--text-primary); font-size: 12px; }
+
+.table-view { margin-top: 12px; font-size: 13px; }
+.table-view summary { cursor: pointer; color: var(--text-secondary); }
+.table-view table { border-collapse: collapse; margin-top: 8px; font-variant-numeric: tabular-nums; }
+.table-view td, .table-view th { padding: 2px 16px 2px 0; text-align: left; border-bottom: 1px solid var(--grid); }
+.table-view td:last-child { text-align: right; }
+.table-view .scroll { max-height: 320px; overflow: auto; }
+
+.tooltip { position: fixed; z-index: 10; pointer-events: none; background: var(--surface-1, #fff);
+  color: var(--text-primary, #191919); border: 1px solid var(--border, rgba(11,11,11,.1)); border-radius: 8px;
+  padding: 8px 10px; font: 13px system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 420px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12); }
+.tooltip .tv { font-weight: 650; font-size: 15px; }
+.tooltip .tk { display: inline-block; width: 12px; height: 2px; background: var(--series-1, #257de0);
+  vertical-align: middle; margin-right: 6px; }
+.tooltip .tl { color: var(--text-secondary, #666); word-break: break-all; }
+
+.about ul { margin: 8px 0 0; padding-left: 18px; }
+.about li { margin-bottom: 8px; }
+code { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 0.92em; }
+footer { margin-top: 32px; color: var(--text-secondary); font-size: 13px; }
