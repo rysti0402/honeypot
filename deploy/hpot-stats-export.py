@@ -48,8 +48,12 @@ def search(query, aggs=None):
     return es(f"/{INDEX}/_search?ignore_unavailable=true", body)
 
 
+NOW = datetime.now(timezone.utc).replace(microsecond=0)
+
+
 def since(gte):
-    return {"range": {"@timestamp": {"gte": gte}}}
+    # every query stops at the same instant, so totals agree (24h never exceeds 30d) while logs keep arriving
+    return {"range": {"@timestamp": {"gte": gte, "lte": NOW.isoformat()}}}
 
 
 TYPE = None
@@ -117,7 +121,7 @@ def main():
     if not TYPE:
         sys.exit("no 'type' field in logstash-* yet; is T-Pot logging?")
     alert = [{"term": {field("event_type") or "event_type": "alert"}}]
-    stats = {"generated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "window_days": 30}
+    stats = {"generated": NOW.isoformat(), "window_days": 30}
     totals = {}
     section("attacks_30d", lambda: count(attacks(WINDOW)), totals)
     section("attacks_24h", lambda: count(attacks("now-24h")), totals)
