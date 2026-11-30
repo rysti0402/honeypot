@@ -1,21 +1,17 @@
 {
- "generated": "2026-11-30T13:50:18+00:00",
+ "generated": "2026-11-30T14:50:18+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 28247,
-  "attacks_24h": 28247,
-  "unique_ips_30d": 2618,
-  "countries_30d": 60,
-  "suricata_alerts_30d": 44288,
-  "suricata_alerts_24h": 44216,
-  "logins_30d": 2412
+  "attacks_30d": 33189,
+  "attacks_24h": 33189,
+  "unique_ips_30d": 3047,
+  "countries_30d": 62,
+  "suricata_alerts_30d": 51038,
+  "suricata_alerts_24h": 50966,
+  "logins_30d": 2539
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1795438800000,
-   0
-  ],
   [
    1795442400000,
    0
@@ -686,49 +682,53 @@
   ],
   [
    1796043600000,
-   3628
+   4011
+  ],
+  [
+   1796047200000,
+   4559
   ]
  ],
  "honeypots": [
   [
    "Cowrie",
-   12942
+   13946
   ],
   [
    "Honeytrap",
-   8613
+   10641
   ],
   [
    "RDPHoneypot",
-   4075
+   5387
   ],
   [
    "Sentrypeer",
-   1072
+   1618
   ],
   [
    "Honeyaml",
-   516
+   525
   ],
   [
    "Dionaea",
-   484
+   494
   ],
   [
    "Tanner",
-   155
+   159
   ],
   [
    "H0neytr4p",
-   134
+   137
   ],
   [
    "Redishoneypot",
-   90
+   103
   ],
   [
    "ConPot",
-   51
+   61
   ],
   [
    "Adbhoney",
@@ -736,7 +736,7 @@
   ],
   [
    "Ciscoasa",
-   29
+   32
   ],
   [
    "Mailoney",
@@ -766,65 +766,65 @@
  "countries": [
   [
    "Seychelles",
-   9873
+   9875
   ],
   [
    "United States",
-   3874
+   4542
   ],
   [
    "Azerbaijan",
-   3196
+   4230
   ],
   [
    "Canada",
-   1712
-  ],
-  [
-   "Belgium",
-   1274
+   2199
   ],
   [
    "United Kingdom",
-   1167
+   2172
+  ],
+  [
+   "Belgium",
+   1334
   ],
   [
    "Brazil",
-   1146
-  ],
-  [
-   "Bulgaria",
-   612
-  ],
-  [
-   "China",
-   575
+   1214
   ],
   [
    "India",
-   560
+   832
+  ],
+  [
+   "China",
+   674
+  ],
+  [
+   "Bulgaria",
+   662
   ]
  ],
  "networks": [
   [
    "Alsycon B.V.",
-   9911
+   9921
   ],
   [
    "MEVSPACE sp. z o.o.",
-   3452
-  ],
-  [
-   "Google LLC",
-   1759
-  ],
-  [
-   "Modat B.V.",
-   1678
+   4522
   ],
   [
    "Hydra Communications Ltd",
-   1222
+   2202
+  ],
+  [
+   "Modat B.V.",
+   2105
+  ],
+  [
+   "Google LLC",
+   1875
   ],
   [
    "INFORTEL COMUNICACOES LTDA",
@@ -832,45 +832,45 @@
   ],
   [
    "DigitalOcean, LLC",
-   517
-  ],
-  [
-   "NetCrafters OU",
-   492
+   608
   ],
   [
    "ONYPHE SAS",
-   475
+   541
   ],
   [
-   "Pfcloud UG (haftungsbeschrankt)",
-   455
+   "NetCrafters OU",
+   540
+  ],
+  [
+   "UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED",
+   532
   ]
  ],
  "ports": [
   [
    3389,
-   4075
-  ],
-  [
-   23,
-   1173
+   5387
   ],
   [
    5060,
-   1072
+   1618
   ],
   [
-   3000,
-   496
+   23,
+   1178
   ],
   [
    22,
-   451
+   599
+  ],
+  [
+   3000,
+   504
   ],
   [
    80,
-   159
+   163
   ],
   [
    135,
@@ -878,54 +878,54 @@
   ],
   [
    445,
-   145
+   147
   ],
   [
    443,
-   119
+   121
   ],
   [
    6379,
-   90
+   103
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "SURICATA AF-PACKET truncated packet",
-    11003
+    11866
    ],
    [
     "SURICATA IPv4 truncated packet",
-    11003
+    11866
    ],
    [
     "ET INFO RDP - Response To External Host",
-    3590
+    4904
    ],
    [
     "ET INFO RDP connection request",
-    3586
+    4900
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    3584
+    4898
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    1484
+    1509
    ],
    [
     "GPL TELNET Bad Login",
     1055
    ],
    [
-    "ET INFO BusyBox Banner Observed",
-    986
+    "ET DROP Dshield Block Listed Source group 1",
+    1046
    ],
    [
-    "ET DROP Dshield Block Listed Source group 1",
-    922
+    "ET INFO BusyBox Banner Observed",
+    986
    ],
    [
     "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
@@ -935,31 +935,31 @@
   "categories": [
    [
     "Generic Protocol Command Decode",
-    28757
+    31991
    ],
    [
     "Misc activity",
-    9086
+    11908
    ],
    [
     "Misc Attack",
-    3274
+    3824
    ],
    [
     "Potentially Bad Traffic",
-    1304
+    1330
    ],
    [
     "Attempted Administrator Privilege Gain",
-    1102
+    1107
    ],
    [
     "Attempted Information Leak",
-    566
+    655
    ],
    [
     "Detection of a Network Scan",
-    64
+    79
    ],
    [
     "A suspicious filename was detected",
@@ -967,43 +967,43 @@
    ],
    [
     "Attempted Denial of Service",
-    34
+    38
    ],
    [
     "Successful Administrator Privilege Gain",
-    17
+    19
    ]
   ],
   "severity": [
    [
     1,
-    1136
+    1143
    ],
    [
     2,
-    5237
+    5907
    ],
    [
     3,
-    37915
+    43988
    ]
   ],
   "cves": [
    [
     "CVE-2001-0540",
-    3732
+    5046
    ],
    [
     "CVE-2012-0152",
-    34
+    38
    ],
    [
     "CVE-2002-0013",
-    24
+    29
    ],
    [
     "CVE-2025-30208",
-    11
+    14
    ],
    [
     "CVE-2002-1149",
@@ -1039,11 +1039,11 @@
    ],
    [
     "root",
-    509
+    616
    ],
    [
     "admin",
-    204
+    207
    ],
    [
     "user",
@@ -1085,19 +1085,23 @@
    ],
    [
     "root3245gs5662d34111111111",
-    18
+    22
    ],
    [
     "123456",
-    16
+    20
+   ],
+   [
+    "111111",
+    14
    ],
    [
     "12345",
     13
    ],
    [
-    "111111",
-    12
+    "1234",
+    11
    ],
    [
     "admin",
@@ -1106,10 +1110,6 @@
    [
     "root",
     11
-   ],
-   [
-    "1234",
-    10
    ],
    [
     "password",
@@ -1131,31 +1131,31 @@
    ],
    [
     "cd ~; chattr -ia .ssh; lockr -ia .ssh",
-    20
+    31
    ],
    [
     "lockr -ia .ssh",
+    31
+   ],
+   [
+    "uname -m",
     20
    ],
    [
     "Enter new UNIX password:",
-    16
+    18
    ],
    [
     "rm -rf /tmp/secure.sh; rm -rf /tmp/auth.sh; pkill -9 secure.sh; pkill -9 auth.sh; echo > \u2026",
-    12
-   ],
-   [
-    "uname -m",
-    11
+    16
    ],
    [
     "cat /proc/cpuinfo | grep model | grep name | wc -l",
-    6
+    15
    ],
    [
-    "cat /proc/cpuinfo | grep name | head -n 1 | awk '{print $4,$5,$6,$7,$8,$9;}'",
-    6
+    "uname",
+    15
    ]
   ]
  },
