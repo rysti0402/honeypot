@@ -1,22 +1,18 @@
 {
- "generated": "2026-12-01T18:50:21+00:00",
+ "generated": "2026-12-01T19:50:21+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 153846,
-  "attacks_24h": 106273,
-  "unique_ips_30d": 6979,
+  "attacks_30d": 157482,
+  "attacks_24h": 106560,
+  "unique_ips_30d": 7077,
   "countries_30d": 88,
-  "suricata_alerts_30d": 71382,
-  "suricata_alerts_24h": 41114,
-  "suricata_replies_30d": 25432,
-  "logins_30d": 5859
+  "suricata_alerts_30d": 73647,
+  "suricata_alerts_24h": 42215,
+  "suricata_replies_30d": 25836,
+  "logins_30d": 5972
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1795543200000,
-   0
-  ],
   [
    1795546800000,
    0
@@ -687,69 +683,73 @@
   ],
   [
    1796148000000,
-   3886
+   4948
+  ],
+  [
+   1796151600000,
+   2574
   ]
  ],
  "honeypots": [
   [
    "Honeytrap",
-   47595
+   48880
   ],
   [
    "Cowrie",
-   36944
+   37509
   ],
   [
    "Sentrypeer",
-   31282
+   32538
   ],
   [
    "Dionaea",
-   16508
+   16517
   ],
   [
    "RDPHoneypot",
-   11802
+   11920
   ],
   [
    "Heralding",
-   4329
+   4446
   ],
   [
    "Honeyaml",
-   2587
+   2593
   ],
   [
    "Tanner",
-   1052
+   1298
   ],
   [
    "H0neytr4p",
-   589
+   590
   ],
   [
    "Redishoneypot",
-   366
+   371
   ],
   [
    "ConPot",
-   272
+   287
   ],
   [
    "Ciscoasa",
-   184
+   186
+  ],
+  [
+   "Miniprint",
+   108
   ],
   [
    "Adbhoney",
    103
   ],
   [
-   "Miniprint",
-   98
-  ],
-  [
    "Mailoney",
-   89
+   90
   ],
   [
    "Ipphoney",
@@ -771,15 +771,15 @@
  "countries": [
   [
    "United States",
-   26742
+   27550
   ],
   [
    "United Kingdom",
-   25120
+   25869
   ],
   [
    "Germany",
-   10070
+   10286
   ],
   [
    "Seychelles",
@@ -791,29 +791,29 @@
   ],
   [
    "China",
-   7102
-  ],
-  [
-   "Canada",
-   4843
+   7111
   ],
   [
    "France",
-   4810
+   5104
+  ],
+  [
+   "Canada",
+   4851
   ],
   [
    "Bangladesh",
-   4439
+   4820
   ],
   [
    "Philippines",
-   3946
+   4575
   ]
  ],
  "networks": [
   [
    "Hydra Communications Ltd",
-   24285
+   25022
   ],
   [
    "Alsycon B.V.",
@@ -829,33 +829,33 @@
   ],
   [
    "DigitalOcean, LLC",
-   6335
+   6506
   ],
   [
    "Google LLC",
-   5093
+   5147
   ],
   [
    "HostPapa",
-   4565
+   4566
   ],
   [
    "Husam A. H. Hijazi",
-   3547
+   4176
   ],
   [
    "Banatsync Srl",
-   3348
+   3816
   ],
   [
    "China Mobile communications corporation",
-   3193
+   3194
   ]
  ],
  "ports": [
   [
    5060,
-   31282
+   32538
   ],
   [
    445,
@@ -863,58 +863,58 @@
   ],
   [
    3389,
-   11802
+   11920
   ],
   [
    5900,
-   4325
+   4442
   ],
   [
    22,
-   4318
+   4429
   ],
   [
    3000,
-   2535
+   2541
   ],
   [
    23,
-   1585
+   1589
   ],
   [
    80,
-   1069
+   1315
   ],
   [
    1433,
-   669
+   670
   ],
   [
    443,
-   562
+   563
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "ET INFO RDP connection request",
-    10564
+    10655
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    10560
+    10651
    ],
    [
     "GPL INFO VNC server response",
-    8617
+    8852
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    3538
+    3573
    ],
    [
     "GPL ICMP Destination Unreachable Port Unreachable",
-    2586
+    2589
    ],
    [
     "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
@@ -922,49 +922,49 @@
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    2252
+    2275
    ],
    [
     "ET SCAN NMAP -sS window 1024",
-    1610
+    1653
    ],
    [
     "ET INFO SSH session in progress on Expected Port",
-    1519
+    1532
    ],
    [
     "SURICATA STREAM Packet with broken ack",
-    1429
+    1467
    ]
   ],
   "categories": [
    [
     "Misc activity",
-    27770
+    28933
    ],
    [
     "Misc Attack",
-    17873
+    18417
    ],
    [
     "Generic Protocol Command Decode",
-    16890
+    17080
    ],
    [
     "Attempted Information Leak",
-    4046
+    4381
    ],
    [
     "Attempted Administrator Privilege Gain",
-    3289
+    3303
    ],
    [
     "Potentially Bad Traffic",
-    831
+    839
    ],
    [
     "Detection of a Network Scan",
-    228
+    235
    ],
    [
     "Attempted Denial of Service",
@@ -972,7 +972,7 @@
    ],
    [
     "Web Application Attack",
-    62
+    64
    ],
    [
     "A suspicious filename was detected",
@@ -982,21 +982,21 @@
   "severity": [
    [
     1,
-    3405
+    3421
    ],
    [
     2,
-    23051
+    23940
    ],
    [
     3,
-    44926
+    46286
    ]
   ],
   "cves": [
    [
     "CVE-2002-0013",
-    352
+    355
    ],
    [
     "CVE-2012-0152",
@@ -1004,7 +1004,7 @@
    ],
    [
     "CVE-2025-30208",
-    48
+    50
    ],
    [
     "CVE-2002-0953",
@@ -1012,7 +1012,7 @@
    ],
    [
     "CVE-2002-1149",
-    33
+    35
    ],
    [
     "CVE-2019-11500",
@@ -1023,15 +1023,15 @@
     7
    ],
    [
+    "CVE-2025-55182",
+    7
+   ],
+   [
     "CVE-2001-0414",
     6
    ],
    [
     "CVE-2024-14007",
-    5
-   ],
-   [
-    "CVE-2025-55182",
     5
    ]
   ]
@@ -1040,7 +1040,7 @@
   "usernames": [
    [
     "root",
-    2628
+    2669
    ],
    [
     "enable",
@@ -1048,11 +1048,11 @@
    ],
    [
     "admin",
-    545
+    548
    ],
    [
     "ubuntu",
-    76
+    80
    ],
    [
     "deploy",
@@ -1060,11 +1060,11 @@
    ],
    [
     "user",
-    64
+    65
    ],
    [
     "administrator",
-    49
+    50
    ],
    [
     "test",
@@ -1076,7 +1076,7 @@
    ],
    [
     "Tronlong",
-    18
+    19
    ]
   ],
   "passwords": [
@@ -1086,31 +1086,31 @@
    ],
    [
     "123456",
-    113
-   ],
-   [
-    "password",
-    54
-   ],
-   [
-    "123",
-    53
+    123
    ],
    [
     "1234",
-    52
+    56
+   ],
+   [
+    "password",
+    56
+   ],
+   [
+    "123",
+    54
    ],
    [
     "root",
-    43
+    45
    ],
    [
     "admin",
-    41
+    42
    ],
    [
     "12345",
-    40
+    41
    ],
    [
     "root3245gs5662d34111111111",
@@ -1118,7 +1118,7 @@
    ],
    [
     "12345678",
-    34
+    35
    ]
   ],
   "commands": [
