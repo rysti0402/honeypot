@@ -24,7 +24,7 @@
     <div class="tile"><span class="label">Unique source IPs</span><span class="value" id="k-ips">–</span></div>
     <div class="tile"><span class="label">Countries</span><span class="value" id="k-countries">–</span></div>
     <div class="tile"><span class="label">SSH/Telnet login attempts</span><span class="value" id="k-logins">–</span></div>
-    <div class="tile"><span class="label">Suricata IDS alerts</span><span class="value" id="k-alerts">–</span></div>
+    <div class="tile"><span class="label">Inbound IDS alerts</span><span class="value" id="k-alerts">–</span></div>
   </section>
 
   <section class="card">
@@ -44,12 +44,10 @@
   </div>
 
   <h2 class="section-title">Suricata IDS</h2>
-  <p class="section-sub">Network intrusion detection on all honeypot traffic, using the Emerging Threats ruleset. Last 30 days.
-    Only traffic sent by attackers is counted. The honeypot's own replies (RDP and VNC banners, ICMP unreachable),
-    admin traffic and packet-capture artifacts are excluded.</p>
+  <p class="section-sub">Network intrusion detection on all honeypot traffic, using the Emerging Threats ruleset. Last 30 days.<span id="replies-note"></span></p>
   <div class="grid">
     <section class="card wide"><h2>Top alert signatures</h2><p class="sub">The Suricata rules that fired most</p><ol class="bars" id="signatures"></ol></section>
-    <section class="card"><h2>CVEs in exploit alerts</h2><p class="sub">Exploit-type rules only. Informational, scan and reputation rules that merely reference a CVE are left out.</p><ol class="bars mono" id="cves"></ol></section>
+    <section class="card"><h2>CVEs in exploit alerts</h2><p class="sub">CVEs cited by inbound exploit-type rules. Informational rules are left out: a plain RDP login request, for example, cites CVE-2001-0540.</p><ol class="bars mono" id="cves"></ol></section>
     <section class="card"><h2>Alert categories</h2><p class="sub">Suricata classification</p><ol class="bars" id="categories"></ol></section>
     <section class="card wide"><h2>Alert severity</h2><p class="sub">1 is the most severe</p><ol class="bars" id="severity"></ol></section>
   </div>
@@ -60,6 +58,55 @@
     <section class="card"><h2>Usernames tried</h2><ol class="bars mono" id="usernames"></ol></section>
     <section class="card"><h2>Passwords tried</h2><ol class="bars mono" id="passwords"></ol></section>
     <section class="card wide"><h2>Commands run after login</h2><ol class="bars mono" id="commands"></ol></section>
+  </div>
+
+  <h2 class="section-title">Analyst notes</h2>
+  <p class="section-sub">What I read in the data, mapped to MITRE ATT&amp;CK. Figures as of Dec 1, 2026 (first 22 hours online).</p>
+  <div class="grid notes">
+    <section class="card">
+      <h2>One Telnet bot, almost a thousand times</h2>
+      <p>The username <code>enable</code>, the password <code>linuxshell</code> and the command
+        <code>ls /home; /bin/busybox BOTNET</code> each appear exactly 987 times, with <code>sh</code> close behind.
+        Matching counts point to one automated tool. The sequence (enable, system, sh, then a BusyBox check) is how
+        Mirai-style IoT bots escape a router's restricted shell and confirm they are on an embedded Linux device.</p>
+      <p class="tags">T1110.001 Password Guessing · T1059.004 Unix Shell · T1082 System Information Discovery</p>
+    </section>
+    <section class="card">
+      <h2>The mdrfckr SSH backdoor campaign</h2>
+      <p><code>cd ~; chattr -ia .ssh; lockr -ia .ssh</code> (104 times) strips the immutable flag from
+        <code>.ssh</code> so a bot can plant its own key in <code>authorized_keys</code>. The password list also
+        contains <code>3245gs5662d34</code>, a check credential the same campaign uses
+        (<a href="https://cyberintelnetwork.org/blog/post/anatomy-of-an-outlaw-28-minutes-inside-a-cryptomining-botnet-intrusion/">CDIC</a>).
+        The command sequence is the signature of the mdrfckr SSH-key botnet, which researchers link to the Outlaw group
+        (<a href="https://isc.sans.edu/diary/30428">SANS ISC</a>).
+        The <code>uname</code> and <code>/proc/cpuinfo</code> probes that follow size up the machine.</p>
+      <p class="tags">T1222.002 File Permissions Modification · T1098.004 SSH Authorized Keys · T1082 System Information Discovery</p>
+    </section>
+    <section class="card">
+      <h2>VoIP and remote desktop draw the most traffic</h2>
+      <p>Port 5060 (SIP) is the most targeted port, mostly scanners looking for phone systems to abuse for toll fraud.
+        RDP on 3389 is next: Suricata sees thousands of login requests, which is credential guessing against
+        remote-access services rather than exploitation of the old CVEs those rules cite.</p>
+      <p class="tags">T1133 External Remote Services · T1110 Brute Force · T1595 Active Scanning</p>
+    </section>
+    <section class="card">
+      <h2>Country counts show where servers are rented</h2>
+      <p>The top source networks are hosting and VPS providers, not home ISPs. Country totals therefore reflect where
+        attack infrastructure is rented, not where the people behind it are. Blocking by country would mostly block
+        cloud ranges.</p>
+      <p class="tags">Detection takeaway: rank on behaviour (commands, keys, credentials), not geography</p>
+    </section>
+    <section class="card wide">
+      <h2>Tuning log</h2>
+      <ul>
+        <li><strong>Nov 30:</strong> Suricata's top two alerts were "truncated packet" warnings. The cause was the kernel
+          merging packets (GRO) on the WireGuard capture interface, so I disabled capture offloads on <code>wg0</code>
+          and dropped those sensor warnings from the figures.</li>
+        <li><strong>Dec 1:</strong> Removed alerts on the honeypot's own replies (RDP and VNC server responses) and
+          limited the CVE chart to exploit-type rules. Before this, a VNC server-response rule made the decoy look like
+          the target of a 2006 RealVNC exploit.</li>
+      </ul>
+    </section>
   </div>
 
   <section class="card about">

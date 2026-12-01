@@ -54,9 +54,9 @@ h2 { font-size: 16px; margin: 0 0 2px; font-weight: 600; }
 main > .card { margin-top: 16px; }
 
 /* KPI row: one hero, the rest stat tiles */
-.kpis { display: flex; flex-wrap: wrap; gap: 12px; }
-.kpis .tile { flex: 1 1 150px; }
-.kpis .hero { flex-basis: 100%; }
+.kpis { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.kpis .hero { grid-column: 1 / -1; }
+@media (max-width: 860px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px;
   display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .tile .label { color: var(--text-secondary); font-size: 13px; }
@@ -111,4 +111,12 @@ main > .card { margin-top: 16px; }
 .about li { margin-bottom: 8px; }
 code { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; font-size: 0.92em; }
 footer { margin-top: 32px; color: var(--text-secondary); font-size: 13px; }
-.tile[hidden] { display: none; }
+
+/* analyst notes */
+.notes .card p { margin: 6px 0 0; font-size: 14px; }
+.notes .card .tags { margin-top: 10px; color: var(--text-secondary); font-size: 12px; }
+.notes ul { margin: 8px 0 0; padding-left: 18px; font-size: 14px; }
+.notes li { margin-bottom: 6px; }
+.kpis .tile[hidden] { display: none; }
+.kpis:has(#t-attacks24[hidden]) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 860px) { .kpis:has(#t-attacks24[hidden]) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

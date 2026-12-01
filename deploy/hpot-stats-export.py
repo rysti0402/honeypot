@@ -16,14 +16,16 @@ OUT = os.environ.get("HPOT_STATS_OUT", "/var/lib/hpot-stats/stats.json")
 NOT_ATTACKS = ["Suricata", "P0f", "Fatt", "NGINX"]   # sensors and T-Pot's own web UI, not honeypot hits
 WINDOW = "now-30d/h"
 SENSOR_NOISE = ["SURICATA AF-PACKET truncated packet", "SURICATA IPv4 truncated packet"]
-# traffic FROM these is the honeypot answering (RDP/VNC banners, ICMP unreachable) or admin traffic through the
-# VPS (Grafana, stats fetch), never an attack: honeypot tunnel IP, VPS tunnel IP, public IP
-OWN_IPS = ["10.99.0.2", "10.99.0.1", "193.239.237.167"]
-# rules that merely reference a CVE while flagging ordinary traffic (connection requests, banners, scans,
-# reputation lists); CVE figures count only the remaining, exploit-type rules
-NON_EXPLOIT_PREFIXES = ["ET INFO", "GPL INFO", "ET POLICY", "GPL POLICY", "ET SCAN", "GPL SCAN", "ET DROP",
-                        "ET CINS", "ET COMPROMISED", "ET TOR", "ET DSHIELD", "SURICATA", "GPL MISC", "GPL ICMP",
-                        "ET HUNTING"]
+# Suricata's HOME_NET in T-Pot. Alerts whose source is in here are the honeypot's own replies (RDP/VNC server
+# responses and the like), not something an attacker sent, so they stay out of the public alert figures.
+PRIVATE_NETS = ["10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16"]
+# Informational rule families: they tag ordinary protocol use (e.g. a plain RDP login request cites CVE-2001-0540),
+# so a CVE on one of these is not an exploit attempt. The CVE chart skips them.
+INFO_PREFIXES = ["ET INFO", "GPL INFO", "ET POLICY", "GPL POLICY", "ET REMOTE_ACCESS", "ET DELETED", "GPL DELETED",
+                 # scans, reputation lists and decoder events cite CVEs without being exploit attempts either
+                 "ET SCAN", "GPL SCAN", "ET DROP", "ET CINS", "ET COMPROMISED", "ET TOR", "ET DSHIELD", "SURICATA",
+                 "GPL MISC", "GPL ICMP", "ET HUNTING"]
+PUBLIC_IP = "193.239.237.167"    # the VPS front door; traffic from it is the honeypot setup, not an attacker
 TOP = 10
 errors = []
 
@@ -65,15 +67,11 @@ def since(gte):
     return {"range": {"@timestamp": {"gte": gte, "lte": NOW.isoformat()}}}
 
 
-TYPE = SRC = None
-
-
-def not_own():
-    return [{"terms": {SRC: OWN_IPS}}] if SRC else []
+TYPE = None
 
 
 def attacks(gte, *extra):
-    return {"bool": {"filter": [since(gte), *extra], "must_not": [{"terms": {TYPE: NOT_ATTACKS}}, *not_own()]}}
+    return {"bool": {"filter": [since(gte), *extra], "must_not": [{"terms": {TYPE: NOT_ATTACKS}}]}}
 
 
 def of_type(t, gte, *extra):
@@ -110,6 +108,18 @@ def terms(query, name, size=TOP, clean=None):
     return sorted(([k, v] for k, v in merged.items()), key=lambda kv: -kv[1])[:size]
 
 
+def from_home_net():
+    """Query matching alerts sent BY the honeypot (source address in HOME_NET), or None without a src_ip field."""
+    f = field("src_ip")
+    if not f:
+        return None
+    if set(_caps.get(f, {})) == {"ip"}:     # ip-typed field: CIDR terms work directly
+        return {"terms": {f: PRIVATE_NETS + [PUBLIC_IP + "/32"]}}
+    return {"bool": {"minimum_should_match": 1, "should": [     # keyword-typed fallback
+        {"prefix": {f: "10."}}, {"prefix": {f: "192.168."}}, {"term": {f: PUBLIC_IP}},
+        {"regexp": {f: "172\\.(1[6-9]|2[0-9]|3[01])\\..*"}}]}}
+
+
 def count(query):
     return search(query)["hits"]["total"]["value"]
 
@@ -133,15 +143,20 @@ def main():
     TYPE = field("type")
     if not TYPE:
         sys.exit("no 'type' field in logstash-* yet; is T-Pot logging?")
-    global SRC
-    SRC = field("src_ip")
     alert = [{"term": {field("event_type") or "event_type": "alert"}}]
     sig = field("alert.signature")
     if sig:    # capture artifacts (GRO super-packets on wg0), not attacks: keep them out of every alert figure
         alert.append({"bool": {"must_not": {"terms": {sig: SENSOR_NOISE}}}})
-    if SRC:    # only alerts on traffic sent BY attackers, not the honeypot's replies or admin traffic
-        alert.append({"bool": {"must_not": not_own()}})
-    exploit = [{"bool": {"must_not": [{"prefix": {sig: p}} for p in NON_EXPLOIT_PREFIXES]}}] if sig else []
+    own = from_home_net()
+    if own:
+        try:    # probe once: a mapping surprise must not take every alert figure down with it
+            count(of_type("Suricata", "now-1h", own))
+        except Exception as e:
+            errors.append(f"home_net filter disabled: {type(e).__name__}: {e}"[:200])
+            own = None
+    replies = alert + [own] if own else None            # the honeypot answering attackers
+    if own:                                              # keep only traffic arriving at the honeypot
+        alert = alert + [{"bool": {"must_not": own}}]
     stats = {"generated": NOW.isoformat(), "window_days": 30}
     totals = {}
     section("attacks_30d", lambda: count(attacks(WINDOW)), totals)
@@ -150,6 +165,8 @@ def main():
     section("countries_30d", lambda: cardinality(attacks(WINDOW), "geoip.country_name"), totals)
     section("suricata_alerts_30d", lambda: count(of_type("Suricata", WINDOW, *alert)), totals)
     section("suricata_alerts_24h", lambda: count(of_type("Suricata", "now-24h", *alert)), totals)
+    if replies:
+        section("suricata_replies_30d", lambda: count(of_type("Suricata", WINDOW, *replies)), totals)
     if field("eventid"):
         logins = {"terms": {field("eventid"): ["cowrie.login.failed", "cowrie.login.success"]}}
         section("logins_30d", lambda: count(of_type("Cowrie", WINDOW, logins)), totals)
@@ -180,16 +197,17 @@ def main():
     section("categories", lambda: terms(q, "alert.category"), sur)
     section("severity", lambda: sorted(terms(q, "alert.severity", 5), key=lambda kv: kv[0]), sur)
 
-    qx = of_type("Suricata", WINDOW, *alert, *exploit)   # exploit-type rules only
-
     def cves():
+        qx = q
+        if sig:     # exploit-type rules only: informational rules cite CVEs for ordinary protocol use
+            qx = {"bool": {"filter": [q], "must_not": [{"prefix": {sig: p}} for p in INFO_PREFIXES]}}
         for name in ("alert.cve_id", "alert.metadata.cve"):
             if field(name):
                 # CAN- is the pre-2002 candidate name of the same CVE id
                 return terms(qx, name, clean=lambda k: re.sub(r"^CAN-", "CVE-", k.strip().upper()))
         tally = {}     # fall back to CVE ids written in the signature names
-        for sig, n in terms(qx, "alert.signature", 500):
-            for c in set(re.findall(r"CVE[-_ ]?\d{4}[-_ ]\d{4,7}", sig, re.I)):
+        for sig_name, n in terms(qx, "alert.signature", 500):
+            for c in set(re.findall(r"CVE[-_ ]?\d{4}[-_ ]\d{4,7}", sig_name, re.I)):
                 c = re.sub(r"[-_ ]", "-", c.upper())
                 tally[c] = tally.get(c, 0) + n
         return sorted(([k, v] for k, v in tally.items()), key=lambda kv: -kv[1])[:TOP]

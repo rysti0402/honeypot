@@ -146,7 +146,7 @@ function timelineTable(points) {
   const sc = el("div", "scroll"), t = el("table"), head = el("tr");
   head.append(el("th", null, "Hour"), el("th", null, "Attacks"));
   t.append(head);
-  for (const [ts, v] of (points || []).slice().reverse()) {
+  for (const [ts, v] of (trimLeading(points) || []).slice().reverse()) {
     const tr = el("tr");
     tr.append(el("td", null, hourFmt.format(new Date(ts))), el("td", null, fmt(v)));
     t.append(tr);
@@ -174,10 +174,17 @@ function render(d) {
   $("k-logins").textContent = fmtTile(t.logins_30d);
   $("k-alerts").textContent = fmtTile(t.suricata_alerts_30d);
 
-  // while collection is younger than the windows, say so instead of showing duplicate "24 h" / "30 days" figures
-  const age = d.since ? Date.now() - new Date(d.since) : Infinity;
-  if (age < 30 * 86400e3) $("l-attacks30").textContent = `Attacks since collection began (${new Date(d.since).toLocaleDateString()})`;
-  $("t-attacks24").hidden = age < 86400e3;
+  // while the honeypot is younger than the window, say so instead of implying 30 days of data
+  const ageH = d.since ? (new Date(d.generated) - new Date(d.since)) / 3600e3 : Infinity;
+  if (ageH < 30 * 24) {
+    const day = new Date(d.since).toLocaleDateString(undefined, { month: "short", day: "numeric" });
+    $("l-attacks30").textContent = `Attacks since ${day}`;
+  }
+  $("t-attacks24").hidden = ageH < 25;     // until day 2 it would just repeat the headline number
+  if (t.suricata_replies_30d) {
+    $("replies-note").textContent = ` Alerts on the honeypot's own replies (${fmt(t.suricata_replies_30d)}, such as` +
+      " RDP and VNC server responses) are left out, so every figure here is traffic arriving at the honeypot.";
+  }
 
   const gen = new Date(d.generated);
   $("updated").textContent = `Updated ${ago(d.generated)} (${gen.toLocaleString()})` +
