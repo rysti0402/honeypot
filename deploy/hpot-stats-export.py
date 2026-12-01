@@ -15,6 +15,7 @@ INDEX = "logstash-*"
 OUT = os.environ.get("HPOT_STATS_OUT", "/var/lib/hpot-stats/stats.json")
 NOT_ATTACKS = ["Suricata", "P0f", "Fatt", "NGINX"]   # sensors and T-Pot's own web UI, not honeypot hits
 WINDOW = "now-30d/h"
+SENSOR_NOISE = ["SURICATA AF-PACKET truncated packet", "SURICATA IPv4 truncated packet"]
 TOP = 10
 errors = []
 
@@ -121,6 +122,9 @@ def main():
     if not TYPE:
         sys.exit("no 'type' field in logstash-* yet; is T-Pot logging?")
     alert = [{"term": {field("event_type") or "event_type": "alert"}}]
+    sig = field("alert.signature")
+    if sig:    # capture artifacts (GRO super-packets on wg0), not attacks: keep them out of every alert figure
+        alert.append({"bool": {"must_not": {"terms": {sig: SENSOR_NOISE}}}})
     stats = {"generated": NOW.isoformat(), "window_days": 30}
     totals = {}
     section("attacks_30d", lambda: count(attacks(WINDOW)), totals)
