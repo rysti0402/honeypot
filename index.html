@@ -19,8 +19,8 @@
   </header>
 
   <section class="kpis" aria-label="Headline numbers">
-    <div class="tile hero"><span class="label">Attacks, last 30 days</span><span class="value" id="k-attacks30">–</span></div>
-    <div class="tile"><span class="label">Attacks, last 24 hours</span><span class="value" id="k-attacks24">–</span></div>
+    <div class="tile hero"><span class="label" id="l-attacks30">Attacks, last 30 days</span><span class="value" id="k-attacks30">–</span></div>
+    <div class="tile" id="t-attacks24"><span class="label">Attacks, last 24 hours</span><span class="value" id="k-attacks24">–</span></div>
     <div class="tile"><span class="label">Unique source IPs</span><span class="value" id="k-ips">–</span></div>
     <div class="tile"><span class="label">Countries</span><span class="value" id="k-countries">–</span></div>
     <div class="tile"><span class="label">SSH/Telnet login attempts</span><span class="value" id="k-logins">–</span></div>
@@ -44,10 +44,12 @@
   </div>
 
   <h2 class="section-title">Suricata IDS</h2>
-  <p class="section-sub">Network intrusion detection on all honeypot traffic, using the Emerging Threats ruleset. Last 30 days.</p>
+  <p class="section-sub">Network intrusion detection on all honeypot traffic, using the Emerging Threats ruleset. Last 30 days.
+    Only traffic sent by attackers is counted. The honeypot's own replies (RDP and VNC banners, ICMP unreachable),
+    admin traffic and packet-capture artifacts are excluded.</p>
   <div class="grid">
     <section class="card wide"><h2>Top alert signatures</h2><p class="sub">The Suricata rules that fired most</p><ol class="bars" id="signatures"></ol></section>
-    <section class="card"><h2>CVEs targeted</h2><p class="sub">Known vulnerabilities that attackers tried to exploit</p><ol class="bars mono" id="cves"></ol></section>
+    <section class="card"><h2>CVEs in exploit alerts</h2><p class="sub">Exploit-type rules only. Informational, scan and reputation rules that merely reference a CVE are left out.</p><ol class="bars mono" id="cves"></ol></section>
     <section class="card"><h2>Alert categories</h2><p class="sub">Suricata classification</p><ol class="bars" id="categories"></ol></section>
     <section class="card wide"><h2>Alert severity</h2><p class="sub">1 is the most severe</p><ol class="bars" id="severity"></ol></section>
   </div>

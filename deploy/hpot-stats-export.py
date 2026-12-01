@@ -16,6 +16,14 @@ OUT = os.environ.get("HPOT_STATS_OUT", "/var/lib/hpot-stats/stats.json")
 NOT_ATTACKS = ["Suricata", "P0f", "Fatt", "NGINX"]   # sensors and T-Pot's own web UI, not honeypot hits
 WINDOW = "now-30d/h"
 SENSOR_NOISE = ["SURICATA AF-PACKET truncated packet", "SURICATA IPv4 truncated packet"]
+# traffic FROM these is the honeypot answering (RDP/VNC banners, ICMP unreachable) or admin traffic through the
+# VPS (Grafana, stats fetch), never an attack: honeypot tunnel IP, VPS tunnel IP, public IP
+OWN_IPS = ["10.99.0.2", "10.99.0.1", "193.239.237.167"]
+# rules that merely reference a CVE while flagging ordinary traffic (connection requests, banners, scans,
+# reputation lists); CVE figures count only the remaining, exploit-type rules
+NON_EXPLOIT_PREFIXES = ["ET INFO", "GPL INFO", "ET POLICY", "GPL POLICY", "ET SCAN", "GPL SCAN", "ET DROP",
+                        "ET CINS", "ET COMPROMISED", "ET TOR", "ET DSHIELD", "SURICATA", "GPL MISC", "GPL ICMP",
+                        "ET HUNTING"]
 TOP = 10
 errors = []
 
@@ -57,11 +65,15 @@ def since(gte):
     return {"range": {"@timestamp": {"gte": gte, "lte": NOW.isoformat()}}}
 
 
-TYPE = None
+TYPE = SRC = None
+
+
+def not_own():
+    return [{"terms": {SRC: OWN_IPS}}] if SRC else []
 
 
 def attacks(gte, *extra):
-    return {"bool": {"filter": [since(gte), *extra], "must_not": [{"terms": {TYPE: NOT_ATTACKS}}]}}
+    return {"bool": {"filter": [since(gte), *extra], "must_not": [{"terms": {TYPE: NOT_ATTACKS}}, *not_own()]}}
 
 
 def of_type(t, gte, *extra):
@@ -121,10 +133,15 @@ def main():
     TYPE = field("type")
     if not TYPE:
         sys.exit("no 'type' field in logstash-* yet; is T-Pot logging?")
+    global SRC
+    SRC = field("src_ip")
     alert = [{"term": {field("event_type") or "event_type": "alert"}}]
     sig = field("alert.signature")
     if sig:    # capture artifacts (GRO super-packets on wg0), not attacks: keep them out of every alert figure
         alert.append({"bool": {"must_not": {"terms": {sig: SENSOR_NOISE}}}})
+    if SRC:    # only alerts on traffic sent BY attackers, not the honeypot's replies or admin traffic
+        alert.append({"bool": {"must_not": not_own()}})
+    exploit = [{"bool": {"must_not": [{"prefix": {sig: p}} for p in NON_EXPLOIT_PREFIXES]}}] if sig else []
     stats = {"generated": NOW.isoformat(), "window_days": 30}
     totals = {}
     section("attacks_30d", lambda: count(attacks(WINDOW)), totals)
@@ -163,13 +180,15 @@ def main():
     section("categories", lambda: terms(q, "alert.category"), sur)
     section("severity", lambda: sorted(terms(q, "alert.severity", 5), key=lambda kv: kv[0]), sur)
 
+    qx = of_type("Suricata", WINDOW, *alert, *exploit)   # exploit-type rules only
+
     def cves():
         for name in ("alert.cve_id", "alert.metadata.cve"):
             if field(name):
                 # CAN- is the pre-2002 candidate name of the same CVE id
-                return terms(q, name, clean=lambda k: re.sub(r"^CAN-", "CVE-", k.strip().upper()))
+                return terms(qx, name, clean=lambda k: re.sub(r"^CAN-", "CVE-", k.strip().upper()))
         tally = {}     # fall back to CVE ids written in the signature names
-        for sig, n in terms(q, "alert.signature", 500):
+        for sig, n in terms(qx, "alert.signature", 500):
             for c in set(re.findall(r"CVE[-_ ]?\d{4}[-_ ]\d{4,7}", sig, re.I)):
                 c = re.sub(r"[-_ ]", "-", c.upper())
                 tally[c] = tally.get(c, 0) + n

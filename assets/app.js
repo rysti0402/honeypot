@@ -174,6 +174,11 @@ function render(d) {
   $("k-logins").textContent = fmtTile(t.logins_30d);
   $("k-alerts").textContent = fmtTile(t.suricata_alerts_30d);
 
+  // while collection is younger than the windows, say so instead of showing duplicate "24 h" / "30 days" figures
+  const age = d.since ? Date.now() - new Date(d.since) : Infinity;
+  if (age < 30 * 86400e3) $("l-attacks30").textContent = `Attacks since collection began (${new Date(d.since).toLocaleDateString()})`;
+  $("t-attacks24").hidden = age < 86400e3;
+
   const gen = new Date(d.generated);
   $("updated").textContent = `Updated ${ago(d.generated)} (${gen.toLocaleString()})` +
     (d.since ? ` · collecting since ${new Date(d.since).toLocaleDateString()}` : "");
