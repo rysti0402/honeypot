@@ -1,22 +1,18 @@
 {
- "generated": "2026-12-02T05:50:21+00:00",
+ "generated": "2026-12-02T06:50:21+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 208549,
-  "attacks_24h": 111009,
-  "unique_ips_30d": 8063,
-  "countries_30d": 93,
-  "suricata_alerts_30d": 94545,
-  "suricata_alerts_24h": 46070,
-  "suricata_replies_30d": 34354,
-  "logins_30d": 9638
+  "attacks_30d": 212351,
+  "attacks_24h": 109251,
+  "unique_ips_30d": 8148,
+  "countries_30d": 94,
+  "suricata_alerts_30d": 98383,
+  "suricata_alerts_24h": 47903,
+  "suricata_replies_30d": 35025,
+  "logins_30d": 9720
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1795582800000,
-   0
-  ],
   [
    1795586400000,
    0
@@ -687,29 +683,33 @@
   ],
   [
    1796187600000,
-   6349
+   6898
+  ],
+  [
+   1796191200000,
+   3253
   ]
  ],
  "honeypots": [
   [
    "Cowrie",
-   57389
+   57981
   ],
   [
    "Honeytrap",
-   57324
+   57921
   ],
   [
    "Sentrypeer",
-   42841
+   43969
   ],
   [
    "Dionaea",
-   20591
+   21277
   ],
   [
    "RDPHoneypot",
-   16859
+   17537
   ],
   [
    "Heralding",
@@ -717,35 +717,35 @@
   ],
   [
    "Honeyaml",
-   3607
+   3703
   ],
   [
    "Tanner",
-   1349
+   1352
   ],
   [
    "H0neytr4p",
-   668
+   670
   ],
   [
    "Adbhoney",
-   551
+   558
   ],
   [
    "Redishoneypot",
-   466
+   472
   ],
   [
    "ConPot",
-   344
+   347
   ],
   [
    "Ciscoasa",
-   244
+   247
   ],
   [
    "Mailoney",
-   122
+   123
   ],
   [
    "Miniprint",
@@ -771,15 +771,15 @@
  "countries": [
   [
    "United States",
-   46432
+   46747
   ],
   [
    "United Kingdom",
-   28814
+   28820
   ],
   [
    "Germany",
-   13000
+   13332
   ],
   [
    "Seychelles",
@@ -787,15 +787,15 @@
   ],
   [
    "Philippines",
-   8770
+   9288
   ],
   [
    "Bangladesh",
-   8309
+   8648
   ],
   [
    "China",
-   7944
+   8176
   ],
   [
    "Azerbaijan",
@@ -803,11 +803,11 @@
   ],
   [
    "France",
-   6800
+   7044
   ],
   [
    "Bulgaria",
-   5768
+   5889
   ]
  ],
  "networks": [
@@ -817,23 +817,23 @@
   ],
   [
    "Banatsync Srl",
-   17986
+   17990
   ],
   [
    "Alsycon B.V.",
    9992
   ],
   [
-   "DigitalOcean, LLC",
-   8462
+   "Husam A. H. Hijazi",
+   8858
   ],
   [
-   "Husam A. H. Hijazi",
-   8344
+   "DigitalOcean, LLC",
+   8473
   ],
   [
    "MEVSPACE sp. z o.o.",
-   8126
+   8188
   ],
   [
    "IONOS SE",
@@ -841,7 +841,7 @@
   ],
   [
    "Google LLC",
-   6809
+   7100
   ],
   [
    "HostPapa",
@@ -849,25 +849,25 @@
   ],
   [
    "Rashedur Rahman t/a Onesky Communications Limited.",
-   3641
+   3803
   ]
  ],
  "ports": [
   [
    5060,
-   42841
+   43969
   ],
   [
    445,
-   18036
+   18049
   ],
   [
    3389,
-   16859
+   17537
   ],
   [
    22,
-   7895
+   7967
   ],
   [
    5900,
@@ -875,11 +875,11 @@
   ],
   [
    3000,
-   3538
+   3633
   ],
   [
    23,
-   1935
+   1972
   ],
   [
    80,
@@ -887,22 +887,22 @@
   ],
   [
    2121,
-   931
+   932
   ],
   [
    1433,
-   674
+   704
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "ET INFO RDP connection request",
-    14114
+    14580
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    14110
+    14576
    ],
    [
     "GPL INFO VNC server response",
@@ -910,97 +910,97 @@
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    4374
+    4475
+   ],
+   [
+    "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
+    4060
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    3093
+    3208
    ],
    [
     "GPL ICMP Destination Unreachable Port Unreachable",
     2614
    ],
    [
-    "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
-    2358
-   ],
-   [
     "ET SCAN NMAP -sS window 1024",
-    2106
+    2149
    ],
    [
     "SURICATA STREAM Packet with broken ack",
-    1953
+    2042
    ],
    [
     "ET INFO SSH session in progress on Expected Port",
-    1904
+    1941
    ]
   ],
   "categories": [
    [
     "Misc activity",
-    37210
+    37874
    ],
    [
     "Generic Protocol Command Decode",
-    23418
+    24318
    ],
    [
     "Misc Attack",
-    22203
-   ],
-   [
-    "Attempted Information Leak",
-    5459
+    22537
    ],
    [
     "Attempted Administrator Privilege Gain",
-    4224
+    6025
+   ],
+   [
+    "Attempted Information Leak",
+    5534
    ],
    [
     "Potentially Bad Traffic",
-    1044
+    1079
    ],
    [
     "Detection of a Network Scan",
-    299
+    311
    ],
    [
     "Attempted Denial of Service",
-    213
+    217
    ],
    [
     "Unknown Traffic",
-    117
+    118
    ],
    [
     "Web Application Attack",
-    68
+    70
    ]
   ],
   "severity": [
    [
     1,
-    4357
+    6164
    ],
    [
     2,
-    29094
+    29546
    ],
    [
     3,
-    61094
+    62673
    ]
   ],
   "cves": [
    [
     "CVE-2002-0013",
-    374
+    375
    ],
    [
     "CVE-2012-0152",
-    196
+    200
    ],
    [
     "CVE-2025-30208",
@@ -1008,7 +1008,7 @@
    ],
    [
     "CVE-2002-1149",
-    46
+    48
    ],
    [
     "CVE-2002-0953",
@@ -1040,7 +1040,7 @@
   "usernames": [
    [
     "root",
-    4136
+    4192
    ],
    [
     "enable",
@@ -1048,7 +1048,7 @@
    ],
    [
     "admin",
-    739
+    748
    ],
    [
     "ubuntu",
@@ -1086,39 +1086,39 @@
    ],
    [
     "123456",
-    306
+    308
    ],
    [
     "123",
-    157
+    159
    ],
    [
     "1234",
-    136
+    138
    ],
    [
     "root",
-    102
+    103
    ],
    [
     "password",
     94
    ],
    [
-    "12345",
-    87
+    "12345678",
+    90
    ],
    [
-    "12345678",
-    87
+    "12345",
+    89
    ],
    [
     "admin",
-    65
+    67
    ],
    [
-    "1",
-    55
+    "123456789",
+    56
    ]
   ],
   "commands": [
@@ -1136,23 +1136,23 @@
    ],
    [
     "cd ~; chattr -ia .ssh; lockr -ia .ssh",
-    210
+    213
    ],
    [
     "lockr -ia .ssh",
-    210
+    213
    ],
    [
     "uname -m",
-    193
+    197
    ],
    [
     "cat /proc/cpuinfo | grep model | grep name | wc -l",
-    136
+    137
    ],
    [
     "uname",
-    135
+    136
    ],
    [
     "(uname; uname -m; cat /proc/cpuinfo | grep name | head -n 1 | awk '{print $4,$5,$6,$7,$8,\u2026",
