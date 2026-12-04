@@ -1,22 +1,18 @@
 {
- "generated": "2026-12-04T22:50:12+00:00",
+ "generated": "2026-12-04T23:50:12+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 520859,
-  "attacks_24h": 102769,
-  "unique_ips_30d": 13427,
+  "attacks_30d": 524689,
+  "attacks_24h": 102997,
+  "unique_ips_30d": 13496,
   "countries_30d": 120,
-  "suricata_alerts_30d": 320827,
-  "suricata_alerts_24h": 69200,
-  "suricata_replies_30d": 105648,
-  "logins_30d": 21956
+  "suricata_alerts_30d": 323722,
+  "suricata_alerts_24h": 69614,
+  "suricata_replies_30d": 106364,
+  "logins_30d": 22166
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1795816800000,
-   0
-  ],
   [
    1795820400000,
    0
@@ -687,53 +683,57 @@
   ],
   [
    1796421600000,
-   5189
+   6132
+  ],
+  [
+   1796425200000,
+   2887
   ]
  ],
  "honeypots": [
   [
    "Cowrie",
-   128501
+   129628
   ],
   [
    "Honeytrap",
-   118958
+   119698
   ],
   [
    "Sentrypeer",
-   108360
+   108787
   ],
   [
    "RDPHoneypot",
-   97266
+   98105
   ],
   [
    "Dionaea",
-   41758
+   41787
   ],
   [
    "Heralding",
-   10198
+   10823
   ],
   [
    "Honeyaml",
-   6692
+   6696
   ],
   [
    "Tanner",
-   3457
+   3469
   ],
   [
    "H0neytr4p",
-   1506
+   1517
   ],
   [
    "ConPot",
-   931
+   934
   ],
   [
    "Redishoneypot",
-   819
+   822
   ],
   [
    "Adbhoney",
@@ -741,7 +741,7 @@
   ],
   [
    "Ciscoasa",
-   461
+   463
   ],
   [
    "Wordpot",
@@ -757,11 +757,11 @@
   ],
   [
    "Dicompot",
-   92
+   99
   ],
   [
    "Ipphoney",
-   69
+   70
   ],
   [
    "Medpot",
@@ -771,53 +771,53 @@
  "countries": [
   [
    "United States",
-   110651
+   111575
   ],
   [
    "Bulgaria",
-   67663
+   68480
   ],
   [
    "United Kingdom",
-   37349
+   37601
   ],
   [
    "Bangladesh",
-   31273
+   31333
   ],
   [
    "Philippines",
-   30339
+   30353
   ],
   [
    "Germany",
-   27974
+   28052
   ],
   [
    "The Netherlands",
-   21400
+   21569
   ],
   [
    "China",
-   17155
+   17827
   ],
   [
    "Panama",
-   14907
+   15020
   ],
   [
    "France",
-   13242
+   13285
   ]
  ],
  "networks": [
   [
    "Banatsync Srl",
-   57148
+   57898
   ],
   [
    "MEVSPACE sp. z o.o.",
-   38454
+   38492
   ],
   [
    "Hydra Communications Ltd",
@@ -825,7 +825,7 @@
   ],
   [
    "Husam A. H. Hijazi",
-   29817
+   29821
   ],
   [
    "Alsycon B.V.",
@@ -837,11 +837,11 @@
   ],
   [
    "Flyservers S.A.",
-   14903
+   15016
   ],
   [
    "Google LLC",
-   14784
+   14848
   ],
   [
    "DigitalOcean, LLC",
@@ -855,31 +855,31 @@
  "ports": [
   [
    5060,
-   108360
+   108787
   ],
   [
    3389,
-   97266
+   98105
   ],
   [
    445,
-   31829
+   31835
   ],
   [
    22,
-   19501
+   19708
   ],
   [
    5900,
    9197
   ],
   [
-   3000,
-   6550
+   5038,
+   6663
   ],
   [
-   5038,
-   6365
+   3000,
+   6553
   ],
   [
    1433,
@@ -887,22 +887,22 @@
   ],
   [
    80,
-   3897
+   3909
   ],
   [
    23,
-   3554
+   3571
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "ET INFO RDP connection request",
-    65768
+    66376
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    65747
+    66355
    ],
    [
     "GPL INFO VNC server response",
@@ -914,53 +914,53 @@
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    13807
+    13977
    ],
    [
     "ET HUNTING RDP Authentication Bypass Attempt",
-    13689
+    13727
    ],
    [
     "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
-    13543
+    13617
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    10186
+    10294
    ],
    [
     "SURICATA STREAM Packet with broken ack",
-    8881
+    8933
    ],
    [
     "GPL ICMP Destination Unreachable Port Unreachable",
-    5830
+    5860
    ]
   ],
   "categories": [
    [
     "Misc activity",
-    112884
+    113691
    ],
    [
     "Generic Protocol Command Decode",
-    109179
+    110114
    ],
    [
     "Misc Attack",
-    45561
+    45896
    ],
    [
     "Attempted Administrator Privilege Gain",
-    33234
+    33289
    ],
    [
     "Attempted Information Leak",
-    12475
+    13198
    ],
    [
     "Potentially Bad Traffic",
-    3401
+    3410
    ],
    [
     "Unknown Traffic",
@@ -968,11 +968,11 @@
    ],
    [
     "Detection of a Network Scan",
-    869
+    872
    ],
    [
     "Attempted Denial of Service",
-    656
+    681
    ],
    [
     "Information Leak",
@@ -982,25 +982,25 @@
   "severity": [
    [
     1,
-    33553
+    33608
    ],
    [
     2,
-    62480
+    63573
    ],
    [
     3,
-    224794
+    226541
    ]
   ],
   "cves": [
    [
     "CVE-2002-0013",
-    612
+    623
    ],
    [
     "CVE-2012-0152",
-    588
+    613
    ],
    [
     "CVE-2002-1149",
@@ -1040,11 +1040,11 @@
   "usernames": [
    [
     "root",
-    9555
+    9643
    ],
    [
     "admin",
-    1553
+    1562
    ],
    [
     "enable",
@@ -1052,27 +1052,27 @@
    ],
    [
     "ubuntu",
-    479
+    483
    ],
    [
     "user",
-    348
+    352
    ],
    [
     "deploy",
-    293
+    296
    ],
    [
     "test",
-    188
+    189
    ],
    [
     "guest",
-    114
+    115
    ],
    [
     "administrator",
-    112
+    113
    ],
    [
     "claude",
@@ -1086,39 +1086,39 @@
    ],
    [
     "123456",
-    904
+    912
    ],
    [
     "123",
-    460
+    466
    ],
    [
     "1234",
-    420
+    425
    ],
    [
     "root",
-    285
+    288
    ],
    [
     "12345678",
-    265
+    270
    ],
    [
     "12345",
-    249
+    254
    ],
    [
     "password",
-    238
+    241
    ],
    [
     "admin",
-    214
+    216
    ],
    [
     "1",
-    174
+    177
    ]
   ],
   "commands": [
@@ -1136,15 +1136,15 @@
    ],
    [
     "uname -m",
-    301
+    302
    ],
    [
     "cd ~; chattr -ia .ssh; lockr -ia .ssh",
-    298
+    299
    ],
    [
     "lockr -ia .ssh",
-    298
+    299
    ],
    [
     "}",
@@ -1152,15 +1152,15 @@
    ],
    [
     "cat /proc/cpuinfo | grep model | grep name | wc -l",
-    162
+    163
    ],
    [
     "uname -a",
-    162
+    163
    ],
    [
     "uname",
-    161
+    162
    ]
   ]
  },
