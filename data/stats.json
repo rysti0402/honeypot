@@ -1,22 +1,18 @@
 {
- "generated": "2026-12-07T15:50:07+00:00",
+ "generated": "2026-12-07T16:50:07+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 802420,
-  "attacks_24h": 97566,
-  "unique_ips_30d": 17155,
+  "attacks_30d": 805507,
+  "attacks_24h": 92308,
+  "unique_ips_30d": 17220,
   "countries_30d": 136,
-  "suricata_alerts_30d": 532428,
-  "suricata_alerts_24h": 73140,
-  "suricata_replies_30d": 171721,
-  "logins_30d": 32229
+  "suricata_alerts_30d": 534406,
+  "suricata_alerts_24h": 71052,
+  "suricata_replies_30d": 172450,
+  "logins_30d": 32317
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1796050800000,
-   3807
-  ],
   [
    1796054400000,
    4051
@@ -687,33 +683,37 @@
   ],
   [
    1796655600000,
-   3402
+   3915
+  ],
+  [
+   1796659200000,
+   2574
   ]
  ],
  "honeypots": [
   [
    "Cowrie",
-   191520
+   192014
   ],
   [
    "RDPHoneypot",
-   187947
+   188932
   ],
   [
    "Honeytrap",
-   170485
+   170867
   ],
   [
    "Sentrypeer",
-   150737
+   151244
   ],
   [
    "Dionaea",
-   66532
+   67171
   ],
   [
    "Heralding",
-   10988
+   10991
   ],
   [
    "Honeyaml",
@@ -721,11 +721,11 @@
   ],
   [
    "Tanner",
-   5919
+   5928
   ],
   [
    "H0neytr4p",
-   2606
+   2612
   ],
   [
    "Redishoneypot",
@@ -733,23 +733,23 @@
   ],
   [
    "ConPot",
-   1379
+   1383
   ],
   [
    "Ciscoasa",
-   993
+   999
   ],
   [
    "Adbhoney",
-   988
+   992
   ],
   [
    "Miniprint",
-   537
+   579
   ],
   [
    "Mailoney",
-   454
+   456
   ],
   [
    "Wordpot",
@@ -757,11 +757,11 @@
   ],
   [
    "Dicompot",
-   166
+   169
   ],
   [
    "Ipphoney",
-   134
+   135
   ],
   [
    "Medpot",
@@ -771,11 +771,11 @@
  "countries": [
   [
    "United States",
-   182714
+   183084
   ],
   [
    "Bulgaria",
-   120725
+   121100
   ],
   [
    "Philippines",
@@ -783,41 +783,41 @@
   ],
   [
    "United Kingdom",
-   42888
+   42919
   ],
   [
    "Bangladesh",
-   42197
+   42605
   ],
   [
    "Germany",
-   31641
+   31684
   ],
   [
    "The Netherlands",
-   28841
+   29411
   ],
   [
    "Russia",
-   26451
+   26464
   ],
   [
    "China",
-   26123
+   26137
   ],
   [
    "France",
-   17413
+   17457
   ]
  ],
  "networks": [
   [
-   "Banatsync Srl",
-   82440
+   "MEVSPACE sp. z o.o.",
+   82565
   ],
   [
-   "MEVSPACE sp. z o.o.",
-   82190
+   "Banatsync Srl",
+   82441
   ],
   [
    "Husam A. H. Hijazi",
@@ -833,7 +833,7 @@
   ],
   [
    "Google LLC",
-   24140
+   24248
   ],
   [
    "Alsycon B.V.",
@@ -841,11 +841,11 @@
   ],
   [
    "Rashedur Rahman t/a Onesky Communications Limited.",
-   17163
+   17334
   ],
   [
    "DigitalOcean, LLC",
-   16262
+   16272
   ],
   [
    "IONOS SE",
@@ -855,19 +855,19 @@
  "ports": [
   [
    3389,
-   187947
+   188932
   ],
   [
    5060,
-   150737
+   151244
   ],
   [
    445,
-   49401
+   50016
   ],
   [
    22,
-   29468
+   29512
   ],
   [
    5038,
@@ -883,26 +883,26 @@
   ],
   [
    1433,
-   7016
+   7017
   ],
   [
    80,
-   6407
+   6416
   ],
   [
    23,
-   5242
+   5296
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "ET INFO RDP connection request",
-    117418
+    117872
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    117389
+    117841
    ],
    [
     "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
@@ -910,15 +910,15 @@
    ],
    [
     "ET HUNTING RDP Authentication Bypass Attempt",
-    24901
+    24954
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    23119
+    23338
    ],
    [
     "GPL INFO VNC server response",
-    21227
+    21285
    ],
    [
     "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
@@ -926,41 +926,41 @@
    ],
    [
     "SURICATA STREAM Packet with broken ack",
-    16854
+    16875
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    16142
+    16212
    ],
    [
     "GPL ICMP Destination Unreachable Port Unreachable",
-    13951
+    14109
    ]
   ],
   "categories": [
    [
     "Generic Protocol Command Decode",
-    189650
+    190365
    ],
    [
     "Misc activity",
-    185512
+    186303
    ],
    [
     "Misc Attack",
-    67094
+    67388
    ],
    [
     "Attempted Administrator Privilege Gain",
-    58479
+    58561
    ],
    [
     "Attempted Information Leak",
-    19743
+    19810
    ],
    [
     "Potentially Bad Traffic",
-    5560
+    5567
    ],
    [
     "Unknown Traffic",
@@ -968,35 +968,35 @@
    ],
    [
     "Detection of a Network Scan",
-    1298
+    1311
    ],
    [
     "Attempted Denial of Service",
-    1124
+    1130
    ],
    [
     "Not Suspicious Traffic",
-    186
+    187
    ]
   ],
   "severity": [
    [
     1,
-    58906
+    58988
    ],
    [
     2,
-    94057
+    94433
    ],
    [
     3,
-    379465
+    380985
    ]
   ],
   "cves": [
    [
     "CVE-2012-0152",
-    1056
+    1062
    ],
    [
     "CVE-2002-0013",
@@ -1008,7 +1008,7 @@
    ],
    [
     "CVE-2019-11500",
-    126
+    130
    ],
    [
     "CVE-2025-30208",
@@ -1040,11 +1040,11 @@
   "usernames": [
    [
     "root",
-    14013
+    14073
    ],
    [
     "admin",
-    2126
+    2136
    ],
    [
     "enable",
@@ -1075,14 +1075,14 @@
     164
    ],
    [
-    "administrator",
+    "oracle",
     162
    ]
   ],
   "passwords": [
    [
     "123456",
-    1352
+    1355
    ],
    [
     "linuxshell",
@@ -1094,7 +1094,7 @@
    ],
    [
     "1234",
-    605
+    606
    ],
    [
     "12345678",
@@ -1110,11 +1110,11 @@
    ],
    [
     "password",
-    343
+    344
    ],
    [
     "admin",
-    338
+    339
    ],
    [
     "1",
@@ -1124,11 +1124,11 @@
   "commands": [
    [
     "system",
-    2100
+    2102
    ],
    [
     "sh",
-    1054
+    1055
    ],
    [
     "ls /home; /bin/busybox BOTNET",
@@ -1136,7 +1136,7 @@
    ],
    [
     "echo",
-    640
+    648
    ],
    [
     "cd ~; chattr -ia .ssh; lockr -ia .ssh",
@@ -1151,12 +1151,12 @@
     335
    ],
    [
-    "}",
+    "uname -a",
     204
    ],
    [
-    "uname -a",
-    203
+    "}",
+    204
    ],
    [
     "cat /proc/cpuinfo | grep model | grep name | wc -l",
