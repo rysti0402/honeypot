@@ -1,22 +1,18 @@
 {
- "generated": "2026-12-08T06:50:07+00:00",
+ "generated": "2026-12-08T07:50:07+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 860461,
-  "attacks_24h": 91406,
-  "unique_ips_30d": 18947,
+  "attacks_30d": 864825,
+  "attacks_24h": 92948,
+  "unique_ips_30d": 19087,
   "countries_30d": 139,
-  "suricata_alerts_30d": 590393,
-  "suricata_alerts_24h": 83821,
-  "suricata_replies_30d": 186986,
-  "logins_30d": 34993
+  "suricata_alerts_30d": 595211,
+  "suricata_alerts_24h": 85513,
+  "suricata_replies_30d": 187690,
+  "logins_30d": 35162
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1796104800000,
-   5622
-  ],
   [
    1796108400000,
    4906
@@ -687,29 +683,33 @@
   ],
   [
    1796709600000,
-   4022
+   5054
+  ],
+  [
+   1796713200000,
+   3332
   ]
  ],
  "honeypots": [
   [
    "RDPHoneypot",
-   208672
+   209868
   ],
   [
    "Cowrie",
-   207117
+   207964
   ],
   [
    "Honeytrap",
-   177820
+   178420
   ],
   [
    "Sentrypeer",
-   158284
+   158774
   ],
   [
    "Dionaea",
-   71222
+   72408
   ],
   [
    "Heralding",
@@ -717,23 +717,23 @@
   ],
   [
    "Honeyaml",
-   9676
+   9678
   ],
   [
    "Tanner",
-   6736
+   6746
   ],
   [
    "H0neytr4p",
-   2777
+   2781
   ],
   [
    "Redishoneypot",
-   1634
+   1637
   ],
   [
    "ConPot",
-   1469
+   1474
   ],
   [
    "Adbhoney",
@@ -745,7 +745,7 @@
   ],
   [
    "Miniprint",
-   669
+   690
   ],
   [
    "Mailoney",
@@ -771,15 +771,15 @@
  "countries": [
   [
    "United States",
-   195588
+   195906
   ],
   [
    "Bulgaria",
-   131271
+   132032
   ],
   [
    "Bangladesh",
-   48491
+   48910
   ],
   [
    "Philippines",
@@ -787,37 +787,37 @@
   ],
   [
    "United Kingdom",
-   43346
+   43390
   ],
   [
    "Germany",
-   33277
+   33627
   ],
   [
    "The Netherlands",
-   29930
+   29936
   ],
   [
    "Russia",
-   28852
+   28864
   ],
   [
    "China",
-   26863
+   26881
   ],
   [
    "France",
-   18280
+   18308
   ]
  ],
  "networks": [
   [
    "MEVSPACE sp. z o.o.",
-   92344
+   93102
   ],
   [
    "Banatsync Srl",
-   88964
+   88965
   ],
   [
    "Husam A. H. Hijazi",
@@ -833,7 +833,7 @@
   ],
   [
    "Google LLC",
-   26289
+   26487
   ],
   [
    "Alsycon B.V.",
@@ -841,11 +841,11 @@
   ],
   [
    "Rashedur Rahman t/a Onesky Communications Limited.",
-   19855
+   20037
   ],
   [
    "DigitalOcean, LLC",
-   16771
+   16798
   ],
   [
    "Flyservers S.A.",
@@ -855,19 +855,19 @@
  "ports": [
   [
    3389,
-   208672
+   209868
   ],
   [
    5060,
-   158284
+   158774
   ],
   [
    445,
-   53541
+   54700
   ],
   [
    22,
-   32000
+   32137
   ],
   [
    5038,
@@ -875,7 +875,7 @@
   ],
   [
    3000,
-   9449
+   9451
   ],
   [
    5900,
@@ -883,7 +883,7 @@
   ],
   [
    80,
-   7242
+   7252
   ],
   [
    1433,
@@ -891,76 +891,76 @@
   ],
   [
    23,
-   5771
+   5801
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "ET INFO RDP connection request",
-    134682
+    135511
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    134648
+    135477
    ],
    [
     "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
-    32744
+    34754
    ],
    [
     "ET HUNTING RDP Authentication Bypass Attempt",
-    26567
+    26647
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    25650
+    25680
    ],
    [
     "GPL INFO VNC server response",
-    22103
+    22163
    ],
    [
     "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
-    21494
+    21502
    ],
    [
     "SURICATA STREAM Packet with broken ack",
-    19164
+    19327
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    17614
+    17720
    ],
    [
     "GPL ICMP Destination Unreachable Port Unreachable",
-    16419
+    16574
    ]
   ],
   "categories": [
    [
     "Generic Protocol Command Decode",
-    213017
+    214089
    ],
    [
     "Misc activity",
-    208360
+    209528
    ],
    [
     "Misc Attack",
-    72009
+    72350
    ],
    [
     "Attempted Administrator Privilege Gain",
-    63366
+    65479
    ],
    [
     "Attempted Information Leak",
-    21034
+    21132
    ],
    [
     "Potentially Bad Traffic",
-    5929
+    5933
    ],
    [
     "Unknown Traffic",
@@ -968,35 +968,35 @@
    ],
    [
     "Detection of a Network Scan",
-    1407
+    1412
    ],
    [
     "Attempted Denial of Service",
-    1192
+    1196
    ],
    [
     "Not Suspicious Traffic",
-    221
+    227
    ]
   ],
   "severity": [
    [
     1,
-    63817
+    65935
    ],
    [
     2,
-    100752
+    101201
    ],
    [
     3,
-    425824
+    428075
    ]
   ],
   "cves": [
    [
     "CVE-2012-0152",
-    1124
+    1128
    ],
    [
     "CVE-2002-0013",
@@ -1040,11 +1040,11 @@
   "usernames": [
    [
     "root",
-    15059
+    15074
    ],
    [
     "admin",
-    2310
+    2325
    ],
    [
     "enable",
@@ -1063,6 +1063,10 @@
     437
    ],
    [
+    "imapuxiandar",
+    313
+   ],
+   [
     "test",
     296
    ],
@@ -1071,18 +1075,14 @@
     215
    ],
    [
-    "imapuxiandar",
-    196
-   ],
-   [
-    "debian",
-    176
+    "administrator",
+    180
    ]
   ],
   "passwords": [
    [
     "123456",
-    1466
+    1469
    ],
    [
     "linuxshell",
@@ -1094,7 +1094,7 @@
    ],
    [
     "1234",
-    655
+    658
    ],
    [
     "12345678",
@@ -1102,7 +1102,7 @@
    ],
    [
     "root",
-    416
+    418
    ],
    [
     "12345",
@@ -1110,11 +1110,11 @@
    ],
    [
     "password",
-    381
+    382
    ],
    [
     "admin",
-    363
+    366
    ],
    [
     "1",
@@ -1124,11 +1124,11 @@
   "commands": [
    [
     "system",
-    2122
+    2124
    ],
    [
     "sh",
-    1065
+    1066
    ],
    [
     "ls /home; /bin/busybox BOTNET",
@@ -1156,7 +1156,7 @@
    ],
    [
     "uname -a",
-    209
+    210
    ],
    [
     "cat /proc/cpuinfo | grep model | grep name | wc -l",
