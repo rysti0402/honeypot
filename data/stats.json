@@ -1,22 +1,18 @@
 {
- "generated": "2026-12-09T12:50:06+00:00",
+ "generated": "2026-12-09T13:50:16+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 1008104,
-  "attacks_24h": 122434,
-  "unique_ips_30d": 25652,
+  "attacks_30d": 1017469,
+  "attacks_24h": 127887,
+  "unique_ips_30d": 25715,
   "countries_30d": 139,
-  "suricata_alerts_30d": 684787,
-  "suricata_alerts_24h": 71301,
-  "suricata_replies_30d": 211743,
-  "logins_30d": 37752
+  "suricata_alerts_30d": 686849,
+  "suricata_alerts_24h": 71065,
+  "suricata_replies_30d": 212099,
+  "logins_30d": 37823
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1796212800000,
-   4498
-  ],
   [
    1796216400000,
    4515
@@ -687,29 +683,33 @@
   ],
   [
    1796817600000,
-   8373
+   9998
+  ],
+  [
+   1796821200000,
+   7740
   ]
  ],
  "honeypots": [
   [
    "RDPHoneypot",
-   240476
-  ],
-  [
-   "Cowrie",
-   223196
+   240910
   ],
   [
    "Sentrypeer",
-   223101
+   230654
+  ],
+  [
+   "Cowrie",
+   223630
   ],
   [
    "Honeytrap",
-   193425
+   194267
   ],
   [
    "Dionaea",
-   86422
+   86502
   ],
   [
    "Honeyaml",
@@ -721,11 +721,11 @@
   ],
   [
    "Tanner",
-   7951
+   7959
   ],
   [
    "H0neytr4p",
-   3087
+   3090
   ],
   [
    "Redishoneypot",
@@ -733,7 +733,7 @@
   ],
   [
    "ConPot",
-   1609
+   1612
   ],
   [
    "Ciscoasa",
@@ -741,11 +741,11 @@
   ],
   [
    "Adbhoney",
-   1123
+   1127
   ],
   [
    "Wordpot",
-   838
+   840
   ],
   [
    "Miniprint",
@@ -753,7 +753,7 @@
   ],
   [
    "Mailoney",
-   596
+   597
   ],
   [
    "Dicompot",
@@ -761,7 +761,7 @@
   ],
   [
    "Ipphoney",
-   165
+   166
   ],
   [
    "Medpot",
@@ -771,53 +771,57 @@
  "countries": [
   [
    "United States",
-   209876
+   211089
   ],
   [
    "Bulgaria",
-   140574
+   140724
   ],
   [
    "Bangladesh",
-   60025
+   60431
   ],
   [
    "Philippines",
-   47959
-  ],
-  [
-   "United Kingdom",
-   43884
+   47961
   ],
   [
    "Sweden",
-   37707
+   44247
+  ],
+  [
+   "United Kingdom",
+   43892
   ],
   [
    "Germany",
-   36039
+   36095
   ],
   [
    "Russia",
-   35277
+   35315
   ],
   [
    "The Netherlands",
-   34746
+   34996
   ],
   [
    "Vietnam",
-   32013
+   32117
   ]
  ],
  "networks": [
   [
    "MEVSPACE sp. z o.o.",
-   101138
+   101170
   ],
   [
    "Banatsync Srl",
    89515
+  ],
+  [
+   "PVDataNet AB",
+   44234
   ],
   [
    "Husam A. H. Hijazi",
@@ -828,20 +832,16 @@
    37985
   ],
   [
-   "PVDataNet AB",
-   37694
-  ],
-  [
    "Hydra Communications Ltd",
    34350
   ],
   [
    "Google LLC",
-   30104
+   30146
   ],
   [
    "Rashedur Rahman t/a Onesky Communications Limited.",
-   24734
+   24901
   ],
   [
    "Alsycon B.V.",
@@ -855,23 +855,23 @@
  "ports": [
   [
    3389,
-   240476
+   240910
   ],
   [
    5060,
-   223101
+   230654
   ],
   [
    445,
-   66770
+   66818
   ],
   [
    22,
-   34509
+   34574
   ],
   [
    5038,
-   24672
+   24971
   ],
   [
    3000,
@@ -883,84 +883,84 @@
   ],
   [
    80,
-   8836
+   8846
   ],
   [
    1433,
-   7250
+   7210
   ],
   [
    23,
-   6318
+   6334
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "ET INFO RDP connection request",
-    156731
+    156953
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    156691
+    156909
    ],
    [
     "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
     38025
    ],
    [
-    "ET HUNTING RDP Authentication Bypass Attempt",
-    30258
+    "SURICATA STREAM Packet with invalid timestamp",
+    30519
    ],
    [
-    "SURICATA STREAM Packet with invalid timestamp",
-    30090
+    "ET HUNTING RDP Authentication Bypass Attempt",
+    30299
    ],
    [
     "GPL INFO VNC server response",
-    25537
+    25599
    ],
    [
     "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
-    23642
+    23716
    ],
    [
     "SURICATA STREAM Packet with broken ack",
-    23019
+    23027
    ],
    [
     "GPL ICMP Destination Unreachable Port Unreachable",
-    21637
+    21850
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    19832
+    19911
    ]
   ],
   "categories": [
    [
     "Generic Protocol Command Decode",
-    247857
+    248673
    ],
    [
     "Misc activity",
-    243388
+    244020
    ],
    [
     "Misc Attack",
-    81987
+    82330
    ],
    [
     "Attempted Administrator Privilege Gain",
-    72907
+    72970
    ],
    [
     "Attempted Information Leak",
-    23423
+    23491
    ],
    [
     "Potentially Bad Traffic",
-    6700
+    6704
    ],
    [
     "Unknown Traffic",
@@ -968,39 +968,39 @@
    ],
    [
     "Attempted Denial of Service",
-    2016
+    2142
    ],
    [
     "Detection of a Network Scan",
-    1572
+    1577
    ],
    [
     "Potential Corporate Privacy Violation",
-    272
+    274
    ]
   ],
   "severity": [
    [
     1,
-    73529
+    73594
    ],
    [
     2,
-    114795
+    115337
    ],
    [
     3,
-    496463
+    497918
    ]
   ],
   "cves": [
    [
     "CVE-2012-0152",
-    1268
+    1274
    ],
    [
     "CVE-2002-0013",
-    1214
+    1218
    ],
    [
     "CVE-2002-1149",
@@ -1040,11 +1040,11 @@
   "usernames": [
    [
     "root",
-    16448
+    16482
    ],
    [
     "admin",
-    2537
+    2539
    ],
    [
     "enable",
@@ -1056,7 +1056,7 @@
    ],
    [
     "user",
-    617
+    629
    ],
    [
     "deploy",
@@ -1064,7 +1064,7 @@
    ],
    [
     "test",
-    368
+    373
    ],
    [
     "imapuxiandar",
@@ -1082,7 +1082,7 @@
   "passwords": [
    [
     "123456",
-    1551
+    1552
    ],
    [
     "linuxshell",
@@ -1094,15 +1094,15 @@
    ],
    [
     "1234",
-    704
+    705
    ],
    [
     "root",
-    476
+    477
    ],
    [
     "admin",
-    444
+    445
    ],
    [
     "password",
@@ -1136,7 +1136,7 @@
    ],
    [
     "echo",
-    884
+    888
    ],
    [
     "cd ~; chattr -ia .ssh; lockr -ia .ssh",
@@ -1144,7 +1144,7 @@
    ],
    [
     "lockr -ia .ssh",
-    347
+    346
    ],
    [
     "uname -m",
@@ -1152,15 +1152,15 @@
    ],
    [
     "[ -f /.dockerenv ]",
-    221
+    222
    ],
    [
     "cat /run/systemd/container 2 > /dev/null",
-    221
+    222
    ],
    [
     "echo -",
-    221
+    222
    ]
   ]
  },
