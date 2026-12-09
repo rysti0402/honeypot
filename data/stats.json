@@ -1,22 +1,18 @@
 {
- "generated": "2026-12-09T14:50:16+00:00",
+ "generated": "2026-12-09T15:50:06+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 1028045,
-  "attacks_24h": 133725,
-  "unique_ips_30d": 26061,
+  "attacks_30d": 1033728,
+  "attacks_24h": 135039,
+  "unique_ips_30d": 26272,
   "countries_30d": 139,
-  "suricata_alerts_30d": 689173,
-  "suricata_alerts_24h": 70424,
-  "suricata_replies_30d": 212367,
-  "logins_30d": 37901
+  "suricata_alerts_30d": 691375,
+  "suricata_alerts_24h": 69437,
+  "suricata_replies_30d": 212731,
+  "logins_30d": 37945
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1796220000000,
-   3788
-  ],
   [
    1796223600000,
    6436
@@ -687,65 +683,69 @@
   ],
   [
    1796824800000,
-   9298
+   10801
+  ],
+  [
+   1796828400000,
+   4180
   ]
  ],
  "honeypots": [
   [
    "RDPHoneypot",
-   241186
+   241603
   ],
   [
    "Sentrypeer",
-   237275
+   241396
   ],
   [
    "Cowrie",
-   224119
+   224335
   ],
   [
    "Honeytrap",
-   196542
+   197277
   ],
   [
    "Dionaea",
-   87347
+   87376
   ],
   [
    "Honeyaml",
-   11043
+   11139
   ],
   [
    "Heralding",
-   11019
+   11021
   ],
   [
    "Tanner",
-   7978
+   7995
   ],
   [
    "H0neytr4p",
-   3095
+   3103
   ],
   [
    "Redishoneypot",
-   1912
+   1918
   ],
   [
    "ConPot",
-   1618
-  ],
-  [
-   "Ciscoasa",
-   1130
+   1627
   ],
   [
    "Adbhoney",
-   1127
+   1147
+  ],
+  [
+   "Ciscoasa",
+   1132
   ],
   [
    "Wordpot",
-   840
+   841
   ],
   [
    "Miniprint",
@@ -753,7 +753,7 @@
   ],
   [
    "Mailoney",
-   597
+   598
   ],
   [
    "Dicompot",
@@ -761,7 +761,7 @@
   ],
   [
    "Ipphoney",
-   167
+   168
   ],
   [
    "Medpot",
@@ -771,49 +771,49 @@
  "countries": [
   [
    "United States",
-   212317
+   213470
   ],
   [
    "Bulgaria",
-   140770
+   140823
   ],
   [
    "Bangladesh",
-   60821
+   61221
   ],
   [
    "Sweden",
-   49342
+   51919
   ],
   [
    "Philippines",
-   47962
+   47963
   ],
   [
    "United Kingdom",
-   43904
+   43922
   ],
   [
    "Germany",
-   36141
-  ],
-  [
-   "Russia",
-   35319
+   36231
   ],
   [
    "The Netherlands",
-   35228
+   35457
+  ],
+  [
+   "Russia",
+   35321
   ],
   [
    "Vietnam",
-   32756
+   33440
   ]
  ],
  "networks": [
   [
    "MEVSPACE sp. z o.o.",
-   101194
+   101228
   ],
   [
    "Banatsync Srl",
@@ -821,7 +821,7 @@
   ],
   [
    "PVDataNet AB",
-   49329
+   51906
   ],
   [
    "Husam A. H. Hijazi",
@@ -837,11 +837,11 @@
   ],
   [
    "Google LLC",
-   30263
+   30364
   ],
   [
    "Rashedur Rahman t/a Onesky Communications Limited.",
-   25074
+   25245
   ],
   [
    "Alsycon B.V.",
@@ -849,33 +849,33 @@
   ],
   [
    "DigitalOcean, LLC",
-   19703
+   19719
   ]
  ],
  "ports": [
   [
    3389,
-   241186
+   241603
   ],
   [
    5060,
-   237275
+   241396
   ],
   [
    445,
-   67630
+   67636
   ],
   [
    22,
-   34626
+   34665
   ],
   [
    5038,
-   25265
+   25561
   ],
   [
    3000,
-   10789
+   10884
   ],
   [
    5900,
@@ -883,7 +883,7 @@
   ],
   [
    80,
-   8865
+   8883
   ],
   [
    1433,
@@ -891,18 +891,18 @@
   ],
   [
    23,
-   6366
+   6374
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "ET INFO RDP connection request",
-    157079
+    157301
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    157035
+    157257
    ],
    [
     "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
@@ -910,57 +910,57 @@
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    30912
+    31381
    ],
    [
     "ET HUNTING RDP Authentication Bypass Attempt",
-    30307
+    30352
    ],
    [
     "GPL INFO VNC server response",
-    25663
+    25725
    ],
    [
     "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
-    23718
+    23792
    ],
    [
     "SURICATA STREAM Packet with broken ack",
-    23038
+    23045
    ],
    [
     "GPL ICMP Destination Unreachable Port Unreachable",
-    22047
+    22281
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    19995
+    20094
    ]
   ],
   "categories": [
    [
     "Generic Protocol Command Decode",
-    249854
+    250846
    ],
    [
     "Misc activity",
-    244577
+    245204
    ],
    [
     "Misc Attack",
-    82658
+    83001
    ],
    [
     "Attempted Administrator Privilege Gain",
-    73009
+    73067
    ],
    [
     "Attempted Information Leak",
-    23557
+    23635
    ],
    [
     "Potentially Bad Traffic",
-    6747
+    6787
    ],
    [
     "Unknown Traffic",
@@ -968,11 +968,11 @@
    ],
    [
     "Attempted Denial of Service",
-    2239
+    2293
    ],
    [
     "Detection of a Network Scan",
-    1582
+    1587
    ],
    [
     "Potential Corporate Privacy Violation",
@@ -982,29 +982,29 @@
   "severity": [
    [
     1,
-    73633
+    73692
    ],
    [
     2,
-    115876
+    116394
    ],
    [
     3,
-    499664
+    501289
    ]
   ],
   "cves": [
    [
     "CVE-2012-0152",
-    1281
+    1287
    ],
    [
     "CVE-2002-0013",
-    1220
+    1228
    ],
    [
     "CVE-2002-1149",
-    214
+    215
    ],
    [
     "CVE-2019-11500",
@@ -1016,7 +1016,7 @@
    ],
    [
     "CVE-2002-0953",
-    40
+    41
    ],
    [
     "CVE-2003-0825",
@@ -1040,11 +1040,11 @@
   "usernames": [
    [
     "root",
-    16532
+    16554
    ],
    [
     "admin",
-    2545
+    2549
    ],
    [
     "enable",
@@ -1052,7 +1052,7 @@
    ],
    [
     "ubuntu",
-    853
+    854
    ],
    [
     "user",
@@ -1068,21 +1068,21 @@
    ],
    [
     "imapuxiandar",
-    317
+    318
+   ],
+   [
+    "user1",
+    217
    ],
    [
     "claude",
     211
-   ],
-   [
-    "user1",
-    206
    ]
   ],
   "passwords": [
    [
     "123456",
-    1554
+    1555
    ],
    [
     "linuxshell",
@@ -1094,7 +1094,7 @@
    ],
    [
     "1234",
-    708
+    709
    ],
    [
     "root",
@@ -1102,19 +1102,19 @@
    ],
    [
     "admin",
-    446
+    447
    ],
    [
     "password",
-    443
+    444
    ],
    [
     "12345678",
-    430
+    431
    ],
    [
     "12345",
-    392
+    393
    ],
    [
     "1",
