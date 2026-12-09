@@ -37,3 +37,4 @@ real attack traffic and refreshes every hour.
 | `data/stats.json` | the hourly data feed |
 | `deploy/install-vm.sh` | installs the exporter and its WireGuard-only HTTP endpoint in the T-Pot VM |
 | `deploy/install-vps.sh` | installs the hourly publisher on the VPS |
+| `.github/workflows/weekly-notes.yml`, `.github/scripts/weekly_notes.py` | every Monday, turns the exporter's this-week vs last-week block into template-written analyst notes in `data/weekly.json` |

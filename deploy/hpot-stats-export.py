@@ -8,7 +8,7 @@ Public-safe by construction: only counts and aggregates leave. No source IPs; IP
 attacker-typed strings (commands, usernames, passwords) are replaced with <ip> / <url>.
 """
 import json, os, re, sys, tempfile, urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 ES = os.environ.get("HPOT_ES", "http://127.0.0.1:64298")
 INDEX = "logstash-*"
@@ -62,20 +62,20 @@ def search(query, aggs=None):
 NOW = datetime.now(timezone.utc).replace(microsecond=0)
 
 
-def since(gte):
+def since(gte, lte=None):
     # every query stops at the same instant, so totals agree (24h never exceeds 30d) while logs keep arriving
-    return {"range": {"@timestamp": {"gte": gte, "lte": NOW.isoformat()}}}
+    return {"range": {"@timestamp": {"gte": gte, "lte": lte or NOW.isoformat()}}}
 
 
 TYPE = None
 
 
-def attacks(gte, *extra):
-    return {"bool": {"filter": [since(gte), *extra], "must_not": [{"terms": {TYPE: NOT_ATTACKS}}]}}
+def attacks(gte, *extra, lte=None):
+    return {"bool": {"filter": [since(gte, lte), *extra], "must_not": [{"terms": {TYPE: NOT_ATTACKS}}]}}
 
 
-def of_type(t, gte, *extra):
-    return {"bool": {"filter": [since(gte), {"term": {TYPE: t}}, *extra]}}
+def of_type(t, gte, *extra, lte=None):
+    return {"bool": {"filter": [since(gte, lte), {"term": {TYPE: t}}, *extra]}}
 
 
 IP4 = re.compile(r"\b(?:\d{1,3}\.){3}\d{1,3}(?::\d+)?\b")
@@ -197,7 +197,7 @@ def main():
     section("categories", lambda: terms(q, "alert.category"), sur)
     section("severity", lambda: sorted(terms(q, "alert.severity", 5), key=lambda kv: kv[0]), sur)
 
-    def cves():
+    def cves(q=q):
         qx = q
         if sig:     # exploit-type rules only: informational rules cite CVEs for ordinary protocol use
             qx = {"bool": {"filter": [q], "must_not": [{"prefix": {sig: p}} for p in INFO_PREFIXES]}}
@@ -222,6 +222,31 @@ def main():
     section("passwords", lambda: terms(of_type("Cowrie", WINDOW), "password", clean=cred), cow)
     section("commands", lambda: terms(of_type("Cowrie", WINDOW), "input", clean=scrub), cow)
     stats["cowrie"] = cow
+
+    # this week vs the week before, for the weekly analyst notes (.github/scripts/weekly_notes.py)
+    def week(start, end):
+        a, b = start.isoformat(), end.isoformat()
+        att, ql = attacks(a, lte=b), of_type("Suricata", a, *alert, lte=b)
+        cw = of_type("Cowrie", a, lte=b)
+        w = {"from": a, "to": b}
+        section("attacks", lambda: count(att), w)
+        section("unique_ips", lambda: cardinality(att, "src_ip"), w)
+        section("countries_n", lambda: cardinality(att, "geoip.country_name"), w)
+        section("alerts", lambda: count(ql), w)
+        if field("eventid"):
+            section("logins", lambda: count(of_type("Cowrie", a, logins, lte=b)), w)
+        section("honeypots", lambda: terms(att, "type", 25, clean=lambda k: k if k[:1].isupper() else ""), w)
+        section("ports", lambda: terms(att, "dest_port"), w)
+        section("countries", lambda: terms(att, "geoip.country_name"), w)
+        section("networks", lambda: terms(att, "geoip.as_org"), w)
+        section("signatures", lambda: terms(ql, "alert.signature"), w)
+        section("cves", lambda: cves(ql), w)
+        section("usernames", lambda: terms(cw, "username", clean=cred), w)
+        section("passwords", lambda: terms(cw, "password", clean=cred), w)
+        section("commands", lambda: terms(cw, "input", clean=scrub), w)
+        return w
+    wk = NOW - timedelta(days=7)
+    stats["weekly"] = {"this": week(wk, NOW), "prev": week(NOW - timedelta(days=14), wk)}
     stats["errors"] = errors
 
     os.makedirs(os.path.dirname(OUT), exist_ok=True)

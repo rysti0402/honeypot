@@ -209,6 +209,47 @@ function render(d) {
   bars("commands", c.commands, { unit: "times" });
 }
 
+// ---------- weekly notes (data/weekly.json, written by .github/scripts/weekly_notes.py) ----------
+const dateFmt = new Intl.DateTimeFormat(undefined, { month: "short", day: "numeric" });
+const span = (w) => `${dateFmt.format(new Date(w.from))} – ${dateFmt.format(new Date(w.to))}`;
+
+function noteCard(n) {
+  const card = el("section", "card"), p = el("p");
+  card.append(el("h2", null, n.title));
+  for (const seg of n.body || []) p.append(typeof seg === "string" ? document.createTextNode(seg) : el("code", null, seg.code));
+  card.append(p);
+  if (n.tags && n.tags.length) card.append(el("p", "tags", n.tags.join(" · ")));
+  return card;
+}
+
+function weekly(doc) {
+  const weeks = (doc && doc.weeks) || [];
+  if (!weeks.length) return;
+  const [cur, ...older] = weeks;
+  $("weekly-sub").textContent = `This week (${span(cur)}), compared with the week before. Written automatically every ` +
+    "Monday from the honeypot's data; the wording comes from fixed templates, not an AI." +
+    (cur.first_week ? " This is the first full week online, so there is no comparison yet." : "");
+  $("weekly-notes").replaceChildren(...cur.notes.map(noteCard));
+  if (older.length) {
+    const box = $("weekly-archive");
+    for (const w of older) {
+      const d = el("details", "week");
+      d.append(el("summary", null, span(w)));
+      const g = el("div", "grid notes");
+      g.append(...w.notes.map(noteCard));
+      d.append(g);
+      box.append(d);
+    }
+    $("weekly-older").hidden = false;
+  }
+  $("weekly").hidden = false;
+}
+
+fetch(`data/weekly.json?h=${Math.floor(Date.now() / 600000)}`, { cache: "no-cache" })
+  .then((r) => (r.ok ? r.json() : null))
+  .then(weekly)
+  .catch(() => {});
+
 let data = null;
 fetch(`data/stats.json?h=${Math.floor(Date.now() / 600000)}`, { cache: "no-cache" })
   .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })

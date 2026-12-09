@@ -120,3 +120,10 @@ footer { margin-top: 32px; color: var(--text-secondary); font-size: 13px; }
 .kpis .tile[hidden] { display: none; }
 .kpis:has(#t-attacks24[hidden]) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 @media (max-width: 860px) { .kpis:has(#t-attacks24[hidden]) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* weekly notes */
+.weekly { margin-bottom: 8px; }
+.notes-head { font-size: 16px; margin: 28px 0 2px; font-weight: 600; }
+.table-view .week { margin-top: 10px; }
+.table-view .week > summary { color: var(--text-primary); }
+.table-view .week .grid { margin-top: 10px; }
