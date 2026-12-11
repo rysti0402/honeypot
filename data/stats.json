@@ -1,22 +1,18 @@
 {
- "generated": "2026-12-11T13:50:07+00:00",
+ "generated": "2026-12-11T14:50:17+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 1196954,
-  "attacks_24h": 73523,
-  "unique_ips_30d": 28955,
+  "attacks_30d": 1202090,
+  "attacks_24h": 74619,
+  "unique_ips_30d": 29027,
   "countries_30d": 143,
-  "suricata_alerts_30d": 807022,
-  "suricata_alerts_24h": 50384,
-  "suricata_replies_30d": 245721,
-  "logins_30d": 42197
+  "suricata_alerts_30d": 814133,
+  "suricata_alerts_24h": 55236,
+  "suricata_replies_30d": 247918,
+  "logins_30d": 42264
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1796389200000,
-   3979
-  ],
   [
    1796392800000,
    3752
@@ -687,33 +683,37 @@
   ],
   [
    1796994000000,
-   3291
+   5340
+  ],
+  [
+   1796997600000,
+   3087
   ]
  ],
  "honeypots": [
   [
    "RDPHoneypot",
-   283690
+   286906
   ],
   [
    "Sentrypeer",
-   274832
+   275241
   ],
   [
    "Cowrie",
-   249023
+   249397
   ],
   [
    "Honeytrap",
-   244044
+   244920
   ],
   [
    "Dionaea",
-   97481
+   97562
   ],
   [
    "Honeyaml",
-   13124
+   13226
   ],
   [
    "Heralding",
@@ -721,11 +721,11 @@
   ],
   [
    "Tanner",
-   8937
+   8974
   ],
   [
    "H0neytr4p",
-   3706
+   3730
   ],
   [
    "Redishoneypot",
@@ -733,11 +733,11 @@
   ],
   [
    "ConPot",
-   1975
+   1980
   ],
   [
    "Ciscoasa",
-   1551
+   1553
   ],
   [
    "Adbhoney",
@@ -745,7 +745,7 @@
   ],
   [
    "Miniprint",
-   893
+   903
   ],
   [
    "Wordpot",
@@ -771,19 +771,19 @@
  "countries": [
   [
    "United States",
-   277537
+   278327
   ],
   [
    "Bulgaria",
-   143485
+   143532
   ],
   [
    "Bangladesh",
-   72415
+   72529
   ],
   [
    "Germany",
-   56804
+   56927
   ],
   [
    "Sweden",
@@ -795,25 +795,25 @@
   ],
   [
    "The Netherlands",
-   46080
+   46105
   ],
   [
    "United Kingdom",
-   45149
+   45175
   ],
   [
    "Russia",
-   41987
+   44374
   ],
   [
    "Vietnam",
-   38490
+   38492
   ]
  ],
  "networks": [
   [
    "MEVSPACE sp. z o.o.",
-   118979
+   119025
   ],
   [
    "Banatsync Srl",
@@ -833,7 +833,7 @@
   ],
   [
    "Google LLC",
-   37559
+   37694
   ],
   [
    "Hydra Communications Ltd",
@@ -845,37 +845,37 @@
   ],
   [
    "Nocix, LLC",
-   28549
+   28848
   ],
   [
    "Shesternin Vladimir Anatolievich",
-   24434
+   26815
   ]
  ],
  "ports": [
   [
    3389,
-   283690
+   286906
   ],
   [
    5060,
-   274832
+   275241
   ],
   [
    445,
-   72024
+   72029
   ],
   [
    5038,
-   38995
+   39294
   ],
   [
    22,
-   38760
+   38830
   ],
   [
    3000,
-   12804
+   12903
   ],
   [
    1433,
@@ -887,22 +887,22 @@
   ],
   [
    80,
-   9863
+   9900
   ],
   [
    23,
-   6927
+   6930
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "ET INFO RDP connection request",
-    177585
+    179741
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    177523
+    179679
    ],
    [
     "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
@@ -910,69 +910,69 @@
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    40565
+    40791
    ],
    [
     "ET HUNTING RDP Authentication Bypass Attempt",
-    33763
+    34675
    ],
    [
     "GPL INFO VNC server response",
-    31365
+    31429
    ],
    [
     "GPL ICMP Destination Unreachable Port Unreachable",
-    29677
-   ],
-   [
-    "ET DROP Dshield Block Listed Source group 1",
-    25506
+    29741
    ],
    [
     "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
-    25482
+    25728
+   ],
+   [
+    "ET DROP Dshield Block Listed Source group 1",
+    25631
    ],
    [
     "SURICATA STREAM Packet with broken ack",
-    25379
+    25574
    ]
   ],
   "categories": [
    [
     "Generic Protocol Command Decode",
-    289316
+    292245
    ],
    [
     "Misc activity",
-    283811
+    286291
    ],
    [
     "Misc Attack",
-    99642
+    100008
    ],
    [
     "Attempted Administrator Privilege Gain",
-    85884
+    86850
    ],
    [
     "Attempted Information Leak",
-    27420
+    27498
    ],
    [
     "Potentially Bad Traffic",
-    8855
+    8871
    ],
    [
     "Unknown Traffic",
-    5469
+    5723
    ],
    [
     "Attempted Denial of Service",
-    2496
+    2500
    ],
    [
     "Detection of a Network Scan",
-    2266
+    2281
    ],
    [
     "Potential Corporate Privacy Violation",
@@ -982,33 +982,33 @@
   "severity": [
    [
     1,
-    86655
+    87621
    ],
    [
     2,
-    139187
+    139653
    ],
    [
     3,
-    581180
+    586859
    ]
   ],
   "cves": [
    [
-    "CVE-2012-0152",
-    1488
+    "CVE-2002-0013",
+    1492
    ],
    [
-    "CVE-2002-0013",
-    1486
+    "CVE-2012-0152",
+    1492
    ],
    [
     "CVE-2002-1149",
-    241
+    242
    ],
    [
     "CVE-2019-11500",
-    200
+    201
    ],
    [
     "CVE-2025-30208",
@@ -1040,7 +1040,7 @@
   "usernames": [
    [
     "root",
-    17613
+    17622
    ],
    [
     "admin",
@@ -1056,7 +1056,7 @@
    ],
    [
     "user",
-    719
+    724
    ],
    [
     "deploy",
@@ -1064,7 +1064,7 @@
    ],
    [
     "test",
-    411
+    416
    ],
    [
     "imapuxiandar",
@@ -1076,13 +1076,13 @@
    ],
    [
     "claude",
-    255
+    257
    ]
   ],
   "passwords": [
    [
     "123456",
-    1720
+    1721
    ],
    [
     "linuxshell",
@@ -1094,7 +1094,7 @@
    ],
    [
     "1234",
-    791
+    794
    ],
    [
     "password",
@@ -1106,7 +1106,7 @@
    ],
    [
     "12345678",
-    503
+    504
    ],
    [
     "admin",
@@ -1114,7 +1114,7 @@
    ],
    [
     "12345",
-    435
+    436
    ],
    [
     "1",
@@ -1132,7 +1132,7 @@
    ],
    [
     "echo",
-    1020
+    1024
    ],
    [
     "ls /home; /bin/busybox BOTNET",
@@ -1140,27 +1140,27 @@
    ],
    [
     "cd ~; chattr -ia .ssh; lockr -ia .ssh",
-    365
+    366
    ],
    [
     "lockr -ia .ssh",
-    365
+    366
    ],
    [
     "uname -m",
-    362
+    363
    ],
    [
     "[ -f /.dockerenv ]",
-    255
+    256
    ],
    [
     "cat /run/systemd/container 2 > /dev/null",
-    255
+    256
    ],
    [
     "echo -",
-    255
+    256
    ]
   ]
  },
