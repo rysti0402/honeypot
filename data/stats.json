@@ -1,22 +1,18 @@
 {
- "generated": "2026-12-12T08:50:12+00:00",
+ "generated": "2026-12-12T09:50:10+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 1285684,
-  "attacks_24h": 104888,
-  "unique_ips_30d": 29677,
+  "attacks_30d": 1290484,
+  "attacks_24h": 107078,
+  "unique_ips_30d": 29698,
   "countries_30d": 144,
-  "suricata_alerts_30d": 858172,
-  "suricata_alerts_24h": 58889,
-  "suricata_replies_30d": 257970,
-  "logins_30d": 50370
+  "suricata_alerts_30d": 860450,
+  "suricata_alerts_24h": 59563,
+  "suricata_replies_30d": 258231,
+  "logins_30d": 50808
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1796457600000,
-   3192
-  ],
   [
    1796461200000,
    2824
@@ -687,33 +683,37 @@
   ],
   [
    1797062400000,
-   1860
+   2613
+  ],
+  [
+   1797066000000,
+   4044
   ]
  ],
  "honeypots": [
   [
    "RDPHoneypot",
-   297010
+   297260
   ],
   [
    "Cowrie",
-   290326
+   292548
   ],
   [
    "Sentrypeer",
-   280097
+   280367
   ],
   [
    "Honeytrap",
-   260811
+   261741
   ],
   [
    "Dionaea",
-   105196
+   106214
   ],
   [
    "Honeyaml",
-   14830
+   14834
   ],
   [
    "Heralding",
@@ -721,19 +721,19 @@
   ],
   [
    "Tanner",
-   10235
+   10264
   ],
   [
    "H0neytr4p",
-   4162
+   4184
   ],
   [
    "Redishoneypot",
-   2443
+   2465
   ],
   [
    "ConPot",
-   2163
+   2186
   ],
   [
    "Ciscoasa",
@@ -741,11 +741,11 @@
   ],
   [
    "Adbhoney",
-   1517
+   1523
   ],
   [
    "Miniprint",
-   932
+   933
   ],
   [
    "Wordpot",
@@ -771,53 +771,53 @@
  "countries": [
   [
    "United States",
-   324491
+   327218
   ],
   [
    "Bulgaria",
-   147593
+   147817
   ],
   [
    "Bangladesh",
-   74437
+   74548
   ],
   [
    "Germany",
-   59310
+   59418
   ],
   [
    "Sweden",
    52021
   ],
   [
+   "The Netherlands",
+   48120
+  ],
+  [
    "Philippines",
    47990
   ],
   [
-   "The Netherlands",
-   47934
-  ],
-  [
    "Russia",
-   46647
+   46688
   ],
   [
    "United Kingdom",
-   45594
+   45613
   ],
   [
    "Vietnam",
-   38970
+   38989
   ]
  ],
  "networks": [
   [
    "Banatsync Srl",
-   129802
+   131889
   ],
   [
    "MEVSPACE sp. z o.o.",
-   121887
+   122119
   ],
   [
    "PVDataNet AB",
@@ -829,19 +829,19 @@
   ],
   [
    "Google LLC",
-   40238
+   40341
   ],
   [
    "WholeSale Internet, Inc.",
    37985
   ],
   [
-   "Hydra Communications Ltd",
-   34350
+   "Nocix, LLC",
+   34380
   ],
   [
-   "Nocix, LLC",
-   34085
+   "Hydra Communications Ltd",
+   34350
   ],
   [
    "Rashedur Rahman t/a Onesky Communications Limited.",
@@ -855,35 +855,35 @@
  "ports": [
   [
    3389,
-   297010
+   297260
   ],
   [
    5060,
-   280097
+   280367
   ],
   [
    445,
-   74866
+   75852
   ],
   [
    22,
-   46511
+   46958
   ],
   [
    5038,
-   44537
+   44832
   ],
   [
    3000,
-   14482
+   14486
   ],
   [
    80,
-   11166
+   11195
   ],
   [
    1433,
-   10376
+   10382
   ],
   [
    5900,
@@ -891,18 +891,18 @@
   ],
   [
    23,
-   7180
+   7182
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "ET INFO RDP connection request",
-    187364
+    187590
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    187299
+    187525
    ],
    [
     "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
@@ -910,7 +910,7 @@
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    44239
+    44793
    ],
    [
     "ET HUNTING RDP Authentication Bypass Attempt",
@@ -918,15 +918,15 @@
    ],
    [
     "GPL INFO VNC server response",
-    33227
+    33305
    ],
    [
     "GPL ICMP Destination Unreachable Port Unreachable",
-    30766
+    30823
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    27764
+    27849
    ],
    [
     "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
@@ -934,33 +934,33 @@
    ],
    [
     "SURICATA STREAM Packet with broken ack",
-    26200
+    26215
    ]
   ],
   "categories": [
    [
     "Generic Protocol Command Decode",
-    306506
+    307340
    ],
    [
     "Misc activity",
-    303231
+    304114
    ],
    [
     "Misc Attack",
-    106467
+    106781
    ],
    [
     "Attempted Administrator Privilege Gain",
-    89998
+    90053
    ],
    [
     "Attempted Information Leak",
-    29393
+    29531
    ],
    [
     "Potentially Bad Traffic",
-    9409
+    9450
    ],
    [
     "Unknown Traffic",
@@ -968,29 +968,29 @@
    ],
    [
     "Attempted Denial of Service",
-    2587
+    2592
    ],
    [
     "Detection of a Network Scan",
-    2381
+    2385
    ],
    [
     "Potential Corporate Privacy Violation",
-    378
+    381
    ]
   ],
   "severity": [
    [
     1,
-    90862
+    90920
    ],
    [
     2,
-    148688
+    149187
    ],
    [
     3,
-    618622
+    620343
    ]
   ],
   "cves": [
@@ -1000,11 +1000,11 @@
    ],
    [
     "CVE-2012-0152",
-    1579
+    1584
    ],
    [
     "CVE-2002-1149",
-    259
+    260
    ],
    [
     "CVE-2019-11500",
@@ -1012,7 +1012,7 @@
    ],
    [
     "CVE-2025-30208",
-    116
+    117
    ],
    [
     "CVE-2002-0953",
@@ -1040,15 +1040,15 @@
   "usernames": [
    [
     "root",
-    20284
+    20457
    ],
    [
     "admin",
-    3068
+    3085
    ],
    [
     "ubuntu",
-    1235
+    1244
    ],
    [
     "enable",
@@ -1056,19 +1056,19 @@
    ],
    [
     "user",
-    941
+    947
    ],
    [
     "deploy",
-    621
+    628
    ],
    [
     "test",
-    547
+    551
    ],
    [
     "user1",
-    364
+    368
    ],
    [
     "imapuxiandar",
@@ -1076,21 +1076,21 @@
    ],
    [
     "claude",
-    321
+    326
    ]
   ],
   "passwords": [
    [
     "123456",
-    2168
+    2195
    ],
    [
     "123",
-    1028
+    1037
    ],
    [
     "1234",
-    998
+    1006
    ],
    [
     "linuxshell",
@@ -1098,27 +1098,27 @@
    ],
    [
     "password",
-    642
+    646
    ],
    [
     "12345678",
-    637
+    645
    ],
    [
     "root",
-    630
+    636
    ],
    [
     "admin",
-    564
+    566
    ],
    [
     "12345",
-    513
+    516
    ],
    [
     "1",
-    403
+    409
    ]
   ],
   "commands": [
