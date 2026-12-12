@@ -1,22 +1,18 @@
 {
- "generated": "2026-12-12T05:50:17+00:00",
+ "generated": "2026-12-12T06:50:26+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 1272397,
-  "attacks_24h": 98910,
-  "unique_ips_30d": 29588,
+  "attacks_30d": 1277029,
+  "attacks_24h": 100376,
+  "unique_ips_30d": 29638,
   "countries_30d": 144,
-  "suricata_alerts_30d": 850857,
-  "suricata_alerts_24h": 57965,
-  "suricata_replies_30d": 256784,
-  "logins_30d": 49241
+  "suricata_alerts_30d": 852974,
+  "suricata_alerts_24h": 57636,
+  "suricata_replies_30d": 257093,
+  "logins_30d": 49665
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1796446800000,
-   9470
-  ],
   [
    1796450400000,
    15317
@@ -683,37 +679,41 @@
   ],
   [
    1797048000000,
-   12307
+   12308
   ],
   [
    1797051600000,
-   8249
+   9276
+  ],
+  [
+   1797055200000,
+   3604
   ]
  ],
  "honeypots": [
   [
    "RDPHoneypot",
-   295738
+   296001
   ],
   [
    "Cowrie",
-   284901
+   286664
   ],
   [
    "Sentrypeer",
-   279392
+   279653
   ],
   [
    "Honeytrap",
-   258171
+   259186
   ],
   [
    "Dionaea",
-   102370
+   103480
   ],
   [
    "Honeyaml",
-   14611
+   14805
   ],
   [
    "Heralding",
@@ -721,11 +721,11 @@
   ],
   [
    "Tanner",
-   10147
+   10156
   ],
   [
    "H0neytr4p",
-   4129
+   4132
   ],
   [
    "Redishoneypot",
@@ -733,15 +733,15 @@
   ],
   [
    "ConPot",
-   2143
+   2145
   ],
   [
    "Ciscoasa",
-   1669
+   1673
   ],
   [
    "Adbhoney",
-   1509
+   1515
   ],
   [
    "Miniprint",
@@ -749,7 +749,7 @@
   ],
   [
    "Wordpot",
-   868
+   870
   ],
   [
    "Mailoney",
@@ -771,19 +771,19 @@
  "countries": [
   [
    "United States",
-   318267
+   320209
   ],
   [
    "Bulgaria",
-   147040
+   147271
   ],
   [
    "Bangladesh",
-   74160
+   74268
   ],
   [
    "Germany",
-   59043
+   59087
   ],
   [
    "Sweden",
@@ -795,15 +795,15 @@
   ],
   [
    "The Netherlands",
-   47401
+   47618
   ],
   [
    "Russia",
-   46623
+   46638
   ],
   [
    "United Kingdom",
-   45546
+   45564
   ],
   [
    "Vietnam",
@@ -813,11 +813,11 @@
  "networks": [
   [
    "Banatsync Srl",
-   125485
+   126589
   ],
   [
    "MEVSPACE sp. z o.o.",
-   121387
+   121587
   ],
   [
    "PVDataNet AB",
@@ -829,7 +829,7 @@
   ],
   [
    "Google LLC",
-   39793
+   39981
   ],
   [
    "WholeSale Internet, Inc.",
@@ -841,7 +841,7 @@
   ],
   [
    "Nocix, LLC",
-   33327
+   33626
   ],
   [
    "Rashedur Rahman t/a Onesky Communications Limited.",
@@ -855,35 +855,35 @@
  "ports": [
   [
    3389,
-   295738
+   296001
   ],
   [
    5060,
-   279392
+   279653
   ],
   [
    445,
-   72154
+   73192
   ],
   [
    22,
-   45507
+   45801
   ],
   [
    5038,
-   43777
+   44077
   ],
   [
    3000,
-   14269
+   14461
   ],
   [
    80,
-   11076
+   11087
   ],
   [
    1433,
-   10352
+   10369
   ],
   [
    5900,
@@ -891,18 +891,18 @@
   ],
   [
    23,
-   7137
+   7170
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "ET INFO RDP connection request",
-    186351
+    186589
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    186285
+    186523
    ],
    [
     "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
@@ -910,101 +910,101 @@
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    43380
+    43632
    ],
    [
     "ET HUNTING RDP Authentication Bypass Attempt",
-    36195
+    36205
    ],
    [
     "GPL INFO VNC server response",
-    32981
+    33077
    ],
    [
     "GPL ICMP Destination Unreachable Port Unreachable",
-    30622
+    30680
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    27420
+    27551
    ],
    [
     "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
-    26902
+    26904
    ],
    [
     "SURICATA STREAM Packet with broken ack",
-    26135
+    26144
    ]
   ],
   "categories": [
    [
     "Generic Protocol Command Decode",
-    304178
+    304746
    ],
    [
     "Misc activity",
-    300452
+    301403
    ],
    [
     "Misc Attack",
-    105465
+    105850
    ],
    [
     "Attempted Administrator Privilege Gain",
-    89266
+    89303
    ],
    [
     "Attempted Information Leak",
-    29136
+    29230
    ],
    [
     "Potentially Bad Traffic",
-    9285
+    9330
    ],
    [
     "Unknown Traffic",
-    6127
+    6143
    ],
    [
     "Attempted Denial of Service",
-    2574
+    2576
    ],
    [
     "Detection of a Network Scan",
-    2373
+    2376
    ],
    [
     "Potential Corporate Privacy Violation",
-    364
+    372
    ]
   ],
   "severity": [
    [
     1,
-    90085
+    90130
    ],
    [
     2,
-    147284
+    147816
    ],
    [
     3,
-    613488
+    615028
    ]
   ],
   "cves": [
    [
-    "CVE-2012-0152",
-    1566
+    "CVE-2002-0013",
+    1569
    ],
    [
-    "CVE-2002-0013",
-    1562
+    "CVE-2012-0152",
+    1568
    ],
    [
     "CVE-2002-1149",
-    256
+    258
    ],
    [
     "CVE-2019-11500",
@@ -1040,15 +1040,15 @@
   "usernames": [
    [
     "root",
-    19916
+    20039
    ],
    [
     "admin",
-    3024
+    3053
    ],
    [
     "ubuntu",
-    1179
+    1212
    ],
    [
     "enable",
@@ -1056,19 +1056,19 @@
    ],
    [
     "user",
-    894
+    928
    ],
    [
     "deploy",
-    604
+    609
    ],
    [
     "test",
-    511
+    535
    ],
    [
     "user1",
-    353
+    356
    ],
    [
     "imapuxiandar",
@@ -1076,17 +1076,17 @@
    ],
    [
     "claude",
-    313
+    315
    ]
   ],
   "passwords": [
    [
     "123456",
-    2105
+    2123
    ],
    [
     "123",
-    1001
+    1008
    ],
    [
     "linuxshell",
@@ -1094,41 +1094,41 @@
    ],
    [
     "1234",
-    968
+    982
    ],
    [
     "12345678",
-    620
+    631
    ],
    [
     "password",
-    619
+    631
    ],
    [
     "root",
-    614
+    621
    ],
    [
     "admin",
-    553
+    561
    ],
    [
     "12345",
-    506
+    507
    ],
    [
     "1",
-    390
+    395
    ]
   ],
   "commands": [
    [
     "system",
-    2192
+    2194
    ],
    [
     "sh",
-    1099
+    1101
    ],
    [
     "echo",
@@ -1148,7 +1148,7 @@
    ],
    [
     "uname -m",
-    368
+    366
    ],
    [
     "[ -f /.dockerenv ]",
