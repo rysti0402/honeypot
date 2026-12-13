@@ -1,22 +1,18 @@
 {
- "generated": "2026-12-13T17:50:03+00:00",
+ "generated": "2026-12-13T18:50:03+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 1448430,
-  "attacks_24h": 122465,
-  "unique_ips_30d": 35148,
+  "attacks_30d": 1456574,
+  "attacks_24h": 125334,
+  "unique_ips_30d": 35524,
   "countries_30d": 145,
-  "suricata_alerts_30d": 1048268,
-  "suricata_alerts_24h": 140901,
-  "suricata_replies_30d": 321340,
-  "logins_30d": 53310
+  "suricata_alerts_30d": 1056554,
+  "suricata_alerts_24h": 142980,
+  "suricata_replies_30d": 324059,
+  "logins_30d": 53383
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1796576400000,
-   3559
-  ],
   [
    1796580000000,
    3364
@@ -687,37 +683,41 @@
   ],
   [
    1797181200000,
-   3786
+   4572
+  ],
+  [
+   1797184800000,
+   7358
   ]
  ],
  "honeypots": [
   [
    "RDPHoneypot",
-   365192
+   368439
   ],
   [
    "Cowrie",
-   308010
+   310023
   ],
   [
    "Sentrypeer",
-   307569
+   308744
   ],
   [
    "Honeytrap",
-   294726
+   295669
   ],
   [
    "Dionaea",
-   111920
+   111975
   ],
   [
    "Honeyaml",
-   16769
+   16870
   ],
   [
    "Tanner",
-   13603
+   14184
   ],
   [
    "Heralding",
@@ -725,11 +725,11 @@
   ],
   [
    "H0neytr4p",
-   5388
+   5400
   ],
   [
    "Redishoneypot",
-   3005
+   3008
   ],
   [
    "ConPot",
@@ -741,7 +741,7 @@
   ],
   [
    "Adbhoney",
-   1706
+   1715
   ],
   [
    "Miniprint",
@@ -749,11 +749,11 @@
   ],
   [
    "Mailoney",
-   907
+   911
   ],
   [
    "Wordpot",
-   884
+   885
   ],
   [
    "Dicompot",
@@ -771,31 +771,31 @@
  "countries": [
   [
    "United States",
-   386729
+   389154
   ],
   [
    "Bulgaria",
-   156879
+   157117
   ],
   [
    "Bangladesh",
-   78108
+   78217
   ],
   [
    "Germany",
-   68168
+   69028
   ],
   [
    "The Netherlands",
-   55754
-  ],
-  [
-   "Russia",
-   54560
+   56475
   ],
   [
    "Vietnam",
-   53461
+   54765
+  ],
+  [
+   "Russia",
+   54590
   ],
   [
    "Sweden",
@@ -807,17 +807,17 @@
   ],
   [
    "United Kingdom",
-   46545
+   46557
   ]
  ],
  "networks": [
   [
    "Banatsync Srl",
-   133232
+   134643
   ],
   [
    "MEVSPACE sp. z o.o.",
-   128911
+   129115
   ],
   [
    "PVDataNet AB",
@@ -825,7 +825,7 @@
   ],
   [
    "Google LLC",
-   45575
+   45619
   ],
   [
    "Husam A. H. Hijazi",
@@ -833,15 +833,15 @@
   ],
   [
    "Nocix, LLC",
-   43777
+   44075
   ],
   [
    "OVH SAS",
-   42280
+   43658
   ],
   [
    "Flyservers S.A.",
-   38784
+   39123
   ],
   [
    "WholeSale Internet, Inc.",
@@ -849,37 +849,37 @@
   ],
   [
    "Shesternin Vladimir Anatolievich",
-   35018
+   35032
   ]
  ],
  "ports": [
   [
    3389,
-   365192
+   368439
   ],
   [
    5060,
-   307569
+   308744
   ],
   [
    445,
-   80287
+   80320
   ],
   [
    5038,
-   54268
+   54566
   ],
   [
    22,
-   49340
+   49414
   ],
   [
    3000,
-   16368
+   16466
   ],
   [
    80,
-   14559
+   15142
   ],
   [
    5900,
@@ -891,22 +891,22 @@
   ],
   [
    23,
-   7665
+   7674
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "ET INFO RDP connection request",
-    245983
+    248175
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    245912
+    248104
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    49828
+    50052
    ],
    [
     "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
@@ -914,53 +914,53 @@
    ],
    [
     "ET HUNTING RDP Authentication Bypass Attempt",
-    43594
+    43923
    ],
    [
     "GPL INFO VNC server response",
-    36410
-   ],
-   [
-    "GPL ICMP Destination Unreachable Port Unreachable",
-    32962
+    36480
    ],
    [
     "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
-    32951
+    33325
+   ],
+   [
+    "GPL ICMP Destination Unreachable Port Unreachable",
+    33026
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    31142
+    31216
    ],
    [
     "SURICATA STREAM Packet with broken ack",
-    28167
+    28466
    ]
   ],
   "categories": [
    [
     "Misc activity",
-    389415
+    393341
    ],
    [
     "Generic Protocol Command Decode",
-    381203
+    384631
    ],
    [
     "Misc Attack",
-    118507
+    118837
    ],
    [
     "Attempted Administrator Privilege Gain",
-    99898
+    100345
    ],
    [
     "Attempted Information Leak",
-    33627
+    33712
    ],
    [
     "Potentially Bad Traffic",
-    10261
+    10302
    ],
    [
     "Unknown Traffic",
@@ -968,43 +968,43 @@
    ],
    [
     "Detection of a Network Scan",
-    2976
+    2993
    ],
    [
     "Attempted Denial of Service",
-    2760
+    2764
    ],
    [
     "Not Suspicious Traffic",
-    1053
+    1054
    ]
   ],
   "severity": [
    [
     1,
-    100988
+    101439
    ],
    [
     2,
-    166089
+    166552
    ],
    [
     3,
-    781191
+    788563
    ]
   ],
   "cves": [
    [
     "CVE-2002-0013",
-    1764
+    1767
    ],
    [
     "CVE-2012-0152",
-    1750
+    1754
    ],
    [
     "CVE-2002-1149",
-    294
+    295
    ],
    [
     "CVE-2019-11500",
@@ -1040,11 +1040,11 @@
   "usernames": [
    [
     "root",
-    21458
+    21508
    ],
    [
     "admin",
-    3364
+    3368
    ],
    [
     "ubuntu",
@@ -1060,7 +1060,7 @@
    ],
    [
     "deploy",
-    635
+    636
    ],
    [
     "test",
@@ -1086,7 +1086,7 @@
    ],
    [
     "123",
-    1074
+    1075
    ],
    [
     "1234",
@@ -1098,7 +1098,7 @@
    ],
    [
     "12345678",
-    688
+    690
    ],
    [
     "password",
@@ -1106,11 +1106,11 @@
    ],
    [
     "root",
-    652
+    653
    ],
    [
     "admin",
-    601
+    602
    ],
    [
     "12345",
@@ -1128,7 +1128,7 @@
    ],
    [
     "echo",
-    1188
+    1200
    ],
    [
     "sh",
@@ -1140,15 +1140,15 @@
    ],
    [
     "cd ~; chattr -ia .ssh; lockr -ia .ssh",
-    382
+    384
    ],
    [
     "lockr -ia .ssh",
-    382
+    384
    ],
    [
     "uname -m",
-    378
+    381
    ],
    [
     "}",
@@ -1156,11 +1156,11 @@
    ],
    [
     "[ -f /.dockerenv ]",
-    297
+    300
    ],
    [
     "cat /run/systemd/container 2 > /dev/null",
-    297
+    300
    ]
   ]
  },
