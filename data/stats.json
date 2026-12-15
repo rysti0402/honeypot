@@ -1,22 +1,18 @@
 {
- "generated": "2026-12-14T23:50:31+00:00",
+ "generated": "2026-12-15T00:50:30+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 1631075,
-  "attacks_24h": 131991,
-  "unique_ips_30d": 39410,
+  "attacks_30d": 1637426,
+  "attacks_24h": 130849,
+  "unique_ips_30d": 39463,
   "countries_30d": 146,
-  "suricata_alerts_30d": 1265005,
-  "suricata_alerts_24h": 165810,
-  "suricata_replies_30d": 400975,
-  "logins_30d": 57635
+  "suricata_alerts_30d": 1273491,
+  "suricata_alerts_24h": 168028,
+  "suricata_replies_30d": 404359,
+  "logins_30d": 57708
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1796684400000,
-   6839
-  ],
   [
    1796688000000,
    4461
@@ -687,45 +683,49 @@
   ],
   [
    1797289200000,
-   3588
+   4167
+  ],
+  [
+   1797292800000,
+   5772
   ]
  ],
  "honeypots": [
   [
    "RDPHoneypot",
-   451525
+   455363
   ],
   [
    "Cowrie",
-   334753
+   335166
   ],
   [
    "Sentrypeer",
-   329322
+   330528
   ],
   [
    "Honeytrap",
-   328527
+   329190
   ],
   [
    "Dionaea",
-   117056
+   117095
   ],
   [
    "Honeyaml",
-   18544
+   18639
   ],
   [
    "Tanner",
-   15636
+   15643
   ],
   [
    "Heralding",
-   14170
+   14228
   ],
   [
    "H0neytr4p",
-   7536
+   7546
   ],
   [
    "Redishoneypot",
@@ -733,7 +733,7 @@
   ],
   [
    "ConPot",
-   2680
+   2699
   ],
   [
    "Ciscoasa",
@@ -741,11 +741,11 @@
   ],
   [
    "Adbhoney",
-   1877
+   1879
   ],
   [
    "Wordpot",
-   1277
+   1278
   ],
   [
    "Miniprint",
@@ -771,35 +771,35 @@
  "countries": [
   [
    "United States",
-   450355
+   452060
   ],
   [
    "Bulgaria",
-   165163
+   165414
   ],
   [
    "Bangladesh",
-   80425
+   80475
   ],
   [
    "Germany",
-   78254
+   78431
   ],
   [
    "Vietnam",
-   73320
-  ],
-  [
-   "The Netherlands",
-   62939
+   74265
   ],
   [
    "Russia",
-   62218
+   64267
+  ],
+  [
+   "The Netherlands",
+   63107
   ],
   [
    "Panama",
-   53206
+   53319
   ],
   [
    "Sweden",
@@ -807,7 +807,7 @@
   ],
   [
    "United Kingdom",
-   48006
+   48028
   ]
  ],
  "networks": [
@@ -817,11 +817,11 @@
   ],
   [
    "MEVSPACE sp. z o.o.",
-   135708
+   135930
   ],
   [
    "OVH SAS",
-   87595
+   89096
   ],
   [
    "PVDataNet AB",
@@ -829,7 +829,7 @@
   ],
   [
    "Flyservers S.A.",
-   51016
+   51129
   ],
   [
    "Nocix, LLC",
@@ -837,7 +837,7 @@
   ],
   [
    "Google LLC",
-   50572
+   50634
   ],
   [
    "Husam A. H. Hijazi",
@@ -845,7 +845,7 @@
   ],
   [
    "Shesternin Vladimir Anatolievich",
-   39472
+   41500
   ],
   [
    "WholeSale Internet, Inc.",
@@ -855,15 +855,15 @@
  "ports": [
   [
    3389,
-   451525
+   455363
   ],
   [
    5060,
-   329322
+   330528
   ],
   [
    445,
-   83850
+   83851
   ],
   [
    5038,
@@ -871,38 +871,38 @@
   ],
   [
    22,
-   53486
+   53526
   ],
   [
    3000,
-   18088
+   18183
   ],
   [
    80,
-   17004
+   17012
   ],
   [
    5900,
-   12352
+   12410
   ],
   [
    1433,
-   10865
+   10871
   ],
   [
    23,
-   8242
+   8285
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "ET INFO RDP connection request",
-    311601
+    314732
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    311526
+    314654
    ],
    [
     "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
@@ -910,57 +910,57 @@
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    55673
+    55732
    ],
    [
     "ET HUNTING RDP Authentication Bypass Attempt",
-    51043
+    51751
    ],
    [
     "GPL INFO VNC server response",
-    40805
+    40959
    ],
    [
     "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
-    39813
+    39889
    ],
    [
     "GPL ICMP Destination Unreachable Port Unreachable",
-    35057
+    35102
    ],
    [
     "SURICATA STREAM Packet with broken ack",
-    34382
+    34537
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    34227
+    34362
    ]
   ],
   "categories": [
    [
     "Misc activity",
-    478759
+    482508
    ],
    [
     "Generic Protocol Command Decode",
-    471649
+    475125
    ],
    [
     "Misc Attack",
-    129926
+    130284
    ],
    [
     "Attempted Administrator Privilege Gain",
-    120570
+    121305
    ],
    [
     "Attempted Information Leak",
-    36507
+    36601
    ],
    [
     "Potentially Bad Traffic",
-    11089
+    11115
    ],
    [
     "Unknown Traffic",
@@ -968,43 +968,43 @@
    ],
    [
     "Detection of a Network Scan",
-    3712
+    3745
    ],
    [
     "Attempted Denial of Service",
-    2922
+    2929
    ],
    [
     "Not Suspicious Traffic",
-    1091
+    1092
    ]
   ],
   "severity": [
    [
     1,
-    121780
+    122516
    ],
    [
     2,
-    181468
+    181959
    ],
    [
     3,
-    961757
+    969016
    ]
   ],
   "cves": [
    [
     "CVE-2012-0152",
-    1911
+    1918
    ],
    [
     "CVE-2002-0013",
-    1863
+    1869
    ],
    [
     "CVE-2002-1149",
-    318
+    319
    ],
    [
     "CVE-2019-11500",
@@ -1040,11 +1040,11 @@
   "usernames": [
    [
     "root",
-    23217
+    23236
    ],
    [
     "admin",
-    3657
+    3668
    ],
    [
     "ubuntu",
@@ -1068,11 +1068,11 @@
    ],
    [
     "user1",
-    399
+    401
    ],
    [
     "claude",
-    364
+    367
    ],
    [
     "imapuxiandar",
@@ -1082,15 +1082,15 @@
   "passwords": [
    [
     "123456",
-    2465
+    2466
    ],
    [
     "1234",
-    1169
+    1170
    ],
    [
     "123",
-    1163
+    1165
    ],
    [
     "linuxshell",
@@ -1102,15 +1102,15 @@
    ],
    [
     "password",
-    739
+    743
    ],
    [
     "root",
-    709
+    710
    ],
    [
     "admin",
-    637
+    639
    ],
    [
     "12345",
@@ -1124,15 +1124,15 @@
   "commands": [
    [
     "system",
-    2246
+    2250
    ],
    [
     "echo",
-    1344
+    1348
    ],
    [
     "sh",
-    1126
+    1128
    ],
    [
     "ls /home; /bin/busybox BOTNET",
@@ -1156,11 +1156,11 @@
    ],
    [
     "[ -f /.dockerenv ]",
-    336
+    337
    ],
    [
     "cat /run/systemd/container 2 > /dev/null",
-    336
+    337
    ]
   ]
  },
