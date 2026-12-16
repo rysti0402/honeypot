@@ -1,22 +1,18 @@
 {
- "generated": "2026-12-16T00:50:05+00:00",
+ "generated": "2026-12-16T01:50:05+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 1747731,
-  "attacks_24h": 110320,
-  "unique_ips_30d": 42291,
+  "attacks_30d": 1752823,
+  "attacks_24h": 111384,
+  "unique_ips_30d": 42329,
   "countries_30d": 146,
-  "suricata_alerts_30d": 1413393,
-  "suricata_alerts_24h": 139924,
-  "suricata_replies_30d": 454645,
-  "logins_30d": 59838
+  "suricata_alerts_30d": 1417994,
+  "suricata_alerts_24h": 139180,
+  "suricata_replies_30d": 456377,
+  "logins_30d": 60108
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1796774400000,
-   2968
-  ],
   [
    1796778000000,
    2466
@@ -687,45 +683,49 @@
   ],
   [
    1797379200000,
-   3834
+   4469
+  ],
+  [
+   1797382800000,
+   4457
   ]
  ],
  "honeypots": [
   [
    "RDPHoneypot",
-   504174
+   505825
   ],
   [
    "Honeytrap",
-   348441
+   349516
   ],
   [
    "Sentrypeer",
-   348189
+   348711
   ],
   [
    "Cowrie",
-   346878
+   348442
   ],
   [
    "Dionaea",
-   122088
+   122149
   ],
   [
    "Honeyaml",
-   21087
+   21095
   ],
   [
    "Tanner",
-   18635
+   18646
   ],
   [
    "Heralding",
-   15656
+   15713
   ],
   [
    "H0neytr4p",
-   7786
+   7901
   ],
   [
    "Redishoneypot",
@@ -733,15 +733,15 @@
   ],
   [
    "ConPot",
-   2848
+   2857
   ],
   [
    "Ciscoasa",
-   2394
+   2395
   ],
   [
    "Adbhoney",
-   1993
+   2001
   ],
   [
    "Wordpot",
@@ -753,7 +753,7 @@
   ],
   [
    "Mailoney",
-   1027
+   1037
   ],
   [
    "Dicompot",
@@ -771,31 +771,31 @@
  "countries": [
   [
    "United States",
-   499456
+   502134
   ],
   [
    "Bulgaria",
-   174811
+   175333
   ],
   [
    "Vietnam",
-   85682
+   85837
   ],
   [
    "Bangladesh",
-   84641
+   84914
   ],
   [
    "Germany",
-   82634
+   82921
   ],
   [
    "Russia",
-   69537
+   69556
   ],
   [
    "The Netherlands",
-   68287
+   68516
   ],
   [
    "Panama",
@@ -807,25 +807,25 @@
   ],
   [
    "United Kingdom",
-   48625
+   48688
   ]
  ],
  "networks": [
   [
    "Banatsync Srl",
-   153216
+   154352
   ],
   [
    "MEVSPACE sp. z o.o.",
-   141379
+   141599
   ],
   [
    "OVH SAS",
-   123518
+   124643
   ],
   [
    "Google LLC",
-   53815
+   53883
   ],
   [
    "Flyservers S.A.",
@@ -855,15 +855,15 @@
  "ports": [
   [
    3389,
-   504174
+   505825
   ],
   [
    5060,
-   348189
+   348711
   ],
   [
    445,
-   87103
+   87126
   ],
   [
    5038,
@@ -871,23 +871,23 @@
   ],
   [
    22,
-   55462
+   55748
   ],
   [
    3000,
-   20562
+   20570
   ],
   [
    80,
-   20020
+   20031
   ],
   [
    5900,
-   13732
+   13789
   ],
   [
    1433,
-   11022
+   11030
   ],
   [
    23,
@@ -898,11 +898,11 @@
   "signatures": [
    [
     "ET INFO RDP connection request",
-    359977
+    361447
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    359894
+    361364
    ],
    [
     "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
@@ -910,57 +910,57 @@
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    60262
+    60334
    ],
    [
     "ET HUNTING RDP Authentication Bypass Attempt",
-    54169
+    54173
    ],
    [
     "GPL INFO VNC server response",
-    45508
+    45790
    ],
    [
     "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
-    40940
+    40942
    ],
    [
     "ET INFO Inbound HTTP CONNECT Attempt on Off-Port",
-    37022
+    37379
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    36733
+    36839
    ],
    [
     "GPL ICMP Destination Unreachable Port Unreachable",
-    36088
+    36168
    ]
   ],
   "categories": [
    [
     "Misc activity",
-    544487
+    546778
    ],
    [
     "Generic Protocol Command Decode",
-    529535
+    531178
    ],
    [
     "Misc Attack",
-    138501
+    138891
    ],
    [
     "Attempted Administrator Privilege Gain",
-    128972
+    128995
    ],
    [
     "Attempted Information Leak",
-    41642
+    41864
    ],
    [
     "Potentially Bad Traffic",
-    11737
+    11755
    ],
    [
     "Unknown Traffic",
@@ -968,39 +968,39 @@
    ],
    [
     "Detection of a Network Scan",
-    4461
+    4465
    ],
    [
     "Attempted Denial of Service",
-    3088
+    3094
    ],
    [
     "Not Suspicious Traffic",
-    1119
+    1121
    ]
   ],
   "severity": [
    [
     1,
-    130284
+    130309
    ],
    [
     2,
-    196104
+    196740
    ],
    [
     3,
-    1087005
+    1090945
    ]
   ],
   "cves": [
    [
-    "CVE-2002-0013",
-    2047
+    "CVE-2012-0152",
+    2052
    ],
    [
-    "CVE-2012-0152",
-    2046
+    "CVE-2002-0013",
+    2047
    ],
    [
     "CVE-2002-1149",
@@ -1008,11 +1008,11 @@
    ],
    [
     "CVE-2019-11500",
-    270
+    271
    ],
    [
     "CVE-2025-30208",
-    182
+    184
    ],
    [
     "CVE-2002-0953",
@@ -1040,19 +1040,19 @@
   "usernames": [
    [
     "root",
-    23946
+    24064
    ],
    [
     "admin",
-    3844
+    3855
    ],
    [
     "ubuntu",
-    1458
+    1466
    ],
    [
     "user",
-    1095
+    1099
    ],
    [
     "enable",
@@ -1060,19 +1060,19 @@
    ],
    [
     "deploy",
-    695
+    697
    ],
    [
     "test",
-    632
+    638
    ],
    [
     "user1",
-    405
+    409
    ],
    [
     "claude",
-    383
+    384
    ],
    [
     "debian",
@@ -1082,15 +1082,15 @@
   "passwords": [
    [
     "123456",
-    2568
-   ],
-   [
-    "1234",
-    1209
+    2583
    ],
    [
     "123",
-    1204
+    1212
+   ],
+   [
+    "1234",
+    1212
    ],
    [
     "linuxshell",
@@ -1098,27 +1098,27 @@
    ],
    [
     "12345678",
-    788
+    795
    ],
    [
     "password",
-    787
+    790
    ],
    [
     "root",
-    737
+    742
    ],
    [
     "admin",
-    661
+    663
    ],
    [
     "12345",
-    629
+    634
    ],
    [
     "1",
-    485
+    487
    ]
   ],
   "commands": [
@@ -1140,7 +1140,7 @@
    ],
    [
     "cd ~; chattr -ia .ssh; lockr -ia .ssh",
-    404
+    405
    ],
    [
     "lockr -ia .ssh",
@@ -1152,7 +1152,7 @@
    ],
    [
     "}",
-    380
+    388
    ],
    [
     "[ -f /.dockerenv ]",
