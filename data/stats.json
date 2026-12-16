@@ -1,22 +1,18 @@
 {
- "generated": "2026-12-16T11:50:32+00:00",
+ "generated": "2026-12-16T12:50:32+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 1799166,
-  "attacks_24h": 114856,
-  "unique_ips_30d": 44211,
+  "attacks_30d": 1803249,
+  "attacks_24h": 112596,
+  "unique_ips_30d": 44253,
   "countries_30d": 146,
-  "suricata_alerts_30d": 1461876,
-  "suricata_alerts_24h": 126442,
-  "suricata_replies_30d": 469132,
-  "logins_30d": 62161
+  "suricata_alerts_30d": 1468645,
+  "suricata_alerts_24h": 124893,
+  "suricata_replies_30d": 471033,
+  "logins_30d": 62269
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1796814000000,
-   7457
-  ],
   [
    1796817600000,
    9998
@@ -687,49 +683,53 @@
   ],
   [
    1797418800000,
-   3047
+   3377
+  ],
+  [
+   1797422400000,
+   3753
   ]
  ],
  "honeypots": [
   [
    "RDPHoneypot",
-   518777
+   521239
   ],
   [
    "Cowrie",
-   359073
+   359700
   ],
   [
    "Sentrypeer",
-   358270
+   358630
   ],
   [
    "Honeytrap",
-   356680
+   357154
   ],
   [
    "Dionaea",
-   125959
+   125984
   ],
   [
    "Honeyaml",
-   21949
+   21950
   ],
   [
    "Tanner",
-   18878
+   18889
   ],
   [
    "Heralding",
-   16231
+   16287
   ],
   [
    "H0neytr4p",
-   8191
+   8233
   ],
   [
    "Redishoneypot",
-   3446
+   3460
   ],
   [
    "ConPot",
@@ -745,11 +745,11 @@
   ],
   [
    "Wordpot",
-   1292
+   1295
   ],
   [
    "Miniprint",
-   1112
+   1120
   ],
   [
    "Mailoney",
@@ -771,27 +771,27 @@
  "countries": [
   [
    "United States",
-   517092
+   517462
   ],
   [
    "Bulgaria",
-   177764
+   178004
   ],
   [
    "Vietnam",
-   91784
+   92302
   ],
   [
    "Bangladesh",
-   87520
+   87696
   ],
   [
    "Germany",
-   85975
+   86284
   ],
   [
    "The Netherlands",
-   70217
+   70269
   ],
   [
    "Russia",
@@ -799,7 +799,7 @@
   ],
   [
    "Panama",
-   58149
+   60180
   ],
   [
    "Sweden",
@@ -807,29 +807,29 @@
   ],
   [
    "United Kingdom",
-   49080
+   49083
   ]
  ],
  "networks": [
   [
    "Banatsync Srl",
-   160937
+   160945
   ],
   [
    "MEVSPACE sp. z o.o.",
-   143746
+   143968
   ],
   [
    "OVH SAS",
-   129006
+   129017
   ],
   [
    "Flyservers S.A.",
-   55956
+   57987
   ],
   [
    "Google LLC",
-   55816
+   55889
   ],
   [
    "PVDataNet AB",
@@ -855,11 +855,11 @@
  "ports": [
   [
    3389,
-   518777
+   521239
   ],
   [
    5060,
-   358270
+   358630
   ],
   [
    445,
@@ -871,7 +871,7 @@
   ],
   [
    22,
-   57683
+   57800
   ],
   [
    3000,
@@ -879,30 +879,30 @@
   ],
   [
    80,
-   20270
+   20284
   ],
   [
    5900,
-   14300
+   14356
   ],
   [
    1433,
-   11099
+   11107
   ],
   [
    23,
-   8944
+   8951
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "ET INFO RDP connection request",
-    371806
+    373547
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    371723
+    373464
    ],
    [
     "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
@@ -910,57 +910,57 @@
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    63930
+    64683
    ],
    [
     "ET HUNTING RDP Authentication Bypass Attempt",
-    55302
+    55977
    ],
    [
     "GPL INFO VNC server response",
-    48188
+    48444
    ],
    [
     "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
-    42192
+    42913
    ],
    [
     "ET INFO Inbound HTTP CONNECT Attempt on Off-Port",
-    40125
+    40193
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    37767
+    37845
    ],
    [
     "GPL ICMP Destination Unreachable Port Unreachable",
-    37330
+    37411
    ]
   ],
   "categories": [
    [
     "Misc activity",
-    564487
+    566743
    ],
    [
     "Generic Protocol Command Decode",
-    547624
+    550966
    ],
    [
     "Misc Attack",
-    142239
+    142544
    ],
    [
     "Attempted Administrator Privilege Gain",
-    133876
+    134571
    ],
    [
     "Attempted Information Leak",
-    42909
+    42985
    ],
    [
     "Potentially Bad Traffic",
-    11982
+    12058
    ],
    [
     "Unknown Traffic",
@@ -968,11 +968,11 @@
    ],
    [
     "Detection of a Network Scan",
-    4543
+    4552
    ],
    [
     "Attempted Denial of Service",
-    3140
+    3143
    ],
    [
     "Not Suspicious Traffic",
@@ -982,25 +982,25 @@
   "severity": [
    [
     1,
-    135224
+    135922
    ],
    [
     2,
-    201452
+    201916
    ],
    [
     3,
-    1125200
+    1130807
    ]
   ],
   "cves": [
    [
     "CVE-2002-0013",
-    2152
+    2158
    ],
    [
     "CVE-2012-0152",
-    2097
+    2100
    ],
    [
     "CVE-2002-1149",
@@ -1008,7 +1008,7 @@
    ],
    [
     "CVE-2019-11500",
-    277
+    282
    ],
    [
     "CVE-2025-30208",
@@ -1040,7 +1040,7 @@
   "usernames": [
    [
     "root",
-    24992
+    25096
    ],
    [
     "admin",
@@ -1060,7 +1060,7 @@
    ],
    [
     "deploy",
-    722
+    723
    ],
    [
     "test",
@@ -1090,7 +1090,7 @@
    ],
    [
     "123",
-    1251
+    1252
    ],
    [
     "linuxshell",
@@ -1098,7 +1098,7 @@
    ],
    [
     "password",
-    826
+    827
    ],
    [
     "12345678",
@@ -1114,7 +1114,7 @@
    ],
    [
     "12345",
-    652
+    653
    ],
    [
     "1",
@@ -1140,15 +1140,15 @@
    ],
    [
     "cd ~; chattr -ia .ssh; lockr -ia .ssh",
-    408
+    409
    ],
    [
     "lockr -ia .ssh",
-    408
+    409
    ],
    [
     "uname -m",
-    405
+    406
    ],
    [
     "}",
