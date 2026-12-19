@@ -1,26 +1,18 @@
 {
- "generated": "2026-12-19T07:50:23+00:00",
+ "generated": "2026-12-19T09:50:13+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 2097895,
-  "attacks_24h": 128685,
-  "unique_ips_30d": 47753,
+  "attacks_30d": 2103125,
+  "attacks_24h": 117635,
+  "unique_ips_30d": 47877,
   "countries_30d": 150,
-  "suricata_alerts_30d": 1781569,
-  "suricata_alerts_24h": 115864,
-  "suricata_replies_30d": 550935,
-  "logins_30d": 69265
+  "suricata_alerts_30d": 1787874,
+  "suricata_alerts_24h": 112977,
+  "suricata_replies_30d": 551988,
+  "logins_30d": 69349
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1797058800000,
-   5905
-  ],
-  [
-   1797062400000,
-   2613
-  ],
   [
    1797066000000,
    4463
@@ -687,61 +679,69 @@
   ],
   [
    1797663600000,
-   4380
+   5029
+  ],
+  [
+   1797667200000,
+   2078
+  ],
+  [
+   1797670800000,
+   2508
   ]
  ],
  "honeypots": [
   [
    "RDPHoneypot",
-   613425
+   614483
   ],
   [
    "Honeytrap",
-   436039
+   437662
   ],
   [
    "Sentrypeer",
-   423643
+   425137
   ],
   [
    "Cowrie",
-   397895
+   398501
   ],
   [
    "Dionaea",
-   130536
+   130691
   ],
   [
    "Honeyaml",
-   26019
+   26038
   ],
   [
    "Tanner",
-   21672
+   21694
   ],
   [
    "Heralding",
-   20815
+   20890
   ],
   [
    "H0neytr4p",
-   9895
+   9917
   ],
   [
    "Redishoneypot",
-   3898
+   3907
   ],
   [
    "ConPot",
-   3645
+   3646
   ],
   [
    "Ciscoasa",
-   2639
+   2765
   ],
   [
    "Adbhoney",
-   2532
+   2535
   ],
   [
    "Miniprint",
@@ -749,7 +749,7 @@
   ],
   [
    "Mailoney",
-   1461
+   1478
   ],
   [
    "Wordpot",
@@ -757,7 +757,7 @@
   ],
   [
    "Dicompot",
-   489
+   492
   ],
   [
    "Ipphoney",
@@ -765,21 +765,21 @@
   ],
   [
    "Medpot",
-   63
+   65
   ]
  ],
  "countries": [
   [
    "United States",
-   617023
+   618958
   ],
   [
    "Bulgaria",
-   194097
+   194439
   ],
   [
    "Germany",
-   111436
+   112439
   ],
   [
    "Vietnam",
@@ -787,7 +787,7 @@
   ],
   [
    "Bangladesh",
-   96666
+   96858
   ],
   [
    "Panama",
@@ -795,33 +795,33 @@
   ],
   [
    "The Netherlands",
-   81613
+   81823
   ],
   [
    "Russia",
-   80743
+   80754
   ],
   [
    "France",
-   59010
+   59177
   ],
   [
    "United Kingdom",
-   52956
+   53043
   ]
  ],
  "networks": [
   [
    "Banatsync Srl",
-   167300
+   167301
   ],
   [
    "MEVSPACE sp. z o.o.",
-   155659
+   155975
   ],
   [
    "OVH SAS",
-   131439
+   131162
   ],
   [
    "Flyservers S.A.",
@@ -829,11 +829,11 @@
   ],
   [
    "Google LLC",
-   66056
+   66332
   ],
   [
    "Nocix, LLC",
-   57560
+   58439
   ],
   [
    "Shesternin Vladimir Anatolievich",
@@ -845,7 +845,7 @@
   ],
   [
    "DigitalOcean, LLC",
-   47940
+   47945
   ],
   [
    "Husam A. H. Hijazi",
@@ -855,112 +855,112 @@
  "ports": [
   [
    3389,
-   613425
+   614483
   ],
   [
    5060,
-   423643
+   425137
   ],
   [
    445,
-   91153
+   91185
   ],
   [
    22,
-   63418
+   63460
   ],
   [
    5038,
-   62823
+   63194
   ],
   [
    3000,
-   25329
+   25338
   ],
   [
    80,
-   23103
+   23127
   ],
   [
    5900,
-   18238
+   18313
   ],
   [
    1433,
-   11755
+   11757
   ],
   [
    23,
-   10181
+   10206
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "ET INFO RDP connection request",
-    439123
+    439886
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    438980
+    439743
    ],
    [
     "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
-    87354
+    89749
    ],
    [
     "ET HUNTING RDP Authentication Bypass Attempt",
-    78922
+    79154
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    75277
+    75392
    ],
    [
     "GPL INFO VNC server response",
-    64257
+    64541
    ],
    [
     "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
-    63291
+    63517
    ],
    [
     "ET INFO Inbound HTTP CONNECT Attempt on Off-Port",
-    57178
+    57589
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    44933
+    45098
    ],
    [
     "SURICATA STREAM Packet with broken ack",
-    44244
+    44356
    ]
   ],
   "categories": [
    [
     "Misc activity",
-    683617
+    685268
    ],
    [
     "Generic Protocol Command Decode",
-    661616
+    662962
    ],
    [
     "Attempted Administrator Privilege Gain",
-    182995
+    185664
    ],
    [
     "Misc Attack",
-    166145
+    166624
    ],
    [
     "Attempted Information Leak",
-    51959
+    52062
    ],
    [
     "Potentially Bad Traffic",
-    13952
+    13979
    ],
    [
     "Unknown Traffic",
@@ -968,39 +968,39 @@
    ],
    [
     "Detection of a Network Scan",
-    4919
+    4923
    ],
    [
     "Attempted Denial of Service",
-    3396
+    3398
    ],
    [
     "Not Suspicious Traffic",
-    1227
+    1230
    ]
   ],
   "severity": [
    [
     1,
-    184550
+    187239
    ],
    [
     2,
-    236827
+    237439
    ],
    [
     3,
-    1360192
+    1363196
    ]
   ],
   "cves": [
    [
     "CVE-2002-0013",
-    2510
+    2512
    ],
    [
     "CVE-2012-0152",
-    2353
+    2355
    ],
    [
     "CVE-2002-1149",
@@ -1012,11 +1012,11 @@
    ],
    [
     "CVE-2025-30208",
-    244
+    246
    ],
    [
     "CVE-2022-27255",
-    85
+    98
    ],
    [
     "CVE-2001-0540",
@@ -1040,15 +1040,15 @@
   "usernames": [
    [
     "root",
-    29522
+    29583
    ],
    [
     "admin",
-    4160
+    4166
    ],
    [
     "ubuntu",
-    1551
+    1553
    ],
    [
     "user",
@@ -1106,7 +1106,7 @@
    ],
    [
     "root",
-    811
+    812
    ],
    [
     "admin",
@@ -1124,7 +1124,7 @@
   "commands": [
    [
     "system",
-    2328
+    2332
    ],
    [
     "echo",
@@ -1132,7 +1132,7 @@
    ],
    [
     "sh",
-    1167
+    1169
    ],
    [
     "ls /home; /bin/busybox BOTNET",
@@ -1140,19 +1140,19 @@
    ],
    [
     "uname -m",
-    505
+    509
    ],
    [
     "cd ~; chattr -ia .ssh; lockr -ia .ssh",
-    460
+    462
    ],
    [
     "lockr -ia .ssh",
-    460
+    462
    ],
    [
     "uname -a",
-    406
+    410
    ],
    [
     "}",
