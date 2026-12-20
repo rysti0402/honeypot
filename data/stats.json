@@ -1,22 +1,18 @@
 {
- "generated": "2026-12-20T04:50:13+00:00",
+ "generated": "2026-12-20T05:50:13+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 2195080,
-  "attacks_24h": 115167,
-  "unique_ips_30d": 48708,
+  "attacks_30d": 2201712,
+  "attacks_24h": 115529,
+  "unique_ips_30d": 48727,
   "countries_30d": 150,
-  "suricata_alerts_30d": 1886945,
-  "suricata_alerts_24h": 121226,
-  "suricata_replies_30d": 577639,
-  "logins_30d": 72341
+  "suricata_alerts_30d": 1893652,
+  "suricata_alerts_24h": 125723,
+  "suricata_replies_30d": 579370,
+  "logins_30d": 72671
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1797134400000,
-   5811
-  ],
   [
    1797138000000,
    6631
@@ -687,53 +683,57 @@
   ],
   [
    1797739200000,
-   4307
+   5630
+  ],
+  [
+   1797742800000,
+   5309
   ]
  ],
  "honeypots": [
   [
    "RDPHoneypot",
-   638881
+   640605
   ],
   [
    "Honeytrap",
-   458307
+   459538
   ],
   [
    "Sentrypeer",
-   444746
+   445793
   ],
   [
    "Cowrie",
-   414707
+   416227
   ],
   [
    "Dionaea",
-   131826
+   131889
   ],
   [
    "Honeyaml",
-   27295
+   27488
   ],
   [
    "Tanner",
-   24932
+   25137
   ],
   [
    "Heralding",
-   22057
+   22119
   ],
   [
    "H0neytr4p",
-   13581
+   14129
   ],
   [
    "Redishoneypot",
-   4061
+   4072
   ],
   [
    "ConPot",
-   3776
+   3799
   ],
   [
    "Ciscoasa",
@@ -745,11 +745,11 @@
   ],
   [
    "Miniprint",
-   1541
+   1546
   ],
   [
    "Mailoney",
-   1521
+   1528
   ],
   [
    "Wordpot",
@@ -761,7 +761,7 @@
   ],
   [
    "Ipphoney",
-   383
+   384
   ],
   [
    "Medpot",
@@ -771,15 +771,15 @@
  "countries": [
   [
    "United States",
-   646765
+   648307
   ],
   [
    "Bulgaria",
-   199051
+   199232
   ],
   [
    "Germany",
-   120522
+   120957
   ],
   [
    "Vietnam",
@@ -787,23 +787,23 @@
   ],
   [
    "Bangladesh",
-   100543
+   100746
   ],
   [
    "Panama",
-   92949
+   93617
   ],
   [
    "The Netherlands",
-   85634
+   85833
   ],
   [
    "Russia",
-   82154
+   82156
   ],
   [
    "France",
-   65361
+   65958
   ],
   [
    "United Kingdom",
@@ -817,7 +817,7 @@
   ],
   [
    "MEVSPACE sp. z o.o.",
-   162473
+   162853
   ],
   [
    "OVH SAS",
@@ -825,15 +825,15 @@
   ],
   [
    "Flyservers S.A.",
-   90755
+   91423
   ],
   [
    "Nocix, LLC",
-   71957
+   72659
   ],
   [
    "Google LLC",
-   69731
+   69929
   ],
   [
    "Shesternin Vladimir Anatolievich",
@@ -845,7 +845,7 @@
   ],
   [
    "DigitalOcean, LLC",
-   49234
+   49421
   ],
   [
    "Husam A. H. Hijazi",
@@ -855,39 +855,39 @@
  "ports": [
   [
    3389,
-   638881
+   640605
   ],
   [
    5060,
-   444746
+   445793
   ],
   [
    445,
-   91246
+   91252
   ],
   [
    5038,
-   68860
+   69158
   ],
   [
    22,
-   65629
+   65761
   ],
   [
    3000,
-   26569
+   26760
   ],
   [
    80,
-   26370
+   26575
   ],
   [
    5900,
-   19476
+   19538
   ],
   [
    443,
-   12950
+   13498
   ],
   [
    1433,
@@ -898,11 +898,11 @@
   "signatures": [
    [
     "ET INFO RDP connection request",
-    458536
+    459830
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    458388
+    459682
    ],
    [
     "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
@@ -910,57 +910,57 @@
    ],
    [
     "ET HUNTING RDP Authentication Bypass Attempt",
-    83921
+    84325
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    79658
+    79859
    ],
    [
     "GPL INFO VNC server response",
-    69154
+    69378
    ],
    [
     "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
-    67795
+    68198
    ],
    [
     "ET INFO Inbound HTTP CONNECT Attempt on Off-Port",
-    64656
+    65004
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    47003
+    47138
    ],
    [
     "SURICATA STREAM Packet with broken ack",
-    46581
+    46830
    ]
   ],
   "categories": [
    [
     "Misc activity",
-    729539
+    732160
    ],
    [
     "Generic Protocol Command Decode",
-    694411
+    696690
    ],
    [
     "Attempted Administrator Privilege Gain",
-    195646
+    196614
    ],
    [
     "Misc Attack",
-    172943
+    173361
    ],
    [
     "Attempted Information Leak",
-    55829
+    56087
    ],
    [
     "Potentially Bad Traffic",
-    14399
+    14426
    ],
    [
     "Unknown Traffic",
@@ -968,43 +968,43 @@
    ],
    [
     "Detection of a Network Scan",
-    5024
+    5029
    ],
    [
     "Attempted Denial of Service",
-    3489
+    3497
    ],
    [
     "Not Suspicious Traffic",
-    1242
+    1243
    ]
   ],
   "severity": [
    [
     1,
-    198811
+    199898
    ],
    [
     2,
-    248595
+    249312
    ],
    [
     3,
-    1439539
+    1444445
    ]
   ],
   "cves": [
    [
     "CVE-2002-0013",
-    2637
+    2651
    ],
    [
     "CVE-2012-0152",
-    2446
+    2454
    ],
    [
     "CVE-2005-4050",
-    976
+    1093
    ],
    [
     "CVE-2024-4577",
@@ -1012,11 +1012,11 @@
    ],
    [
     "CVE-2002-1149",
-    452
+    454
    ],
    [
     "CVE-2019-11500",
-    333
+    335
    ],
    [
     "CVE-2025-30208",
@@ -1040,15 +1040,15 @@
   "usernames": [
    [
     "root",
-    31152
+    31431
    ],
    [
     "admin",
-    4303
+    4314
    ],
    [
     "ubuntu",
-    1562
+    1567
    ],
    [
     "user",
@@ -1082,15 +1082,15 @@
   "passwords": [
    [
     "123456",
-    2798
+    2803
    ],
    [
     "1234",
-    1338
+    1339
    ],
    [
     "123",
-    1289
+    1291
    ],
    [
     "linuxshell",
@@ -1102,7 +1102,7 @@
    ],
    [
     "12345678",
-    864
+    865
    ],
    [
     "root",
@@ -1110,7 +1110,7 @@
    ],
    [
     "admin",
-    742
+    743
    ],
    [
     "12345",
@@ -1118,13 +1118,13 @@
    ],
    [
     "1",
-    531
+    532
    ]
   ],
   "commands": [
    [
     "system",
-    2344
+    2346
    ],
    [
     "echo",
@@ -1132,7 +1132,7 @@
    ],
    [
     "sh",
-    1175
+    1176
    ],
    [
     "ls /home; /bin/busybox BOTNET",
@@ -1140,7 +1140,11 @@
    ],
    [
     "uname -m",
-    562
+    571
+   ],
+   [
+    "uname -a",
+    477
    ],
    [
     "cd ~; chattr -ia .ssh; lockr -ia .ssh",
@@ -1151,16 +1155,12 @@
     470
    ],
    [
-    "uname -a",
-    468
-   ],
-   [
     "}",
     412
    ],
    [
-    "[ -f /.dockerenv ]",
-    340
+    "config terminal",
+    342
    ]
   ]
  },
