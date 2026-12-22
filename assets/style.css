@@ -127,3 +127,4 @@ footer { margin-top: 32px; color: var(--text-secondary); font-size: 13px; }
 .table-view .week { margin-top: 10px; }
 .table-view .week > summary { color: var(--text-primary); }
 .table-view .week .grid { margin-top: 10px; }
+.snapshot { margin-top: 10px; }

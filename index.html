@@ -61,6 +61,31 @@
   </div>
 
   <h2 class="section-title">Analyst notes</h2>
+  <h3 class="notes-head">December 14–21, 2026 · Central time (CST)</h3>
+  <p class="section-sub">Both weeks run Monday to Monday, 8 a.m. to 8 a.m. Each contains 168 complete hours. The
+    December 21 export reported no errors or missing hourly buckets.</p>
+  <div class="grid notes">
+    <section class="card">
+      <h2>Traffic rose 3.2% in a week</h2>
+      <p>The honeypot recorded 808,309 hits, up 25,110 from 783,199 on December 7–14. The median hour rose more
+        sharply, from 4,021 to 4,684 hits (+16.5%).</p>
+      <p class="tags">Excluded from the weekly total: 3,361 hits from 8:00 to 8:50:21 a.m. on December 21, a partial hour.</p>
+    </section>
+    <section class="card">
+      <h2>Friday’s peak was 3.2 times the median</h2>
+      <p>The busiest hour was 1–2 a.m. on Friday, December 18, with 14,979 hits. Only one other hour exceeded
+        10,000: 11 p.m. to midnight on Sunday, December 20, with 11,226.</p>
+    </section>
+    <section class="card wide">
+      <h2>Longer view: RDP led the port counts</h2>
+      <p>Port 3389 (RDP) recorded 698,807 hits and port 5060 (SIP) recorded 456,019. The rolling 30-day view covers
+        only about 21 days so far, since collection began November 29 at 10:55 p.m. CST. These totals cannot identify
+        the service behind Friday’s peak or show whether an exploit succeeded.</p>
+    </section>
+  </div>
+  <p class="section-sub snapshot">Data: snapshot taken December 21, 2026, at 8:50:21 a.m. CST
+    (<a href="https://github.com/rysti0402/honeypot/blob/573fd62/data/stats.json">stats.json at that time</a>;
+    previous week: <a href="https://github.com/rysti0402/honeypot/blob/c571041/data/stats.json">December 14 snapshot</a>).</p>
   <div id="weekly" class="weekly" hidden>
     <p class="section-sub" id="weekly-sub"></p>
     <div class="grid notes" id="weekly-notes"></div>
