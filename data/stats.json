@@ -1,22 +1,18 @@
 {
- "generated": "2026-12-24T01:50:24+00:00",
+ "generated": "2026-12-24T02:50:24+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 2793245,
-  "attacks_24h": 168414,
-  "unique_ips_30d": 52017,
+  "attacks_30d": 2803536,
+  "attacks_24h": 167904,
+  "unique_ips_30d": 52084,
   "countries_30d": 152,
-  "suricata_alerts_30d": 2413260,
-  "suricata_alerts_24h": 152022,
-  "suricata_replies_30d": 768541,
-  "logins_30d": 102071
+  "suricata_alerts_30d": 2428535,
+  "suricata_alerts_24h": 164007,
+  "suricata_replies_30d": 778324,
+  "logins_30d": 102356
  },
  "since": "2026-11-30T04:55:27.000Z",
  "hourly_7d": [
-  [
-   1797469200000,
-   4841
-  ],
   [
    1797472800000,
    3660
@@ -687,45 +683,49 @@
   ],
   [
    1798074000000,
-   8724
+   10617
+  ],
+  [
+   1798077600000,
+   8398
   ]
  ],
  "honeypots": [
   [
    "RDPHoneypot",
-   808149
+   812799
   ],
   [
    "Honeytrap",
-   637010
+   638328
   ],
   [
    "Cowrie",
-   570597
+   571970
   ],
   [
    "Sentrypeer",
-   481299
+   481540
   ],
   [
    "Dionaea",
-   141444
+   141482
   ],
   [
    "Heralding",
-   39770
+   42308
   ],
   [
    "Honeyaml",
-   34822
+   34928
   ],
   [
    "Tanner",
-   32627
+   32640
   ],
   [
    "H0neytr4p",
-   22562
+   22563
   ],
   [
    "Redishoneypot",
@@ -733,7 +733,7 @@
   ],
   [
    "ConPot",
-   4775
+   4778
   ],
   [
    "Mailoney",
@@ -748,12 +748,12 @@
    3244
   ],
   [
-   "Wordpot",
-   1724
+   "Miniprint",
+   1726
   ],
   [
-   "Miniprint",
-   1716
+   "Wordpot",
+   1724
   ],
   [
    "Dicompot",
@@ -771,23 +771,23 @@
  "countries": [
   [
    "United States",
-   799462
+   801053
   ],
   [
    "Bulgaria",
-   250759
+   250954
   ],
   [
    "Germany",
-   211063
+   214547
   ],
   [
    "China",
-   148133
+   148671
   ],
   [
    "Panama",
-   120644
+   121442
   ],
   [
    "Vietnam",
@@ -799,21 +799,21 @@
   ],
   [
    "The Netherlands",
-   99326
+   99438
   ],
   [
    "Russia",
-   98724
+   98731
   ],
   [
    "France",
-   84569
+   87019
   ]
  ],
  "networks": [
   [
    "MEVSPACE sp. z o.o.",
-   243723
+   247097
   ],
   [
    "Banatsync Srl",
@@ -821,23 +821,23 @@
   ],
   [
    "OVH SAS",
-   132624
+   132741
   ],
   [
    "Flyservers S.A.",
-   118450
+   119248
   ],
   [
    "Nocix, LLC",
-   100309
+   100607
   ],
   [
    "Beijing Baidu Netcom Science and Technology Co., Ltd.",
-   91850
+   92224
   ],
   [
    "Google LLC",
-   82659
+   82759
   ],
   [
    "Shesternin Vladimir Anatolievich",
@@ -849,17 +849,17 @@
   ],
   [
    "Pfcloud UG (haftungsbeschrankt)",
-   54088
+   54159
   ]
  ],
  "ports": [
   [
    3389,
-   808149
+   812799
   ],
   [
    5060,
-   481299
+   481540
   ],
   [
    5038,
@@ -871,11 +871,11 @@
   ],
   [
    22,
-   81861
+   81943
   ],
   [
    5900,
-   36708
+   39246
   ],
   [
    80,
@@ -883,30 +883,30 @@
   ],
   [
    3000,
-   32342
+   32445
   ],
   [
    443,
-   21841
+   21842
   ],
   [
    23,
-   21161
+   21363
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "ET INFO RDP connection request",
-    585032
+    589262
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    584868
+    589098
    ],
    [
     "GPL INFO VNC server response",
-    109454
+    114587
    ],
    [
     "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
@@ -914,53 +914,53 @@
    ],
    [
     "ET HUNTING RDP Authentication Bypass Attempt",
-    107409
+    107734
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    102635
+    102666
    ],
    [
     "ET INFO Inbound HTTP CONNECT Attempt on Off-Port",
-    87855
+    88005
    ],
    [
     "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
-    85560
+    85860
    ],
    [
     "SURICATA STREAM Packet with broken ack",
-    58718
+    58749
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    55500
+    55597
    ]
   ],
   "categories": [
    [
     "Misc activity",
-    950074
+    959694
    ],
    [
     "Generic Protocol Command Decode",
-    889565
+    894378
    ],
    [
     "Attempted Administrator Privilege Gain",
-    249103
+    249453
    ],
    [
     "Misc Attack",
-    203617
+    203964
    ],
    [
     "Attempted Information Leak",
-    72714
+    72804
    ],
    [
     "Potentially Bad Traffic",
-    18704
+    18719
    ],
    [
     "Unknown Traffic",
@@ -968,39 +968,39 @@
    ],
    [
     "Detection of a Network Scan",
-    5885
+    5902
    ],
    [
     "Attempted Denial of Service",
-    3954
+    3961
    ],
    [
     "access to a potentially vulnerable web application",
-    1857
+    1868
    ]
   ],
   "severity": [
    [
     1,
-    252904
+    253254
    ],
    [
     2,
-    301915
+    302389
    ],
    [
     3,
-    1858441
+    1872892
    ]
   ],
   "cves": [
    [
     "CVE-2002-0013",
-    3334
+    3337
    ],
    [
     "CVE-2012-0152",
-    2865
+    2872
    ],
    [
     "CVE-2005-4050",
@@ -1008,11 +1008,11 @@
    ],
    [
     "CVE-2006-3602",
-    764
+    774
    ],
    [
     "CVE-2002-1149",
-    566
+    567
    ],
    [
     "CVE-2024-4577",
@@ -1020,7 +1020,7 @@
    ],
    [
     "CVE-2019-11500",
-    395
+    396
    ],
    [
     "CVE-2025-30208",
@@ -1040,11 +1040,11 @@
   "usernames": [
    [
     "root",
-    50713
+    50963
    ],
    [
     "admin",
-    5248
+    5260
    ],
    [
     "ubuntu",
@@ -1052,7 +1052,7 @@
    ],
    [
     "user",
-    1452
+    1455
    ],
    [
     "enable",
@@ -1082,11 +1082,11 @@
   "passwords": [
    [
     "123456",
-    10626
+    10794
    ],
    [
     "1234",
-    1566
+    1568
    ],
    [
     "123",
@@ -1094,11 +1094,11 @@
    ],
    [
     "12345678",
-    1033
+    1035
    ],
    [
     "password",
-    1011
+    1015
    ],
    [
     "linuxshell",
@@ -1106,7 +1106,7 @@
    ],
    [
     "root",
-    940
+    941
    ],
    [
     "admin",
@@ -1124,15 +1124,15 @@
   "commands": [
    [
     "system",
-    2430
+    2432
    ],
    [
     "echo",
-    1380
+    1384
    ],
    [
     "sh",
-    1218
+    1219
    ],
    [
     "ls /home; /bin/busybox BOTNET",
@@ -1140,27 +1140,27 @@
    ],
    [
     "uname -m",
-    903
+    905
    ],
    [
     "uname -a",
-    819
+    821
    ],
    [
     "cat /proc/cpuinfo",
-    590
+    592
    ],
    [
     "cat /proc/loadavg",
-    568
+    570
    ],
    [
     "cat /etc/os-release",
-    567
+    569
    ],
    [
     "cat /proc/meminfo",
-    567
+    569
    ]
   ]
  },
