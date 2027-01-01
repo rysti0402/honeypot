@@ -1,22 +1,18 @@
 {
- "generated": "2027-01-01T12:50:10+00:00",
+ "generated": "2027-01-01T13:50:00+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 4061214,
-  "attacks_24h": 149164,
-  "unique_ips_30d": 60272,
+  "attacks_30d": 4064838,
+  "attacks_24h": 139139,
+  "unique_ips_30d": 60290,
   "countries_30d": 160,
-  "suricata_alerts_30d": 3211086,
-  "suricata_alerts_24h": 51194,
-  "suricata_replies_30d": 997831,
-  "logins_30d": 159815
+  "suricata_alerts_30d": 3213528,
+  "suricata_alerts_24h": 48243,
+  "suricata_replies_30d": 998094,
+  "logins_30d": 160010
  },
  "since": "2026-12-03T00:00:00.383Z",
  "hourly_7d": [
-  [
-   1798200000000,
-   8812
-  ],
   [
    1798203600000,
    8286
@@ -687,29 +683,33 @@
   ],
   [
    1798804800000,
-   6499
+   7008
+  ],
+  [
+   1798808400000,
+   3114
   ]
  ],
  "honeypots": [
   [
    "Honeytrap",
-   1121413
+   1121923
   ],
   [
    "RDPHoneypot",
-   973755
+   973875
   ],
   [
    "Cowrie",
-   878816
+   880659
   ],
   [
    "Sentrypeer",
-   720921
+   721386
   ],
   [
    "Dionaea",
-   129088
+   129106
   ],
   [
    "Heralding",
@@ -717,15 +717,15 @@
   ],
   [
    "Honeyaml",
-   46151
+   46158
   ],
   [
    "Tanner",
-   41737
+   41951
   ],
   [
    "H0neytr4p",
-   40059
+   40486
   ],
   [
    "Redishoneypot",
@@ -733,11 +733,11 @@
   ],
   [
    "Mailoney",
-   7535
+   7536
   ],
   [
    "ConPot",
-   6688
+   6690
   ],
   [
    "Ciscoasa",
@@ -745,7 +745,7 @@
   ],
   [
    "Adbhoney",
-   3934
+   3940
   ],
   [
    "Wordpot",
@@ -753,7 +753,7 @@
   ],
   [
    "Miniprint",
-   2283
+   2292
   ],
   [
    "Dicompot",
@@ -761,7 +761,7 @@
   ],
   [
    "Ipphoney",
-   583
+   584
   ],
   [
    "Medpot",
@@ -771,31 +771,31 @@
  "countries": [
   [
    "United States",
-   1086875
+   1087718
   ],
   [
    "China",
-   481792
+   481809
   ],
   [
    "Bulgaria",
-   297769
+   297819
   ],
   [
    "Germany",
-   277099
+   277867
   ],
   [
    "Russia",
-   224169
+   224485
   ],
   [
    "United Kingdom",
-   204388
+   204443
   ],
   [
    "The Netherlands",
-   185520
+   185605
   ],
   [
    "Vietnam",
@@ -807,7 +807,7 @@
   ],
   [
    "France",
-   119164
+   119231
   ]
  ],
  "networks": [
@@ -817,11 +817,11 @@
   ],
   [
    "MEVSPACE sp. z o.o.",
-   301253
+   301299
   ],
   [
    "Banatsync Srl",
-   273846
+   273855
   ],
   [
    "Owl Limited",
@@ -829,11 +829,11 @@
   ],
   [
    "Kyonix Networks Limited",
-   134936
+   135416
   ],
   [
    "OVH SAS",
-   131943
+   131959
   ],
   [
    "Rostelecom",
@@ -849,21 +849,21 @@
   ],
   [
    "Google LLC",
-   104194
+   104299
   ]
  ],
  "ports": [
   [
    3389,
-   973755
+   973875
   ],
   [
    5060,
-   720921
+   721386
   ],
   [
    22,
-   118241
+   118245
   ],
   [
    5038,
@@ -879,7 +879,7 @@
   ],
   [
    23,
-   45146
+   45282
   ],
   [
    80,
@@ -887,34 +887,34 @@
   ],
   [
    443,
-   39169
+   39596
   ],
   [
    3000,
-   37152
+   37156
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "ET INFO RDP connection request",
-    692627
+    692716
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    692446
+    692535
    ],
    [
     "GPL INFO VNC server response",
-    304146
+    304176
    ],
    [
     "ET INFO Inbound HTTP CONNECT Attempt on Off-Port",
-    148814
+    148974
    ],
    [
     "ET HUNTING RDP Authentication Bypass Attempt",
-    131640
+    131652
    ],
    [
     "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
@@ -922,7 +922,7 @@
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    116111
+    116152
    ],
    [
     "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
@@ -930,37 +930,37 @@
    ],
    [
     "SURICATA STREAM Packet with broken ack",
-    73805
+    73660
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    67101
+    67199
    ]
   ],
   "categories": [
    [
     "Misc activity",
-    1391895
+    1392836
    ],
    [
     "Generic Protocol Command Decode",
-    1090728
+    1090903
    ],
    [
     "Attempted Administrator Privilege Gain",
-    317908
+    318556
    ],
    [
     "Misc Attack",
-    238806
+    239143
    ],
    [
     "Attempted Information Leak",
-    102580
+    102877
    ],
    [
     "Potentially Bad Traffic",
-    26661
+    26692
    ],
    [
     "Unknown Traffic",
@@ -968,11 +968,11 @@
    ],
    [
     "Detection of a Network Scan",
-    6528
+    6533
    ],
    [
     "Attempted Denial of Service",
-    5965
+    5969
    ],
    [
     "access to a potentially vulnerable web application",
@@ -982,15 +982,15 @@
   "severity": [
    [
     1,
-    324270
+    324919
    ],
    [
     2,
-    379700
+    380372
    ],
    [
     3,
-    2507116
+    2508237
    ]
   ],
   "cves": [
@@ -1000,7 +1000,7 @@
    ],
    [
     "CVE-2012-0152",
-    3388
+    3392
    ],
    [
     "CVE-2006-3602",
@@ -1040,11 +1040,11 @@
   "usernames": [
    [
     "root",
-    96716
+    96851
    ],
    [
     "admin",
-    6275
+    6332
    ],
    [
     "ubuntu",
@@ -1082,11 +1082,11 @@
   "passwords": [
    [
     "123456",
-    28367
+    28464
    ],
    [
     "admin",
-    2180
+    2272
    ],
    [
     "123",
@@ -1132,7 +1132,7 @@
    ],
    [
     "command -v curl",
-    1231
+    1246
    ],
    [
     "fi",
@@ -1152,15 +1152,15 @@
    ],
    [
     "uname -a",
-    1082
+    1104
+   ],
+   [
+    "(700+31",
+    1040
    ],
    [
     "uname -m",
     989
-   ],
-   [
-    "(700+31",
-    915
    ]
   ]
  },
