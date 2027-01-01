@@ -1,22 +1,18 @@
 {
- "generated": "2026-12-31T23:50:05+00:00",
+ "generated": "2027-01-01T00:50:04+00:00",
  "window_days": 30,
  "totals": {
-  "attacks_30d": 4085844,
-  "attacks_24h": 84451,
-  "unique_ips_30d": 61253,
+  "attacks_30d": 3989071,
+  "attacks_24h": 93775,
+  "unique_ips_30d": 59959,
   "countries_30d": 160,
-  "suricata_alerts_30d": 3248718,
-  "suricata_alerts_24h": 35292,
-  "suricata_replies_30d": 1011628,
-  "logins_30d": 157912
+  "suricata_alerts_30d": 3187796,
+  "suricata_alerts_24h": 37251,
+  "suricata_replies_30d": 990921,
+  "logins_30d": 154548
  },
- "since": "2026-12-02T00:00:00.128Z",
+ "since": "2026-12-03T00:00:00.383Z",
  "hourly_7d": [
-  [
-   1798153200000,
-   5932
-  ],
   [
    1798156800000,
    4144
@@ -687,161 +683,165 @@
   ],
   [
    1798758000000,
-   6580
+   8396
+  ],
+  [
+   1798761600000,
+   7508
   ]
  ],
  "honeypots": [
   [
    "Honeytrap",
-   1108588
+   1093843
   ],
   [
    "RDPHoneypot",
-   986558
+   969075
   ],
   [
    "Cowrie",
-   866222
+   846522
   ],
   [
    "Sentrypeer",
-   745910
+   718103
   ],
   [
    "Dionaea",
-   139154
+   127852
   ],
   [
    "Heralding",
-   73161
+   70252
   ],
   [
    "Honeyaml",
-   46607
+   45065
   ],
   [
    "Tanner",
-   42239
+   41581
   ],
   [
    "H0neytr4p",
-   39204
+   39263
   ],
   [
    "Mailoney",
-   7550
+   7515
   ],
   [
    "Redishoneypot",
-   7428
+   7275
   ],
   [
    "ConPot",
-   6603
+   6504
   ],
   [
    "Ciscoasa",
-   5828
+   5745
   ],
   [
    "Adbhoney",
-   4092
+   3883
   ],
   [
    "Wordpot",
-   2552
+   2539
   ],
   [
    "Miniprint",
-   2336
+   2273
   ],
   [
    "Dicompot",
-   1047
+   1038
   ],
   [
    "Ipphoney",
-   591
+   572
   ],
   [
    "Medpot",
-   92
+   89
   ]
  ],
  "countries": [
   [
    "United States",
-   1077074
+   1059930
   ],
   [
    "China",
-   458081
+   460444
   ],
   [
    "Bulgaria",
-   300665
+   294398
   ],
   [
    "Germany",
-   278781
+   273998
   ],
   [
    "Russia",
-   224457
+   224012
   ],
   [
    "United Kingdom",
-   210492
+   203975
   ],
   [
    "The Netherlands",
-   185714
+   183896
   ],
   [
    "Vietnam",
-   143801
+   143123
   ],
   [
    "Panama",
-   130396
+   120892
   ],
   [
    "France",
-   120640
+   117686
   ]
  ],
  "networks": [
   [
    "Beijing Baidu Netcom Science and Technology Co., Ltd.",
-   400829
+   404484
   ],
   [
    "MEVSPACE sp. z o.o.",
-   298441
+   297962
   ],
   [
    "Banatsync Srl",
-   271514
+   258565
   ],
   [
    "Owl Limited",
-   169741
+   168819
   ],
   [
    "OVH SAS",
-   131578
+   131580
   ],
   [
    "Kyonix Networks Limited",
-   128596
-  ],
-  [
-   "Flyservers S.A.",
-   125838
+   129160
   ],
   [
    "Rostelecom",
    119530
+  ],
+  [
+   "Flyservers S.A.",
+   116334
   ],
   [
    "Nocix, LLC",
@@ -849,158 +849,158 @@
   ],
   [
    "Google LLC",
-   103187
+   100502
   ]
  ],
  "ports": [
   [
    3389,
-   986558
+   969075
   ],
   [
    5060,
-   745910
+   718103
   ],
   [
    22,
-   118286
+   114997
   ],
   [
    5038,
    98770
   ],
   [
-   445,
-   73385
+   5900,
+   66436
   ],
   [
-   5900,
-   69342
+   445,
+   64667
   ],
   [
    80,
-   44866
+   44184
   ],
   [
    23,
-   43699
+   43318
   ],
   [
    443,
-   38307
+   38382
   ],
   [
    3000,
-   38031
+   36460
   ]
  ],
  "suricata": {
   "signatures": [
    [
     "ET INFO RDP connection request",
-    702365
+    690352
    ],
    [
     "GPL INFO MS Remote Desktop Request RDP",
-    702178
+    690173
    ],
    [
     "GPL INFO VNC server response",
-    309346
+    303201
    ],
    [
     "ET INFO Inbound HTTP CONNECT Attempt on Off-Port",
-    147124
+    147276
    ],
    [
     "ET HUNTING RDP Authentication Bypass Attempt",
-    134085
+    131266
    ],
    [
     "ET EXPLOIT [PTsecurity] DoublePulsar Backdoor installation communication",
-    133027
+    128287
    ],
    [
     "SURICATA STREAM Packet with invalid timestamp",
-    117016
+    114745
    ],
    [
     "ET REMOTE_ACCESS MS Remote Desktop Administrator Login Request",
-    105495
+    102432
    ],
    [
     "SURICATA STREAM Packet with broken ack",
-    74681
+    73681
    ],
    [
     "ET DROP Dshield Block Listed Source group 1",
-    67704
+    65815
    ]
   ],
   "categories": [
    [
     "Misc activity",
-    1406317
+    1385335
    ],
    [
     "Generic Protocol Command Decode",
-    1103037
+    1083075
    ],
    [
     "Attempted Administrator Privilege Gain",
-    323971
+    315955
    ],
    [
     "Misc Attack",
-    243060
+    234585
    ],
    [
     "Attempted Information Leak",
-    102862
+    100931
    ],
    [
     "Potentially Bad Traffic",
-    26444
+    26083
    ],
    [
     "Unknown Traffic",
-    16046
+    15368
    ],
    [
     "Detection of a Network Scan",
-    6684
+    6473
    ],
    [
     "Attempted Denial of Service",
-    6088
+    5922
    ],
    [
     "access to a potentially vulnerable web application",
-    4273
+    4257
    ]
   ],
   "severity": [
    [
     1,
-    330355
+    322289
    ],
    [
     2,
-    384011
+    373015
    ],
    [
     3,
-    2534352
+    2492492
    ]
   ],
   "cves": [
    [
     "CVE-2002-0013",
-    4837
+    4783
    ],
    [
     "CVE-2012-0152",
-    3463
+    3346
    ],
    [
     "CVE-2018-13379",
@@ -1008,7 +1008,7 @@
    ],
    [
     "CVE-2006-3602",
-    3028
+    3038
    ],
    [
     "CVE-2005-4050",
@@ -1020,19 +1020,19 @@
    ],
    [
     "CVE-2002-1149",
-    724
-   ],
-   [
-    "CVE-2019-11500",
-    501
+    705
    ],
    [
     "CVE-2024-4577",
     490
    ],
    [
+    "CVE-2019-11500",
+    484
+   ],
+   [
     "CVE-2025-30208",
-    300
+    291
    ]
   ]
  },
@@ -1040,31 +1040,31 @@
   "usernames": [
    [
     "root",
-    95957
+    94355
    ],
    [
     "admin",
-    5958
+    5663
    ],
    [
     "ubuntu",
-    2266
+    2165
    ],
    [
     "user",
-    1695
+    1624
    ],
    [
     "deploy",
-    984
+    937
    ],
    [
     "test",
-    895
+    860
    ],
    [
     "claude",
-    757
+    733
    ],
    [
     "imapuxiandar",
@@ -1072,53 +1072,53 @@
    ],
    [
     "user1",
-    581
+    553
    ],
    [
     "support",
-    558
+    545
    ]
   ],
   "passwords": [
    [
     "123456",
-    27234
+    27170
    ],
    [
     "123",
-    2128
+    2030
    ],
    [
     "1234",
-    1892
+    1799
    ],
    [
     "admin",
-    1473
+    1437
    ],
    [
     "root",
-    1310
+    1245
    ],
    [
     "12345678",
-    1240
+    1177
    ],
    [
     "password",
-    1185
+    1147
    ],
    [
     "12345",
-    910
+    858
    ],
    [
     "1",
-    796
+    754
    ],
    [
     "123456789",
-    638
+    594
    ]
   ],
   "commands": [
@@ -1152,11 +1152,11 @@
    ],
    [
     "uname -m",
-    1036
+    989
    ],
    [
     "uname -a",
-    968
+    934
    ],
    [
     "busybox wget --help",
